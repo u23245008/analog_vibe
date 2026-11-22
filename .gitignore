@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# analog_vibe local runtime and audio
+.venv/
+.cache/
+input/
+output/
+local_previews/
+*.tmp
+

@@ -1,0 +1,6 @@
+torch==2.11.0
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12.1
+pesq==0.0.4
+
