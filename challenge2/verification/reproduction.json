@@ -1,0 +1,41 @@
+{
+  "device": "xpu",
+  "samples": [
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "shape": [
+        48000,
+        1
+      ],
+      "sample_rate": 16000,
+      "max_abs_difference": 0.0,
+      "mean_abs_difference": 0.0,
+      "bit_exact": true
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "shape": [
+        48000,
+        1
+      ],
+      "sample_rate": 16000,
+      "max_abs_difference": 0.0,
+      "mean_abs_difference": 0.0,
+      "bit_exact": true
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "shape": [
+        48000,
+        1
+      ],
+      "sample_rate": 16000,
+      "max_abs_difference": 0.0,
+      "mean_abs_difference": 0.0,
+      "bit_exact": true
+    }
+  ],
+  "selected_metric_origin": "Original full 164-file Validation evaluation, not inferred from these three samples",
+  "io_checks": "16k mono real inputs; 8k/22.05k/48k short silence and stereo shape preservation",
+  "seconds": 31.223876237869263
+}

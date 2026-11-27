@@ -1,0 +1,11 @@
+{
+  "name": "dpdf_mix10",
+  "parents": [
+    "tta_triple_mp50_p2",
+    "dpdf8"
+  ],
+  "weights": [
+    0.9,
+    0.1
+  ]
+}

@@ -1,0 +1,8 @@
+-r requirements-evaluation.txt
+huggingface-hub==2.4.0
+numba==0.68.1
+gdown==5.2.0
+python-speech-features==0.6
+vocos==0.1.0
+encodec==0.1.1
+julius==0.2.8

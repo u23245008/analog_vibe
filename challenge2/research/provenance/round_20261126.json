@@ -1,0 +1,37 @@
+{
+  "date_kst": "2026-11-26",
+  "objective": [
+    "PESQ-WB >= 3.5",
+    "more complete noise removal",
+    "preserve original voice"
+  ],
+  "baseline": "pcs_25_dpdf_mix10",
+  "baseline_metrics": {
+    "files": 164,
+    "mean_pesq_wb": 3.3556065261363983,
+    "mean_snr_db": 16.488334251596015,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  "tests_completed_this_round": [
+    "Silero-VAD speech-protected gates (2)",
+    "Silero-VAD noise-PSD postfilters (3)",
+    "ZipEnhancer reflection-context padding",
+    "SEMamba full inference + 10 fixed ensembles + conservative mixes",
+    "Frozen SQUIM reference-free expert selection (3) - rejected",
+    "Inter-model spectral disagreement postfilter (3) - rejected",
+    "MP-SENet inference-layout changes - rejected"
+  ],
+  "findings": [
+    "Conservative VAD postfilter had negligible effect on short speech-dense clips",
+    "Context padding alone lowered PESQ; not selected"
+  ],
+  "pending": "Noisy-only fixed-ensemble teacher generation, followed by independent student self-training and post-training evaluation",
+  "provided_answer_code_opened": false,
+  "provided_clean_used_for_training_or_inference": false,
+  "github_modified": false,
+  "self_training_data": "Only Train/Noisy, teacher pseudo sources; no supplied Clean or Validation audio",
+  "self_training_reference": "https://arxiv.org/abs/2202.08862"
+}

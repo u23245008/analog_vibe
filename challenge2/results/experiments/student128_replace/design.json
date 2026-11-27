@@ -1,0 +1,14 @@
+{
+  "name": "student128_replace",
+  "parents": [
+    "noisy_student_128",
+    "tta_moss",
+    "tta_mp"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.5
+  ],
+  "spectral_power": 2
+}

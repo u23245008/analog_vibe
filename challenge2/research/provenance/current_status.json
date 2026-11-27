@@ -1,0 +1,824 @@
+{
+  "date_kst": "2026-11-26",
+  "policy": "Provided Clean: numerical scoring only after all output WAVs are saved; no provided answer code inspected",
+  "legacy_results_reused": false,
+  "legacy_directory_still_exists": false,
+  "github_modified": false,
+  "fully_scored_candidates": 72,
+  "best_candidate": "pcs_75_dpdf_mix10",
+  "best_mean_pesq_wb": 3.380407386436695,
+  "best_mean_snr_db": 11.5369373188156,
+  "target_mean_pesq_wb": 3.5,
+  "target_achieved": false,
+  "voice_preservation_comparison_candidate": "dpdf_mix10",
+  "listening_quality_verified": false,
+  "results": [
+    {
+      "candidate": "pcs_75_dpdf_mix10",
+      "files": 164,
+      "mean_pesq_wb": 3.380407386436695,
+      "mean_snr_db": 11.5369373188156,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_50_dpdf_mix10",
+      "files": 164,
+      "mean_pesq_wb": 3.3783740742904382,
+      "mean_snr_db": 13.758450866053412,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_75_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.369450695630981,
+      "mean_snr_db": 11.448089449196111,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_100_dpdf_mix10",
+      "files": 164,
+      "mean_pesq_wb": 3.3687813732682206,
+      "mean_snr_db": 9.763467087391291,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_50_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.3652512263960954,
+      "mean_snr_db": 13.652153576908631,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_100_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.3590864517339845,
+      "mean_snr_db": 9.689405697779035,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_75_ens_mp_50_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.357676963253719,
+      "mean_snr_db": 11.414833721806673,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_25_dpdf_mix10",
+      "files": 164,
+      "mean_pesq_wb": 3.3556065261363983,
+      "mean_snr_db": 16.488334251596015,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_50_ens_mp_50_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.354246124988649,
+      "mean_snr_db": 13.609621291313582,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_100_ens_mp_50_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.346841352015007,
+      "mean_snr_db": 9.663444973943516,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_25_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.3408412882467595,
+      "mean_snr_db": 16.360344534425817,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "pcs_25_ens_mp_50_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.3307880715626044,
+      "mean_snr_db": 16.306431976391664,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "dpdf_mix10",
+      "files": 164,
+      "mean_pesq_wb": 3.31808630722325,
+      "mean_snr_db": 18.700104903203847,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_triple_mp50_p2",
+      "files": 164,
+      "mean_pesq_wb": 3.3071226702957617,
+      "mean_snr_db": 18.68633301095895,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "triple_mp50_p2",
+      "files": 164,
+      "mean_pesq_wb": 3.306028624133366,
+      "mean_snr_db": 18.64180672918943,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "dpdf_mix25",
+      "files": 164,
+      "mean_pesq_wb": 3.3045718284641823,
+      "mean_snr_db": 18.325659377967018,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_zip_mix10",
+      "files": 164,
+      "mean_pesq_wb": 3.301462910524229,
+      "mean_snr_db": 18.499239866700457,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_triple_mp33_p2",
+      "files": 164,
+      "mean_pesq_wb": 3.30116673504434,
+      "mean_snr_db": 18.66059447553165,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.30112512155277,
+      "mean_snr_db": 18.534964662571177,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_mp_mix10",
+      "files": 164,
+      "mean_pesq_wb": 3.3007935387332266,
+      "mean_snr_db": 18.501680264529814,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_zip_mix25",
+      "files": 164,
+      "mean_pesq_wb": 3.299890096594648,
+      "mean_snr_db": 18.413797672653214,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_mp_mix25",
+      "files": 164,
+      "mean_pesq_wb": 3.299538280178861,
+      "mean_snr_db": 18.44170072114675,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_triple_mp65_p2",
+      "files": 164,
+      "mean_pesq_wb": 3.2987626994528423,
+      "mean_snr_db": 18.62220482885825,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "triple_mp35_p2",
+      "files": 164,
+      "mean_pesq_wb": 3.298377900588803,
+      "mean_snr_db": 18.620339058839125,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "triple_mp65_p2",
+      "files": 164,
+      "mean_pesq_wb": 3.2980051992869956,
+      "mean_snr_db": 18.577924729798674,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_triple_mp50_p1",
+      "files": 164,
+      "mean_pesq_wb": 3.2979648498500267,
+      "mean_snr_db": 18.531996858572906,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "triple_mp50_p1",
+      "files": 164,
+      "mean_pesq_wb": 3.297741160160158,
+      "mean_snr_db": 18.478828598563005,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "triple_mp35_p1",
+      "files": 164,
+      "mean_pesq_wb": 3.297057073290755,
+      "mean_snr_db": 18.43615467476165,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_triple_mp33_p1",
+      "files": 164,
+      "mean_pesq_wb": 3.2963454047354257,
+      "mean_snr_db": 18.486705661077885,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_mp_mix50",
+      "files": 164,
+      "mean_pesq_wb": 3.2959080941793397,
+      "mean_snr_db": 18.31783894768051,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "phase25_gain100_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.293626260466692,
+      "mean_snr_db": 18.474579971257082,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_mp_50_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.291360639944309,
+      "mean_snr_db": 18.471780795586543,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "phase0_gain110_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.2909287461420385,
+      "mean_snr_db": 18.44950039570047,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_zip_mix50",
+      "files": 164,
+      "mean_pesq_wb": 3.2905232622856047,
+      "mean_snr_db": 18.203092295822486,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_mp_25_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.2853204346284635,
+      "mean_snr_db": 18.356362024572423,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_moss48_25_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.285295265476878,
+      "mean_snr_db": 18.38590041317963,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_triple_mp65_p1",
+      "files": 164,
+      "mean_pesq_wb": 3.282735919807015,
+      "mean_snr_db": 18.49608485567173,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "triple_mp65_p1",
+      "files": 164,
+      "mean_pesq_wb": 3.2823294655578894,
+      "mean_snr_db": 18.446183615589973,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_moss48_10_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.278414990843796,
+      "mean_snr_db": 18.267878867076426,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_mp",
+      "files": 164,
+      "mean_pesq_wb": 3.2727996561585404,
+      "mean_snr_db": 18.002391013838526,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "phase0_gain90_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.268637923932657,
+      "mean_snr_db": 18.56910530305689,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "phase25_gain90_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.2664158126203025,
+      "mean_snr_db": 18.492447589811533,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "phase50_gain100_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.262722762619577,
+      "mean_snr_db": 18.098851562416904,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_mp_75_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.2600948650662493,
+      "mean_snr_db": 18.38188594909699,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "blend_moss_50",
+      "files": 164,
+      "mean_pesq_wb": 3.250191636201812,
+      "mean_snr_db": 18.060585673448205,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_frcrn_10_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.2497192250519262,
+      "mean_snr_db": 18.187433551150693,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "phase50_gain90_ens_mp_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.2347215552155566,
+      "mean_snr_db": 18.10843481242888,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_moss48_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.234158440334041,
+      "mean_snr_db": 18.355099911126604,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "dpdf_spectral50_p2",
+      "files": 164,
+      "mean_pesq_wb": 3.2321603399951284,
+      "mean_snr_db": 18.008295982000828,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "blend_moss_25",
+      "files": 164,
+      "mean_pesq_wb": 3.22260206210904,
+      "mean_snr_db": 17.15444575678236,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_moss48_50_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.2204937447861925,
+      "mean_snr_db": 18.17805618429983,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "blend_moss_75",
+      "files": 164,
+      "mean_pesq_wb": 3.220012449636692,
+      "mean_snr_db": 18.737645814762452,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_frcrn_25_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.2166197532560767,
+      "mean_snr_db": 18.20265506574143,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "dpdf_spectral50_p1",
+      "files": 164,
+      "mean_pesq_wb": 3.2153840137691034,
+      "mean_snr_db": 17.295663302264334,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "dpdf_mix50",
+      "files": 164,
+      "mean_pesq_wb": 3.215154418858086,
+      "mean_snr_db": 17.26089038220913,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "cascade_zip",
+      "files": 164,
+      "mean_pesq_wb": 3.191538286645238,
+      "mean_snr_db": 17.61233591647965,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_mp",
+      "files": 164,
+      "mean_pesq_wb": 3.1845360696315765,
+      "mean_snr_db": 18.12830563542748,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "mp",
+      "files": 164,
+      "mean_pesq_wb": 3.1763939813869757,
+      "mean_snr_db": 18.076126381439348,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "mp_polarity",
+      "files": 164,
+      "mean_pesq_wb": 3.173458951275523,
+      "mean_snr_db": 18.050558729549632,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_moss",
+      "files": 164,
+      "mean_pesq_wb": 3.1412262487702254,
+      "mean_snr_db": 19.015280265148505,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "moss_polarity",
+      "files": 164,
+      "mean_pesq_wb": 3.1377063713422637,
+      "mean_snr_db": 18.92087717237109,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "moss",
+      "files": 164,
+      "mean_pesq_wb": 3.1354290355996386,
+      "mean_snr_db": 18.938638315516855,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "zip_polarity",
+      "files": 164,
+      "mean_pesq_wb": 3.0903031491651767,
+      "mean_snr_db": 16.254698057087175,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_frcrn_50_wave",
+      "files": 164,
+      "mean_pesq_wb": 3.0860109460063097,
+      "mean_snr_db": 17.902802602439685,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "tta_zip",
+      "files": 164,
+      "mean_pesq_wb": 3.0858092562454504,
+      "mean_snr_db": 16.268700786037538,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "zip",
+      "files": 164,
+      "mean_pesq_wb": 3.067187488079071,
+      "mean_snr_db": 16.145345911616754,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "ens_frcrn_50_spectral_rms",
+      "files": 164,
+      "mean_pesq_wb": 3.0665673221029888,
+      "mean_snr_db": 17.88624125248904,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "dpdf_mix75",
+      "files": 164,
+      "mean_pesq_wb": 3.0119188144439604,
+      "mean_snr_db": 16.037912386090177,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "moss48",
+      "files": 164,
+      "mean_pesq_wb": 2.6861431467823866,
+      "mean_snr_db": 16.668152326218443,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "frcrn",
+      "files": 164,
+      "mean_pesq_wb": 2.5950368744571035,
+      "mean_snr_db": 16.534983422355992,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "dpdf8",
+      "files": 164,
+      "mean_pesq_wb": 2.3469392504633926,
+      "mean_snr_db": 14.786651415114065,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    {
+      "candidate": "noisy_identity",
+      "files": 164,
+      "mean_pesq_wb": 1.3946715571531436,
+      "mean_snr_db": 9.634145567303396,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    }
+  ],
+  "quality_proxy_subset_results": [
+    {
+      "candidate": "blend_moss_50",
+      "files": 28,
+      "selection_stride": 6,
+      "provided_clean_used": false,
+      "estimated_quality_not_human_MOS": true,
+      "model": "Microsoft DNSMOS P.835 non-personalized",
+      "mean_SIG": 3.376786142218511,
+      "mean_BAK": 3.7170139683320955,
+      "mean_OVRL": 2.9374566231334667,
+      "seconds": 7459.450199365616
+    },
+    {
+      "candidate": "noisy_identity",
+      "files": 28,
+      "selection_stride": 6,
+      "provided_clean_used": false,
+      "estimated_quality_not_human_MOS": true,
+      "model": "Microsoft DNSMOS P.835 non-personalized",
+      "mean_SIG": 2.4388887494677403,
+      "mean_BAK": 1.794071239860849,
+      "mean_OVRL": 1.7206569282277933,
+      "seconds": 24.105488061904907
+    },
+    {
+      "candidate": "pcs_25_dpdf_mix10",
+      "files": 28,
+      "selection_stride": 6,
+      "provided_clean_used": false,
+      "estimated_quality_not_human_MOS": true,
+      "model": "Microsoft DNSMOS P.835 non-personalized",
+      "mean_SIG": 3.3392694752657732,
+      "mean_BAK": 3.7293722129256364,
+      "mean_OVRL": 2.9146096926108407,
+      "seconds": 18.765098571777344
+    },
+    {
+      "candidate": "pcs_25_ens_mp_50_spectral_rms",
+      "files": 28,
+      "selection_stride": 6,
+      "provided_clean_used": false,
+      "estimated_quality_not_human_MOS": true,
+      "model": "Microsoft DNSMOS P.835 non-personalized",
+      "mean_SIG": 3.3435665226762414,
+      "mean_BAK": 3.7365009871199044,
+      "mean_OVRL": 2.922205430954451,
+      "seconds": 16.050346851348877
+    },
+    {
+      "candidate": "pcs_75_ens_mp_50_spectral_rms",
+      "files": 28,
+      "selection_stride": 6,
+      "provided_clean_used": false,
+      "estimated_quality_not_human_MOS": true,
+      "model": "Microsoft DNSMOS P.835 non-personalized",
+      "mean_SIG": 3.3069422102590282,
+      "mean_BAK": 3.7521090594416546,
+      "mean_OVRL": 2.8993371630363893,
+      "seconds": 13.509127378463745
+    },
+    {
+      "candidate": "tta_triple_mp50_p2",
+      "files": 28,
+      "selection_stride": 6,
+      "provided_clean_used": false,
+      "estimated_quality_not_human_MOS": true,
+      "model": "Microsoft DNSMOS P.835 non-personalized",
+      "mean_SIG": 3.364199116364678,
+      "mean_BAK": 3.710001670381036,
+      "mean_OVRL": 2.9229253667617834,
+      "seconds": 18.556196928024292
+    }
+  ],
+  "quality_proxy_limit": "28 fixed files, non-intrusive model estimate; not human listening MOS",
+  "validation_limit": "Public Validation used for model/parameter selection; hidden-test score is unknown",
+  "unscored_probe": "SEMamba portable backend: partial output only, no full-set mean reported",
+  "user_listening_preference": {
+    "date_kst": "2026-11-26",
+    "preferred_candidate": "pcs_25_ens_mp_50_spectral_rms",
+    "mean_pesq_wb": 3.3408412882467595,
+    "mean_snr_db": 16.360344534425817,
+    "user_feedback": "B weak contrast candidate preferred over A voice-preservation candidate",
+    "comparison_sample": "speaker040_utt01_seg0019_noisy.wav",
+    "scope": "User preference on the presented sample only; full-set listening not verified",
+    "github_modified": false
+  }
+}

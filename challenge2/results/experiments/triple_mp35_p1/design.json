@@ -1,0 +1,14 @@
+{
+  "name": "triple_mp35_p1",
+  "parents": [
+    "zip",
+    "moss",
+    "mp"
+  ],
+  "weights": [
+    0.325,
+    0.325,
+    0.35
+  ],
+  "spectral_power": 1
+}

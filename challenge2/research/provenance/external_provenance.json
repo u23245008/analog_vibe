@@ -1,0 +1,52 @@
+{
+  "date_kst": "2026-11-25",
+  "provided_clean_used_for_training": false,
+  "legacy_models_reused": false,
+  "external_sources": [
+    {
+      "name": "ZipEnhancer",
+      "source": "https://github.com/modelscope/modelscope",
+      "model": "https://modelscope.cn/models/iic/speech_zipenhancer_ans_multiloss_16k_base",
+      "source_revision": "987d79f0029f6438197a8093a406848467336dfd"
+    },
+    {
+      "name": "MossFormerGAN_SE_16K",
+      "source": "https://github.com/modelscope/ClearerVoice-Studio",
+      "source_revision": "6b3774dc79c46ae8bed2a4fa5f706f0ac8c75c61",
+      "model": "https://huggingface.co/alibabasglab/MossFormerGAN_SE_16K",
+      "model_revision": "dcb1b20e1e44d435090072ab9b223c792ea1f624"
+    }
+  ],
+  "downloaded_files": [
+    {
+      "path": "external/checkpoints/MossFormerGAN_SE_16K/last_best_checkpoint",
+      "bytes": 24,
+      "sha256": "315744c841441f8831cb2f896e06102b4d864776bf272febaa30c639c903e1c0"
+    },
+    {
+      "path": "external/checkpoints/MossFormerGAN_SE_16K/last_best_checkpoint.pt",
+      "bytes": 38845593,
+      "sha256": "04bf00db575389e1ea8b1fcca48d9efcf073e50ad170e6dd5230df3bac98be27"
+    },
+    {
+      "path": "external/checkpoints/MossFormerGAN_SE_16K/README.md",
+      "bytes": 334,
+      "sha256": "c92e72efd7c199c0bb7e18d0d01b07d78c52df4b447fa2beec4faac8286b1b53"
+    },
+    {
+      "path": "external/checkpoints/ZipEnhancer_16K/configuration.json",
+      "bytes": 973,
+      "sha256": "877861f930f597b479887685556b33724a9c1c87e4a135207253f9bdc8e717a7"
+    },
+    {
+      "path": "external/checkpoints/ZipEnhancer_16K/pytorch_model.bin",
+      "bytes": 8424575,
+      "sha256": "b18896915e27a821585584221d0c0820f35e12145315ae3f1e73ccd5a68d195f"
+    },
+    {
+      "path": "external/checkpoints/ZipEnhancer_16K/README.md",
+      "bytes": 19648,
+      "sha256": "63c0f862cb654072d94e5333e313b4c6ece8635c1eb6efa903ac0cc887ce7a71"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "candidate": "pcs_25_dpdf_mix10",
+  "validation_mean_pesq_wb": 3.3556065261363983,
+  "validation_mean_snr_db": 16.488334251596015,
+  "provided_clean_used_for_training": false,
+  "runtime_files": [
+    {
+      "path": "external/checkpoints/ZipEnhancer_16K/pytorch_model.bin",
+      "sha256": "b18896915e27a821585584221d0c0820f35e12145315ae3f1e73ccd5a68d195f",
+      "bytes": 8424575
+    },
+    {
+      "path": "external/checkpoints/ZipEnhancer_16K/configuration.json",
+      "sha256": "49b587ece899a054e0a5d6575019526ed978202c246da4ae9e3bcb452f0c49c4",
+      "bytes": 971
+    },
+    {
+      "path": "external/checkpoints/MossFormerGAN_SE_16K/last_best_checkpoint.pt",
+      "sha256": "bc12cab3a10129ce197f5d41fe462a3c579d6c689b1f290abb7105b00715c800",
+      "bytes": 12943121
+    },
+    {
+      "path": "external/MP-SENet/best_ckpt/g_best_dns",
+      "sha256": "97a77ba67c5c484c65363bb703ea85962f773ca0819e22ce81b4ec33db5e7206",
+      "bytes": 9138054
+    },
+    {
+      "path": "external/MP-SENet/best_ckpt/config.json",
+      "sha256": "8239b956d477781cc30123088b07dfdafec14c5e4def5b076d18e208045842a1",
+      "bytes": 520
+    },
+    {
+      "path": "external/checkpoints/DPDFNet/onnx/dpdfnet8.onnx",
+      "sha256": "899d4f23f3ff86edbffa8c537e4bcbdc49da1b4e84e0ef390611e0604a3b26cb",
+      "bytes": 14542517
+    }
+  ],
+  "moss_optimizer_omitted": true,
+  "moss_original_checkpoint_sha256": "04bf00db575389e1ea8b1fcca48d9efcf073e50ad170e6dd5230df3bac98be27",
+  "moss_model_tensors_unchanged": true,
+  "sources": [
+    {
+      "model": "ZipEnhancer",
+      "repo": "https://modelscope.cn/models/iic/speech_zipenhancer_ans_multiloss_16k_base",
+      "revision": "bed374bb53e4a5ffc62093676bab408a56b0db48",
+      "source": "https://github.com/modelscope/modelscope/tree/987d79f0029f6438197a8093a406848467336dfd",
+      "license": "Apache-2.0"
+    },
+    {
+      "model": "MossFormerGAN_SE_16K",
+      "repo": "https://huggingface.co/alibabasglab/MossFormerGAN_SE_16K",
+      "revision": "dcb1b20e1e44d435090072ab9b223c792ea1f624",
+      "source": "https://github.com/modelscope/ClearerVoice-Studio/tree/6b3774dc79c46ae8bed2a4fa5f706f0ac8c75c61",
+      "license": "Apache-2.0"
+    },
+    {
+      "model": "MP-SENet DNS",
+      "repo": "https://github.com/yxlu-0102/MP-SENet",
+      "revision": "89932cfe90d1dacb8e170e4a331d762462c21792",
+      "license": "MIT"
+    },
+    {
+      "model": "DPDFNet8",
+      "repo": "https://huggingface.co/Ceva-IP/DPDFNet",
+      "revision": "dd6818d00f50c836fed43a6243ebe49116de5964",
+      "package": "dpdfnet 0.6.0",
+      "license": "Apache-2.0"
+    }
+  ]
+}

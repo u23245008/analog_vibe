@@ -1,0 +1,11 @@
+{
+  "name": "semamba_pref_w25",
+  "parents": [
+    "pcs_25_dpdf_mix10",
+    "semamba_vd_fused"
+  ],
+  "weights": [
+    0.75,
+    0.25
+  ]
+}

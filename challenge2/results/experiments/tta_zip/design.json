@@ -1,0 +1,11 @@
+{
+  "name": "tta_zip",
+  "parents": [
+    "zip",
+    "zip_polarity"
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ]
+}
