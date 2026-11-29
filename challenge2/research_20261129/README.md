@@ -28,6 +28,13 @@
 
 저장소 루트, Python 3.13 기준:
 
+Windows에서 깊은 폴더에 저장하면 일부 공개 구현의 긴 파일 경로가 Git의 기본 제한에 걸릴 수 있습니다. 처음 내려받을 때 아래 옵션을 사용합니다. 기존 복사본은 해당 저장소에서 `git config core.longpaths true`로 설정합니다.
+
+```powershell
+git -c core.longpaths=true clone --branch challenge2/baseline-3.6900-research-20261129 https://github.com/u23245008/analog_vibe.git
+cd analog_vibe
+```
+
 ```powershell
 git lfs install
 git lfs pull
