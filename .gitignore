@@ -228,4 +228,16 @@ input/
 output/
 local_previews/
 *.tmp
+.runtime369/
+prepare369.log
+validation369.log
+.runtime_constraints.txt
+challenge2/research_20261129/external/tf-locoformer/runtime_deps/
+challenge2/research_20261129/external/checkpoints/CleanMel/*.ckpt
+challenge2/research_20261129/external/checkpoints/CleanMel/vocos_offline.pt
+challenge2/research_20261129/external/tf-locoformer/egs2/dns_ins20/enh1/exp/enh_train_enh_tflocoformer_raw/valid.loss.ave_5best.pth
+challenge2/research_20261129/external/MP-SENet/best_ckpt/g_best_dns
+challenge2/research_20261129/external/checkpoints/DPDFNet/onnx/
+challenge2/research_20261129/external/checkpoints/MossFormerGAN_SE_16K/
+challenge2/research_20261129/external/checkpoints/ZipEnhancer_16K/pytorch_model.bin
 
