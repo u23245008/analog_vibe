@@ -1,0 +1,1 @@
+Load inference backbone only; original native PyTorch upfirdn2d backend instead of CUDA extension. Independent runner reproduces official single-step stochastic inference and EMA loading. No training modules or provided course implementations imported.

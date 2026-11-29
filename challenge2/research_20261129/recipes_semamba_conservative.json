@@ -1,0 +1,24 @@
+[
+  {
+    "name": "semamba_pref_w10",
+    "parents": [
+      "pcs_25_dpdf_mix10",
+      "semamba_vd_fused"
+    ],
+    "weights": [
+      0.9,
+      0.1
+    ]
+  },
+  {
+    "name": "context_conservative",
+    "parents": [
+      "pcs_25_dpdf_mix10",
+      "zip_context250"
+    ],
+    "weights": [
+      0.95,
+      0.05
+    ]
+  }
+]

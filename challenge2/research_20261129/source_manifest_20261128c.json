@@ -1,0 +1,16 @@
+{
+  "code_sha256": {
+    "infer_bsrnn_r3.py": "f298df11e195e11a225b731757d2d028a3c6bc20e31e6eec4b78918bd5e08ba4",
+    "r3_confidence_refine.py": "a668a5a0dd0dc4cd9f0b24c38b117c9cc53f245470c0b5f9d2508dc9a02f6a72",
+    "r3_neighbor_context.py": "a2b993e4d48c2decdea9c5a70f3b331d04a84643eb1be5c94e84b2d678120068",
+    "r3_context_delta.py": "cfd4fcfea851cfb30b0639379f938f7949d8d2d8f7387802e0db3bd20e47d6bb",
+    "score_round.py": "c8979f478843e1daf2a6b155c4143455c19f2a1e1fb002c7b771baa99767eea6",
+    "evaluate.py": "f22c1c3bfa3f8d862b1ba66ea50249df64e1e2a11a341a302bfc6c8f7ea27a95",
+    "evaluate_fidelity.py": "09494e2525c4d0bb2841dedddba5a0dc73e666b069805e78146fed855d300c2f",
+    "quality_proxy.py": "db6ccc98023e998397a8c7de67bc268d1522be3a3f41e2ca5b5d5448d1566c30"
+  },
+  "provided_answer_code_read": false,
+  "provided_clean": "Independent post-output numerical scorers only",
+  "no_new_training": true,
+  "public_pretrained_inference": true
+}

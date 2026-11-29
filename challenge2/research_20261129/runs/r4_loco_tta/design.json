@@ -1,0 +1,11 @@
+{
+  "name": "r4_loco_tta",
+  "parents": [
+    "r4_loco_dns",
+    "r4_loco_dns_polarity"
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ]
+}

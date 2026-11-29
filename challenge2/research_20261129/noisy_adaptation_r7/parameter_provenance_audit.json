@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "provided_clean_audio_used": false,
+  "validation_audio_used_for_training": false,
+  "trainable_parameters": 27099,
+  "changed_tensors": [
+    "blocks.9.attn_conv_Q.weight",
+    "blocks.9.attn_conv_Q.bias",
+    "blocks.9.attn_norm_Q.gamma",
+    "blocks.9.attn_norm_Q.beta",
+    "blocks.9.attn_norm_Q.act.weight",
+    "blocks.9.attn_conv_K.weight",
+    "blocks.9.attn_conv_K.bias",
+    "blocks.9.attn_norm_K.gamma",
+    "blocks.9.attn_norm_K.beta",
+    "blocks.9.attn_norm_K.act.weight",
+    "blocks.9.attn_conv_V.weight",
+    "blocks.9.attn_conv_V.bias",
+    "blocks.9.attn_norm_V.gamma",
+    "blocks.9.attn_norm_V.beta",
+    "blocks.9.attn_norm_V.act.weight",
+    "blocks.9.attn_concat_proj.0.weight",
+    "blocks.9.attn_concat_proj.0.bias",
+    "blocks.9.attn_concat_proj.1.weight",
+    "blocks.9.attn_concat_proj.2.gamma",
+    "blocks.9.attn_concat_proj.2.beta",
+    "deconv.weight",
+    "deconv.bias"
+  ],
+  "all_other_weights_bitwise_unchanged": true,
+  "teacher_checkpoint_hashes": {
+    "GAP_Predictor": "1e58c270c12ab953e4df32a34e4b580f780d016bee9bf5580684d6c982f77866",
+    "TF_Locoformer_DNS": "6ffa518f2b73bed289e38349366eb777c94b9130acc32bf4c085cb049d9d1666"
+  },
+  "checkpoint_sha256": "6311cbada9b37c0831d822a09db8b7a48177ca33c0a025abe59a1e0e64eccb9f",
+  "source_hashes": {
+    "prepare_teacher_r7.py": "a8dc1f87b1c82b1a316a05eee298f6d42dfa25d70da042d80be627d6306e20a3",
+    "train_noisy_r7.py": "58fc0b30234edc78c2a4951e0c5250683d0b22892f9005ad45ecb7e337597330",
+    "infer_student_r7.py": "853e330bf6db84895bfb35b264c61c445732a2d2467826c50c26042df3f31225",
+    "finish_student_r7.py": "02901da65521b164c81e81f242fc3da88a9328581e87a18417100d0b55b53948"
+  }
+}

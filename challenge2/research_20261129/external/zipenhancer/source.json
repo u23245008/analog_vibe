@@ -1,0 +1,13 @@
+{
+  "repo": "https://github.com/modelscope/modelscope",
+  "commit": "987d79f0029f6438197a8093a406848467336dfd",
+  "paths": [
+    "modelscope/models/audio/ans/zipenhancer.py",
+    "modelscope/models/audio/ans/zipenhancer_layers",
+    "modelscope/models/audio/ans/zipenhancer_layers/__init__.py",
+    "modelscope/models/audio/ans/zipenhancer_layers/generator.py",
+    "modelscope/models/audio/ans/zipenhancer_layers/scaling.py",
+    "modelscope/models/audio/ans/zipenhancer_layers/zipenhancer_layer.py",
+    "modelscope/models/audio/ans/zipenhancer_layers/zipformer.py"
+  ]
+}

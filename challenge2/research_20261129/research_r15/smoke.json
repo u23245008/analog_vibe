@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "input": "${DATASET_ROOT}\\train\\noisy\\speaker001_utt01_seg0001_noisy.wav",
+  "provided_clean_used": false,
+  "stft_roundtrip_max_error": 4.470348358154297e-08,
+  "strict_state_and_ema_load": true,
+  "precision": "FP32",
+  "results": [
+    {
+      "initial_estimate_only": true,
+      "steps": 1,
+      "seconds": 2.064194440841675,
+      "rms": 0.024465598165988922,
+      "peak": 0.14548149704933167
+    },
+    {
+      "initial_estimate_only": false,
+      "steps": 2,
+      "seconds": 1.0658342838287354,
+      "rms": 0.024575229734182358,
+      "peak": 0.1474006623029709
+    }
+  ]
+}

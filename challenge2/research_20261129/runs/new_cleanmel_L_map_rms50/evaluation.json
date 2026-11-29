@@ -1,0 +1,9 @@
+{
+  "files": 164,
+  "mean_pesq_wb": 2.9380199262281743,
+  "mean_snr_db": 2.635364824392557,
+  "all_io_checks_passed": true,
+  "excluded_files": 0,
+  "reference_gain_or_time_fitted": false,
+  "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+}

@@ -1,0 +1,4303 @@
+[
+  {
+    "file": "speaker007_utt01_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0001_noisy.wav",
+        "lag_samples": 28057,
+        "correlation": 0.9963300621746103,
+        "overlap_samples": 19943,
+        "coarse_correlation_abs": 0.9899484709796326
+      },
+      {
+        "reference": "speaker024_utt02_seg0013_noisy.wav",
+        "lag_samples": 31628,
+        "correlation": 0.9941681679244151,
+        "overlap_samples": 16372,
+        "coarse_correlation_abs": 0.9947131068020953
+      },
+      {
+        "reference": "speaker011_utt01_seg0001_noisy.wav",
+        "lag_samples": 17530,
+        "correlation": 0.9928502337971015,
+        "overlap_samples": 30470,
+        "coarse_correlation_abs": 0.9936455692788105
+      },
+      {
+        "reference": "speaker031_utt02_seg0012_noisy.wav",
+        "lag_samples": 2894,
+        "correlation": 0.9921995486384328,
+        "overlap_samples": 45106,
+        "coarse_correlation_abs": 0.9891717997816468
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6996816658503628
+  },
+  {
+    "file": "speaker007_utt01_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker039_utt01_seg0006_noisy.wav",
+        "lag_samples": 25104,
+        "correlation": 0.986372814430183,
+        "overlap_samples": 22896,
+        "coarse_correlation_abs": 0.9921357436420137
+      },
+      {
+        "reference": "speaker032_utt01_seg0006_noisy.wav",
+        "lag_samples": -17392,
+        "correlation": 0.9803958597491461,
+        "overlap_samples": 30608,
+        "coarse_correlation_abs": 0.9849608615891309
+      },
+      {
+        "reference": "speaker029_utt01_seg0003_noisy.wav",
+        "lag_samples": 1224,
+        "correlation": 0.9737867869764687,
+        "overlap_samples": 46776,
+        "coarse_correlation_abs": 0.9801395211599561
+      },
+      {
+        "reference": "speaker019_utt02_seg0001_noisy.wav",
+        "lag_samples": 24972,
+        "correlation": 0.9688519133389699,
+        "overlap_samples": 23028,
+        "coarse_correlation_abs": 0.9720850278723322
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7236694148491506
+  },
+  {
+    "file": "speaker007_utt01_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker024_utt01_seg0013_noisy.wav",
+        "lag_samples": 21894,
+        "correlation": 0.749013088536524,
+        "overlap_samples": 26106,
+        "coarse_correlation_abs": 0.4865338752713949
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.2198059119676241
+  },
+  {
+    "file": "speaker007_utt01_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt01_seg0024_noisy.wav",
+        "lag_samples": -13560,
+        "correlation": 0.9403399242759364,
+        "overlap_samples": 34440,
+        "coarse_correlation_abs": 0.9406273201335605
+      },
+      {
+        "reference": "speaker009_utt02_seg0019_noisy.wav",
+        "lag_samples": -10463,
+        "correlation": 0.9127686996603266,
+        "overlap_samples": 37537,
+        "coarse_correlation_abs": 0.903121936233259
+      },
+      {
+        "reference": "speaker001_utt02_seg0006_noisy.wav",
+        "lag_samples": -6816,
+        "correlation": 0.8911588005903485,
+        "overlap_samples": 41184,
+        "coarse_correlation_abs": 0.8917165274091874
+      },
+      {
+        "reference": "speaker002_utt01_seg0015_noisy.wav",
+        "lag_samples": 30631,
+        "correlation": -0.505590375826273,
+        "overlap_samples": 17369,
+        "coarse_correlation_abs": 0.5818434470304912
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6072805733625234
+  },
+  {
+    "file": "speaker007_utt01_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0017_noisy.wav",
+        "lag_samples": 30499,
+        "correlation": 0.8874739331395203,
+        "overlap_samples": 17501,
+        "coarse_correlation_abs": 0.8518481379238565
+      },
+      {
+        "reference": "speaker036_utt02_seg0001_noisy.wav",
+        "lag_samples": 31581,
+        "correlation": 0.880600533933398,
+        "overlap_samples": 16419,
+        "coarse_correlation_abs": 0.8514575203507979
+      },
+      {
+        "reference": "speaker017_utt01_seg0006_noisy.wav",
+        "lag_samples": 13919,
+        "correlation": 0.8654086924937322,
+        "overlap_samples": 34081,
+        "coarse_correlation_abs": 0.8331414372570928
+      },
+      {
+        "reference": "speaker027_utt01_seg0010_noisy.wav",
+        "lag_samples": -9778,
+        "correlation": 0.8500868495100131,
+        "overlap_samples": 38222,
+        "coarse_correlation_abs": 0.8501988414052217
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.24531592520642811
+  },
+  {
+    "file": "speaker007_utt01_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker024_utt02_seg0011_noisy.wav",
+        "lag_samples": -5113,
+        "correlation": 0.8720882608878183,
+        "overlap_samples": 42887,
+        "coarse_correlation_abs": 0.8772369468882172
+      },
+      {
+        "reference": "speaker003_utt01_seg0010_noisy.wav",
+        "lag_samples": -31718,
+        "correlation": 0.8190917889347546,
+        "overlap_samples": 16282,
+        "coarse_correlation_abs": 0.7930668314700522
+      },
+      {
+        "reference": "speaker021_utt01_seg0009_noisy.wav",
+        "lag_samples": 11848,
+        "correlation": 0.8065080737632081,
+        "overlap_samples": 36152,
+        "coarse_correlation_abs": 0.8018716223515355
+      },
+      {
+        "reference": "speaker029_utt02_seg0013_noisy.wav",
+        "lag_samples": -31860,
+        "correlation": 0.7687271722257929,
+        "overlap_samples": 16140,
+        "coarse_correlation_abs": 0.7676958546597237
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.383977753429508
+  },
+  {
+    "file": "speaker007_utt01_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker022_utt02_seg0003_noisy.wav",
+        "lag_samples": 6613,
+        "correlation": 0.7742591431504219,
+        "overlap_samples": 41387,
+        "coarse_correlation_abs": 0.7428657776493275
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.17319792326899316
+  },
+  {
+    "file": "speaker007_utt01_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker004_utt01_seg0020_noisy.wav",
+        "lag_samples": -5130,
+        "correlation": 0.8875802013028922,
+        "overlap_samples": 42870,
+        "coarse_correlation_abs": 0.6118920116764723
+      },
+      {
+        "reference": "speaker006_utt01_seg0003_noisy.wav",
+        "lag_samples": 18941,
+        "correlation": 0.8211815896956204,
+        "overlap_samples": 29059,
+        "coarse_correlation_abs": 0.7728598306083705
+      },
+      {
+        "reference": "speaker028_utt01_seg0018_noisy.wav",
+        "lag_samples": -10540,
+        "correlation": 0.7978883382315184,
+        "overlap_samples": 37460,
+        "coarse_correlation_abs": 0.758787950367253
+      },
+      {
+        "reference": "speaker014_utt02_seg0009_noisy.wav",
+        "lag_samples": -807,
+        "correlation": 0.7623956425261588,
+        "overlap_samples": 47193,
+        "coarse_correlation_abs": 0.5637449992440954
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4907739514729844
+  },
+  {
+    "file": "speaker007_utt01_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0029_noisy.wav",
+        "lag_samples": -25068,
+        "correlation": 0.9609061494830624,
+        "overlap_samples": 22932,
+        "coarse_correlation_abs": 0.9349128192968269
+      },
+      {
+        "reference": "speaker030_utt01_seg0030_noisy.wav",
+        "lag_samples": 5071,
+        "correlation": 0.9446042613389833,
+        "overlap_samples": 42929,
+        "coarse_correlation_abs": 0.8001702522875267
+      },
+      {
+        "reference": "speaker012_utt01_seg0006_noisy.wav",
+        "lag_samples": -2201,
+        "correlation": 0.9390434723362429,
+        "overlap_samples": 45799,
+        "coarse_correlation_abs": 0.7809388901162035
+      },
+      {
+        "reference": "speaker023_utt02_seg0008_noisy.wav",
+        "lag_samples": -2926,
+        "correlation": 0.9273586626679237,
+        "overlap_samples": 45074,
+        "coarse_correlation_abs": 0.7330624095565278
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.695411722292391
+  },
+  {
+    "file": "speaker007_utt01_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker033_utt01_seg0019_noisy.wav",
+        "lag_samples": -14159,
+        "correlation": 0.7841555241848929,
+        "overlap_samples": 33841,
+        "coarse_correlation_abs": 0.8041736671079616
+      },
+      {
+        "reference": "speaker008_utt01_seg0010_noisy.wav",
+        "lag_samples": -8836,
+        "correlation": 0.7826969139394552,
+        "overlap_samples": 39164,
+        "coarse_correlation_abs": 0.7936529939022069
+      },
+      {
+        "reference": "speaker009_utt02_seg0006_noisy.wav",
+        "lag_samples": -15388,
+        "correlation": 0.7705286688389495,
+        "overlap_samples": 32612,
+        "coarse_correlation_abs": 0.7902749203981152
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.40835507384056535
+  },
+  {
+    "file": "speaker007_utt01_seg0014_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker004_utt02_seg0001_noisy.wav",
+        "lag_samples": -9612,
+        "correlation": 0.7811022222225147,
+        "overlap_samples": 38388,
+        "coarse_correlation_abs": 0.7208214104015546
+      },
+      {
+        "reference": "speaker029_utt02_seg0018_noisy.wav",
+        "lag_samples": 28392,
+        "correlation": 0.7427320256058804,
+        "overlap_samples": 19608,
+        "coarse_correlation_abs": 0.6571137325675408
+      },
+      {
+        "reference": "speaker036_utt01_seg0011_noisy.wav",
+        "lag_samples": 7728,
+        "correlation": 0.48658995264224586,
+        "overlap_samples": 40272,
+        "coarse_correlation_abs": 0.4749536506444032
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.24255356096646624
+  },
+  {
+    "file": "speaker007_utt01_seg0015_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker019_utt02_seg0011_noisy.wav",
+        "lag_samples": -11169,
+        "correlation": 0.8985085833149762,
+        "overlap_samples": 36831,
+        "coarse_correlation_abs": 0.8419621118137486
+      },
+      {
+        "reference": "speaker032_utt02_seg0015_noisy.wav",
+        "lag_samples": 4225,
+        "correlation": 0.8924627401599836,
+        "overlap_samples": 43775,
+        "coarse_correlation_abs": 0.8246148829041149
+      },
+      {
+        "reference": "speaker038_utt02_seg0005_noisy.wav",
+        "lag_samples": 15320,
+        "correlation": 0.8903229616729168,
+        "overlap_samples": 32680,
+        "coarse_correlation_abs": 0.8929801576569402
+      },
+      {
+        "reference": "speaker001_utt02_seg0004_noisy.wav",
+        "lag_samples": 2457,
+        "correlation": 0.877603312561379,
+        "overlap_samples": 45543,
+        "coarse_correlation_abs": 0.8095916099602505
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5280451688190102
+  },
+  {
+    "file": "speaker007_utt01_seg0016_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker004_utt02_seg0005_noisy.wav",
+        "lag_samples": 22021,
+        "correlation": 0.6485542477591899,
+        "overlap_samples": 25979,
+        "coarse_correlation_abs": 0.6783672028998342
+      },
+      {
+        "reference": "speaker039_utt02_seg0003_noisy.wav",
+        "lag_samples": -29511,
+        "correlation": -0.6070373808148999,
+        "overlap_samples": 18489,
+        "coarse_correlation_abs": 0.6410623574820538
+      },
+      {
+        "reference": "speaker034_utt02_seg0013_noisy.wav",
+        "lag_samples": -25996,
+        "correlation": 0.5776123800849662,
+        "overlap_samples": 22004,
+        "coarse_correlation_abs": 0.6077132291721864
+      },
+      {
+        "reference": "speaker018_utt01_seg0007_noisy.wav",
+        "lag_samples": -19688,
+        "correlation": -0.5661170986969443,
+        "overlap_samples": 28312,
+        "coarse_correlation_abs": 0.5980278135476396
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.10703639160566547
+  },
+  {
+    "file": "speaker007_utt01_seg0017_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0003_noisy.wav",
+        "lag_samples": -23068,
+        "correlation": 0.9691610367300317,
+        "overlap_samples": 24932,
+        "coarse_correlation_abs": 0.9693117982224695
+      },
+      {
+        "reference": "speaker026_utt02_seg0012_noisy.wav",
+        "lag_samples": -23446,
+        "correlation": 0.9651215150464758,
+        "overlap_samples": 24554,
+        "coarse_correlation_abs": 0.949398117041791
+      },
+      {
+        "reference": "speaker030_utt01_seg0008_noisy.wav",
+        "lag_samples": -17151,
+        "correlation": 0.948339460656998,
+        "overlap_samples": 30849,
+        "coarse_correlation_abs": 0.9424672124211606
+      },
+      {
+        "reference": "speaker035_utt01_seg0010_noisy.wav",
+        "lag_samples": 4051,
+        "correlation": 0.9401396747973929,
+        "overlap_samples": 43949,
+        "coarse_correlation_abs": 0.9372460590438638
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5602908105375246
+  },
+  {
+    "file": "speaker007_utt02_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt02_seg0008_noisy.wav",
+        "lag_samples": -30894,
+        "correlation": 0.9097621050120216,
+        "overlap_samples": 17106,
+        "coarse_correlation_abs": 0.879938646524799
+      },
+      {
+        "reference": "speaker010_utt02_seg0014_noisy.wav",
+        "lag_samples": 10241,
+        "correlation": 0.7732446789983679,
+        "overlap_samples": 37759,
+        "coarse_correlation_abs": 0.7712064362142966
+      },
+      {
+        "reference": "speaker027_utt02_seg0006_noisy.wav",
+        "lag_samples": 20885,
+        "correlation": 0.692333922865913,
+        "overlap_samples": 27115,
+        "coarse_correlation_abs": 0.6882143920738653
+      },
+      {
+        "reference": "speaker023_utt01_seg0006_noisy.wav",
+        "lag_samples": 30852,
+        "correlation": 0.6888907618345071,
+        "overlap_samples": 17148,
+        "coarse_correlation_abs": 0.6905975800154885
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.08824791715239966
+  },
+  {
+    "file": "speaker007_utt02_seg0002_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker020_utt01_seg0006_noisy.wav",
+        "lag_samples": -11948,
+        "correlation": 0.9846881953874949,
+        "overlap_samples": 36052,
+        "coarse_correlation_abs": 0.9801753368703514
+      },
+      {
+        "reference": "speaker005_utt02_seg0017_noisy.wav",
+        "lag_samples": 21696,
+        "correlation": 0.9754480681865849,
+        "overlap_samples": 26304,
+        "coarse_correlation_abs": 0.9665736084950798
+      },
+      {
+        "reference": "speaker012_utt01_seg0027_noisy.wav",
+        "lag_samples": 24580,
+        "correlation": 0.974366735392105,
+        "overlap_samples": 23420,
+        "coarse_correlation_abs": 0.9641338163067739
+      },
+      {
+        "reference": "speaker004_utt02_seg0013_noisy.wav",
+        "lag_samples": 30204,
+        "correlation": 0.9706229902823095,
+        "overlap_samples": 17796,
+        "coarse_correlation_abs": 0.9694301962046533
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7289938179952927
+  },
+  {
+    "file": "speaker007_utt02_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker020_utt02_seg0001_noisy.wav",
+        "lag_samples": 21175,
+        "correlation": 0.8526300295650499,
+        "overlap_samples": 26825,
+        "coarse_correlation_abs": 0.6978205573537675
+      },
+      {
+        "reference": "speaker024_utt01_seg0004_noisy.wav",
+        "lag_samples": 938,
+        "correlation": 0.7985221252569343,
+        "overlap_samples": 47062,
+        "coarse_correlation_abs": 0.5202767305109198
+      },
+      {
+        "reference": "speaker021_utt02_seg0004_noisy.wav",
+        "lag_samples": -1226,
+        "correlation": 0.7844587155912938,
+        "overlap_samples": 46774,
+        "coarse_correlation_abs": 0.4857449128617539
+      },
+      {
+        "reference": "speaker032_utt02_seg0017_noisy.wav",
+        "lag_samples": 18136,
+        "correlation": 0.776108199436178,
+        "overlap_samples": 29864,
+        "coarse_correlation_abs": 0.7274536592140787
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.34775981635138103
+  },
+  {
+    "file": "speaker007_utt02_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker028_utt01_seg0009_noisy.wav",
+        "lag_samples": -19945,
+        "correlation": 0.8782441376491651,
+        "overlap_samples": 28055,
+        "coarse_correlation_abs": 0.7206523850957725
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.3615889077610457
+  },
+  {
+    "file": "speaker007_utt02_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt02_seg0011_noisy.wav",
+        "lag_samples": 806,
+        "correlation": 0.8863434429659838,
+        "overlap_samples": 47194,
+        "coarse_correlation_abs": 0.574359022746453
+      },
+      {
+        "reference": "speaker029_utt02_seg0001_noisy.wav",
+        "lag_samples": 3112,
+        "correlation": 0.8791766687653398,
+        "overlap_samples": 44888,
+        "coarse_correlation_abs": 0.8359075877367482
+      },
+      {
+        "reference": "speaker028_utt02_seg0009_noisy.wav",
+        "lag_samples": -4788,
+        "correlation": 0.8751664176118706,
+        "overlap_samples": 43212,
+        "coarse_correlation_abs": 0.8371098299514002
+      },
+      {
+        "reference": "speaker006_utt02_seg0011_noisy.wav",
+        "lag_samples": -18160,
+        "correlation": 0.8252800506794374,
+        "overlap_samples": 29840,
+        "coarse_correlation_abs": 0.7962144494420198
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4648919904421787
+  },
+  {
+    "file": "speaker007_utt02_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker028_utt02_seg0007_noisy.wav",
+        "lag_samples": -9103,
+        "correlation": 0.9921265298828528,
+        "overlap_samples": 38897,
+        "coarse_correlation_abs": 0.987320111467373
+      },
+      {
+        "reference": "speaker004_utt01_seg0008_noisy.wav",
+        "lag_samples": -5757,
+        "correlation": -0.991668766934893,
+        "overlap_samples": 42243,
+        "coarse_correlation_abs": 0.9876501622830783
+      },
+      {
+        "reference": "speaker039_utt02_seg0011_noisy.wav",
+        "lag_samples": 18635,
+        "correlation": 0.9909412396552484,
+        "overlap_samples": 29365,
+        "coarse_correlation_abs": 0.9871325827388135
+      },
+      {
+        "reference": "speaker001_utt02_seg0017_noisy.wav",
+        "lag_samples": -1836,
+        "correlation": -0.9908049147396849,
+        "overlap_samples": 46164,
+        "coarse_correlation_abs": 0.9908316261552864
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.612412656615315
+  },
+  {
+    "file": "speaker007_utt02_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker036_utt02_seg0002_noisy.wav",
+        "lag_samples": -22561,
+        "correlation": 0.940294149508294,
+        "overlap_samples": 25439,
+        "coarse_correlation_abs": 0.9176721473107514
+      },
+      {
+        "reference": "speaker003_utt01_seg0007_noisy.wav",
+        "lag_samples": -20316,
+        "correlation": 0.9320831175319794,
+        "overlap_samples": 27684,
+        "coarse_correlation_abs": 0.9321961724692583
+      },
+      {
+        "reference": "speaker011_utt01_seg0020_noisy.wav",
+        "lag_samples": -17392,
+        "correlation": 0.9203670224948794,
+        "overlap_samples": 30608,
+        "coarse_correlation_abs": 0.9205423375065845
+      },
+      {
+        "reference": "speaker012_utt02_seg0025_noisy.wav",
+        "lag_samples": 14243,
+        "correlation": 0.9122704662493802,
+        "overlap_samples": 33757,
+        "coarse_correlation_abs": 0.8917291959694625
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5542936215207994
+  },
+  {
+    "file": "speaker007_utt02_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt01_seg0009_noisy.wav",
+        "lag_samples": 3658,
+        "correlation": 0.9155254340732213,
+        "overlap_samples": 44342,
+        "coarse_correlation_abs": 0.5762661955669057
+      },
+      {
+        "reference": "speaker033_utt02_seg0008_noisy.wav",
+        "lag_samples": -18940,
+        "correlation": 0.6808011514950894,
+        "overlap_samples": 29060,
+        "coarse_correlation_abs": 0.3842108860257141
+      },
+      {
+        "reference": "speaker031_utt02_seg0006_noisy.wav",
+        "lag_samples": 25480,
+        "correlation": -0.4650450587302684,
+        "overlap_samples": 22520,
+        "coarse_correlation_abs": 0.5167543754874881
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7558952810717419
+  },
+  {
+    "file": "speaker007_utt02_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker038_utt02_seg0016_noisy.wav",
+        "lag_samples": 24328,
+        "correlation": 0.9306544171128702,
+        "overlap_samples": 23672,
+        "coarse_correlation_abs": 0.9334132096330303
+      },
+      {
+        "reference": "speaker005_utt02_seg0014_noisy.wav",
+        "lag_samples": -9099,
+        "correlation": 0.9173340816428771,
+        "overlap_samples": 38901,
+        "coarse_correlation_abs": 0.9105334908595206
+      },
+      {
+        "reference": "speaker029_utt02_seg0007_noisy.wav",
+        "lag_samples": -20203,
+        "correlation": 0.9078301185653982,
+        "overlap_samples": 27797,
+        "coarse_correlation_abs": 0.8966516962024439
+      },
+      {
+        "reference": "speaker020_utt02_seg0016_noisy.wav",
+        "lag_samples": 8705,
+        "correlation": 0.9061120644180829,
+        "overlap_samples": 39295,
+        "coarse_correlation_abs": 0.8958708818400324
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4446638831949711
+  },
+  {
+    "file": "speaker007_utt02_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker021_utt01_seg0014_noisy.wav",
+        "lag_samples": -29888,
+        "correlation": 0.9777704212981355,
+        "overlap_samples": 18112,
+        "coarse_correlation_abs": 0.9465215994637047
+      },
+      {
+        "reference": "speaker004_utt01_seg0015_noisy.wav",
+        "lag_samples": 24659,
+        "correlation": 0.9730064504645184,
+        "overlap_samples": 23341,
+        "coarse_correlation_abs": 0.7966403280132198
+      },
+      {
+        "reference": "speaker038_utt01_seg0011_noisy.wav",
+        "lag_samples": -15915,
+        "correlation": 0.968387566699529,
+        "overlap_samples": 32085,
+        "coarse_correlation_abs": 0.8008448976680084
+      },
+      {
+        "reference": "speaker003_utt02_seg0008_noisy.wav",
+        "lag_samples": 12464,
+        "correlation": 0.9672194822199072,
+        "overlap_samples": 35536,
+        "coarse_correlation_abs": 0.91730749468665
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7407450739823114
+  },
+  {
+    "file": "speaker007_utt02_seg0011_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker026_utt01_seg0028_noisy.wav",
+        "lag_samples": -25147,
+        "correlation": 0.9817825477573825,
+        "overlap_samples": 22853,
+        "coarse_correlation_abs": 0.91733304885646
+      },
+      {
+        "reference": "speaker031_utt01_seg0018_noisy.wav",
+        "lag_samples": 20053,
+        "correlation": 0.9694097921025909,
+        "overlap_samples": 27947,
+        "coarse_correlation_abs": 0.9694136500482052
+      },
+      {
+        "reference": "speaker002_utt02_seg0012_noisy.wav",
+        "lag_samples": 1398,
+        "correlation": 0.9665957704722484,
+        "overlap_samples": 46602,
+        "coarse_correlation_abs": 0.9665947358809034
+      },
+      {
+        "reference": "speaker021_utt02_seg0002_noisy.wav",
+        "lag_samples": 2380,
+        "correlation": 0.9569355142688594,
+        "overlap_samples": 45620,
+        "coarse_correlation_abs": 0.9580462182885346
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6348275617396848
+  },
+  {
+    "file": "speaker007_utt02_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker036_utt01_seg0003_noisy.wav",
+        "lag_samples": -27860,
+        "correlation": 0.9304345101717046,
+        "overlap_samples": 20140,
+        "coarse_correlation_abs": 0.9332724344107788
+      },
+      {
+        "reference": "speaker032_utt01_seg0015_noisy.wav",
+        "lag_samples": -31003,
+        "correlation": 0.9226110582032587,
+        "overlap_samples": 16997,
+        "coarse_correlation_abs": 0.8934292816150854
+      },
+      {
+        "reference": "speaker003_utt02_seg0006_noisy.wav",
+        "lag_samples": -31203,
+        "correlation": 0.9218424604567089,
+        "overlap_samples": 16797,
+        "coarse_correlation_abs": 0.8911494183961015
+      },
+      {
+        "reference": "speaker012_utt01_seg0001_noisy.wav",
+        "lag_samples": 25573,
+        "correlation": 0.8987740728458244,
+        "overlap_samples": 22427,
+        "coarse_correlation_abs": 0.8707736268395038
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5031489585823744
+  },
+  {
+    "file": "speaker007_utt02_seg0013_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker038_utt02_seg0014_noisy.wav",
+        "lag_samples": -4679,
+        "correlation": 0.8598993531528735,
+        "overlap_samples": 43321,
+        "coarse_correlation_abs": 0.8501936735683343
+      },
+      {
+        "reference": "speaker023_utt01_seg0009_noisy.wav",
+        "lag_samples": 16585,
+        "correlation": 0.7490004644163702,
+        "overlap_samples": 31415,
+        "coarse_correlation_abs": 0.738679615565908
+      },
+      {
+        "reference": "speaker010_utt02_seg0002_noisy.wav",
+        "lag_samples": 9182,
+        "correlation": 0.7479250383091365,
+        "overlap_samples": 38818,
+        "coarse_correlation_abs": 0.7136702791340999
+      },
+      {
+        "reference": "speaker025_utt01_seg0002_noisy.wav",
+        "lag_samples": 26902,
+        "correlation": 0.7176302275339741,
+        "overlap_samples": 21098,
+        "coarse_correlation_abs": 0.6868353679444392
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.07696641599940654
+  },
+  {
+    "file": "speaker007_utt02_seg0014_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker028_utt01_seg0013_noisy.wav",
+        "lag_samples": 4387,
+        "correlation": 0.8511865931517324,
+        "overlap_samples": 43613,
+        "coarse_correlation_abs": 0.8248529579654613
+      },
+      {
+        "reference": "speaker010_utt02_seg0005_noisy.wav",
+        "lag_samples": 24139,
+        "correlation": 0.8421020451203454,
+        "overlap_samples": 23861,
+        "coarse_correlation_abs": 0.8152897370969617
+      },
+      {
+        "reference": "speaker011_utt02_seg0014_noisy.wav",
+        "lag_samples": 25627,
+        "correlation": 0.8381644989285912,
+        "overlap_samples": 22373,
+        "coarse_correlation_abs": 0.8183034619877019
+      },
+      {
+        "reference": "speaker001_utt01_seg0012_noisy.wav",
+        "lag_samples": 20509,
+        "correlation": 0.8375175620736052,
+        "overlap_samples": 27491,
+        "coarse_correlation_abs": 0.8138574866561663
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.1927964194784051
+  },
+  {
+    "file": "speaker015_utt01_seg0002_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker024_utt02_seg0011_noisy.wav",
+        "lag_samples": -27881,
+        "correlation": 0.8460262188750273,
+        "overlap_samples": 20119,
+        "coarse_correlation_abs": 0.7879614091077893
+      },
+      {
+        "reference": "speaker001_utt01_seg0018_noisy.wav",
+        "lag_samples": 17809,
+        "correlation": 0.7723411641006805,
+        "overlap_samples": 30191,
+        "coarse_correlation_abs": 0.7748223028768917
+      },
+      {
+        "reference": "speaker021_utt01_seg0009_noisy.wav",
+        "lag_samples": -10920,
+        "correlation": 0.7402383726167681,
+        "overlap_samples": 37080,
+        "coarse_correlation_abs": 0.7224728413018722
+      },
+      {
+        "reference": "speaker018_utt01_seg0009_noisy.wav",
+        "lag_samples": 10776,
+        "correlation": 0.7368985219186738,
+        "overlap_samples": 37224,
+        "coarse_correlation_abs": 0.7387422852895053
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.36124665246671384
+  },
+  {
+    "file": "speaker015_utt01_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt01_seg0007_noisy.wav",
+        "lag_samples": -7024,
+        "correlation": 0.9912655446941041,
+        "overlap_samples": 40976,
+        "coarse_correlation_abs": 0.9916325009255565
+      },
+      {
+        "reference": "speaker032_utt01_seg0006_noisy.wav",
+        "lag_samples": 16380,
+        "correlation": 0.9872571773938857,
+        "overlap_samples": 31620,
+        "coarse_correlation_abs": 0.9881676643962323
+      },
+      {
+        "reference": "speaker039_utt01_seg0006_noisy.wav",
+        "lag_samples": -21120,
+        "correlation": 0.9861424463805073,
+        "overlap_samples": 26880,
+        "coarse_correlation_abs": 0.9875257221150722
+      },
+      {
+        "reference": "speaker012_utt02_seg0010_noisy.wav",
+        "lag_samples": -21980,
+        "correlation": 0.9723476035280108,
+        "overlap_samples": 26020,
+        "coarse_correlation_abs": 0.972274116858791
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7405561142552725
+  },
+  {
+    "file": "speaker015_utt01_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker022_utt01_seg0017_noisy.wav",
+        "lag_samples": -24360,
+        "correlation": 0.7942553150265398,
+        "overlap_samples": 23640,
+        "coarse_correlation_abs": 0.7976509921809404
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.12977346890683253
+  },
+  {
+    "file": "speaker015_utt01_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker028_utt01_seg0013_noisy.wav",
+        "lag_samples": -26279,
+        "correlation": 0.8431979027961269,
+        "overlap_samples": 21721,
+        "coarse_correlation_abs": 0.7983759729533323
+      },
+      {
+        "reference": "speaker005_utt01_seg0018_noisy.wav",
+        "lag_samples": -3571,
+        "correlation": 0.8305903822215007,
+        "overlap_samples": 44429,
+        "coarse_correlation_abs": 0.7863169155840355
+      },
+      {
+        "reference": "speaker011_utt02_seg0014_noisy.wav",
+        "lag_samples": -5039,
+        "correlation": 0.8270633430316189,
+        "overlap_samples": 42961,
+        "coarse_correlation_abs": 0.7823338202821967
+      },
+      {
+        "reference": "speaker033_utt01_seg0006_noisy.wav",
+        "lag_samples": -23044,
+        "correlation": 0.8192704712075985,
+        "overlap_samples": 24956,
+        "coarse_correlation_abs": 0.8283279624427726
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.18544286617659828
+  },
+  {
+    "file": "speaker015_utt01_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker022_utt01_seg0015_noisy.wav",
+        "lag_samples": -14905,
+        "correlation": 0.7695328593913835,
+        "overlap_samples": 33095,
+        "coarse_correlation_abs": 0.7803188057955733
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.05623707863926617
+  },
+  {
+    "file": "speaker015_utt01_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker026_utt01_seg0006_noisy.wav",
+        "lag_samples": -9732,
+        "correlation": 0.9956329969433554,
+        "overlap_samples": 38268,
+        "coarse_correlation_abs": 0.9969382811928925
+      },
+      {
+        "reference": "speaker021_utt01_seg0003_noisy.wav",
+        "lag_samples": -27144,
+        "correlation": 0.9804655533325853,
+        "overlap_samples": 20856,
+        "coarse_correlation_abs": 0.9805218249497661
+      },
+      {
+        "reference": "speaker003_utt01_seg0018_noisy.wav",
+        "lag_samples": 27272,
+        "correlation": 0.9795320288928381,
+        "overlap_samples": 20728,
+        "coarse_correlation_abs": 0.985392214982142
+      },
+      {
+        "reference": "speaker018_utt02_seg0001_noisy.wav",
+        "lag_samples": -22880,
+        "correlation": 0.9680314975188491,
+        "overlap_samples": 25120,
+        "coarse_correlation_abs": 0.9747935527841418
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7354641108994968
+  },
+  {
+    "file": "speaker015_utt01_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt02_seg0007_noisy.wav",
+        "lag_samples": -2587,
+        "correlation": 0.8416380596479176,
+        "overlap_samples": 45413,
+        "coarse_correlation_abs": 0.8084001394812552
+      },
+      {
+        "reference": "speaker011_utt02_seg0017_noisy.wav",
+        "lag_samples": 17885,
+        "correlation": 0.8241437335490418,
+        "overlap_samples": 30115,
+        "coarse_correlation_abs": 0.7927455585963765
+      },
+      {
+        "reference": "speaker013_utt02_seg0001_noisy.wav",
+        "lag_samples": -18004,
+        "correlation": 0.8229442907094184,
+        "overlap_samples": 29996,
+        "coarse_correlation_abs": 0.8233914127740338
+      },
+      {
+        "reference": "speaker003_utt02_seg0011_noisy.wav",
+        "lag_samples": -20465,
+        "correlation": 0.8227889987384412,
+        "overlap_samples": 27535,
+        "coarse_correlation_abs": 0.7945434255938643
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.1852114361457823
+  },
+  {
+    "file": "speaker015_utt01_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker018_utt02_seg0002_noisy.wav",
+        "lag_samples": 6048,
+        "correlation": 0.756524613989095,
+        "overlap_samples": 41952,
+        "coarse_correlation_abs": 0.7568532902568937
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.27053199419232726
+  },
+  {
+    "file": "speaker015_utt01_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0019_noisy.wav",
+        "lag_samples": -31020,
+        "correlation": 0.9151557385391101,
+        "overlap_samples": 16980,
+        "coarse_correlation_abs": 0.9206671268618651
+      },
+      {
+        "reference": "speaker029_utt01_seg0004_noisy.wav",
+        "lag_samples": -29096,
+        "correlation": 0.8666038294591877,
+        "overlap_samples": 18904,
+        "coarse_correlation_abs": 0.8665459713737403
+      },
+      {
+        "reference": "speaker024_utt01_seg0008_noisy.wav",
+        "lag_samples": 31949,
+        "correlation": -0.5769228373014839,
+        "overlap_samples": 16051,
+        "coarse_correlation_abs": 0.6080029396966103
+      },
+      {
+        "reference": "speaker039_utt02_seg0003_noisy.wav",
+        "lag_samples": -27308,
+        "correlation": 0.5635076028187436,
+        "overlap_samples": 20692,
+        "coarse_correlation_abs": 0.602847649343804
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.14119699816178186
+  },
+  {
+    "file": "speaker015_utt01_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker038_utt02_seg0016_noisy.wav",
+        "lag_samples": -15420,
+        "correlation": 0.9201012492857492,
+        "overlap_samples": 32580,
+        "coarse_correlation_abs": 0.9221701189969622
+      },
+      {
+        "reference": "speaker020_utt02_seg0016_noisy.wav",
+        "lag_samples": 17589,
+        "correlation": 0.9077502900967532,
+        "overlap_samples": 30411,
+        "coarse_correlation_abs": 0.8980357068385986
+      },
+      {
+        "reference": "speaker005_utt02_seg0014_noisy.wav",
+        "lag_samples": -24531,
+        "correlation": 0.906566014319354,
+        "overlap_samples": 23469,
+        "coarse_correlation_abs": 0.9013459375837214
+      },
+      {
+        "reference": "speaker027_utt01_seg0018_noisy.wav",
+        "lag_samples": 22731,
+        "correlation": 0.8917348025553796,
+        "overlap_samples": 25269,
+        "coarse_correlation_abs": 0.8843705803171367
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.38302948555655425
+  },
+  {
+    "file": "speaker015_utt01_seg0013_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt01_seg0001_noisy.wav",
+        "lag_samples": 19144,
+        "correlation": 0.9386353875230994,
+        "overlap_samples": 28856,
+        "coarse_correlation_abs": 0.9384488531175218
+      },
+      {
+        "reference": "speaker036_utt01_seg0003_noisy.wav",
+        "lag_samples": -3293,
+        "correlation": 0.9380584292976806,
+        "overlap_samples": 44707,
+        "coarse_correlation_abs": 0.9102114156077264
+      },
+      {
+        "reference": "speaker003_utt02_seg0006_noisy.wav",
+        "lag_samples": -6636,
+        "correlation": 0.9374772011452108,
+        "overlap_samples": 41364,
+        "coarse_correlation_abs": 0.9392182214816528
+      },
+      {
+        "reference": "speaker001_utt01_seg0028_noisy.wav",
+        "lag_samples": 11895,
+        "correlation": 0.9364364858592344,
+        "overlap_samples": 36105,
+        "coarse_correlation_abs": 0.9096972379515856
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5704825054367203
+  },
+  {
+    "file": "speaker015_utt01_seg0014_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker034_utt01_seg0002_noisy.wav",
+        "lag_samples": 2655,
+        "correlation": 0.6371418412199269,
+        "overlap_samples": 45345,
+        "coarse_correlation_abs": 0.6074478081514669
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.0784634086972981
+  },
+  {
+    "file": "speaker015_utt01_seg0015_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker014_utt01_seg0006_noisy.wav",
+        "lag_samples": 27833,
+        "correlation": 0.7794088238691742,
+        "overlap_samples": 20167,
+        "coarse_correlation_abs": 0.6764532603062378
+      },
+      {
+        "reference": "speaker027_utt01_seg0007_noisy.wav",
+        "lag_samples": 9904,
+        "correlation": 0.7562090412409608,
+        "overlap_samples": 38096,
+        "coarse_correlation_abs": 0.6970590586977237
+      },
+      {
+        "reference": "speaker030_utt01_seg0024_noisy.wav",
+        "lag_samples": 6509,
+        "correlation": 0.6583128205210371,
+        "overlap_samples": 41491,
+        "coarse_correlation_abs": 0.5703762911227127
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.1134260885588766
+  },
+  {
+    "file": "speaker015_utt01_seg0016_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0030_noisy.wav",
+        "lag_samples": -25087,
+        "correlation": 0.9527739937032387,
+        "overlap_samples": 22913,
+        "coarse_correlation_abs": 0.9013371738424716
+      },
+      {
+        "reference": "speaker010_utt02_seg0016_noisy.wav",
+        "lag_samples": 16710,
+        "correlation": 0.9002153779231372,
+        "overlap_samples": 31290,
+        "coarse_correlation_abs": 0.7421901692209221
+      },
+      {
+        "reference": "speaker038_utt01_seg0007_noisy.wav",
+        "lag_samples": 2693,
+        "correlation": 0.8970034873280053,
+        "overlap_samples": 45307,
+        "coarse_correlation_abs": 0.8254279989866784
+      },
+      {
+        "reference": "speaker012_utt02_seg0004_noisy.wav",
+        "lag_samples": 11464,
+        "correlation": 0.8952177134815908,
+        "overlap_samples": 36536,
+        "coarse_correlation_abs": 0.8549706041117149
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.1602751597871716
+  },
+  {
+    "file": "speaker015_utt01_seg0017_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker017_utt02_seg0014_noisy.wav",
+        "lag_samples": -31313,
+        "correlation": 0.9735851679353826,
+        "overlap_samples": 16687,
+        "coarse_correlation_abs": 0.7917721626451601
+      },
+      {
+        "reference": "speaker025_utt01_seg0005_noisy.wav",
+        "lag_samples": 15415,
+        "correlation": 0.9350913405427528,
+        "overlap_samples": 32585,
+        "coarse_correlation_abs": 0.1609887824311434
+      },
+      {
+        "reference": "speaker002_utt01_seg0005_noisy.wav",
+        "lag_samples": -12708,
+        "correlation": 0.8173006442373246,
+        "overlap_samples": 35292,
+        "coarse_correlation_abs": 0.13179498488964694
+      },
+      {
+        "reference": "speaker023_utt02_seg0006_noisy.wav",
+        "lag_samples": 14777,
+        "correlation": 0.8023379975448561,
+        "overlap_samples": 33223,
+        "coarse_correlation_abs": 0.801521596359548
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.8148896276437456
+  },
+  {
+    "file": "speaker015_utt01_seg0018_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker026_utt01_seg0023_noisy.wav",
+        "lag_samples": -31272,
+        "correlation": 0.9965758812867832,
+        "overlap_samples": 16728,
+        "coarse_correlation_abs": 0.9968316021790604
+      },
+      {
+        "reference": "speaker004_utt01_seg0008_noisy.wav",
+        "lag_samples": 4652,
+        "correlation": -0.9965175499592605,
+        "overlap_samples": 43348,
+        "coarse_correlation_abs": 0.9965564007625062
+      },
+      {
+        "reference": "speaker023_utt02_seg0015_noisy.wav",
+        "lag_samples": 30382,
+        "correlation": -0.9959054754838341,
+        "overlap_samples": 17618,
+        "coarse_correlation_abs": 0.9951305637795241
+      },
+      {
+        "reference": "speaker039_utt02_seg0011_noisy.wav",
+        "lag_samples": 26516,
+        "correlation": -0.9950547389282678,
+        "overlap_samples": 21484,
+        "coarse_correlation_abs": 0.9951514396546707
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5317659788885191
+  },
+  {
+    "file": "speaker015_utt02_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0009_noisy.wav",
+        "lag_samples": 19140,
+        "correlation": 0.9159124240786921,
+        "overlap_samples": 28860,
+        "coarse_correlation_abs": 0.9000808919560971
+      },
+      {
+        "reference": "speaker030_utt02_seg0005_noisy.wav",
+        "lag_samples": 1365,
+        "correlation": 0.8508268452829943,
+        "overlap_samples": 46635,
+        "coarse_correlation_abs": 0.7707392340886771
+      },
+      {
+        "reference": "speaker038_utt01_seg0006_noisy.wav",
+        "lag_samples": 23263,
+        "correlation": 0.8499862610488718,
+        "overlap_samples": 24737,
+        "coarse_correlation_abs": 0.7412326795441676
+      },
+      {
+        "reference": "speaker013_utt01_seg0002_noisy.wav",
+        "lag_samples": 20263,
+        "correlation": 0.8372120251917771,
+        "overlap_samples": 27737,
+        "coarse_correlation_abs": 0.7411871065134069
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4691742813756772
+  },
+  {
+    "file": "speaker015_utt02_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker026_utt01_seg0028_noisy.wav",
+        "lag_samples": -23747,
+        "correlation": 0.970966046186468,
+        "overlap_samples": 24253,
+        "coarse_correlation_abs": 0.9083142864753316
+      },
+      {
+        "reference": "speaker031_utt01_seg0018_noisy.wav",
+        "lag_samples": 21453,
+        "correlation": 0.9640347438672363,
+        "overlap_samples": 26547,
+        "coarse_correlation_abs": 0.9637239434964016
+      },
+      {
+        "reference": "speaker002_utt02_seg0012_noisy.wav",
+        "lag_samples": 2798,
+        "correlation": 0.9605734574923529,
+        "overlap_samples": 45202,
+        "coarse_correlation_abs": 0.9602799421639893
+      },
+      {
+        "reference": "speaker021_utt02_seg0002_noisy.wav",
+        "lag_samples": 3780,
+        "correlation": 0.9537451912890778,
+        "overlap_samples": 44220,
+        "coarse_correlation_abs": 0.9551855732865827
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5514959363664568
+  },
+  {
+    "file": "speaker015_utt02_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker023_utt01_seg0014_noisy.wav",
+        "lag_samples": 1371,
+        "correlation": 0.895565951628145,
+        "overlap_samples": 46629,
+        "coarse_correlation_abs": 0.754064524292986
+      },
+      {
+        "reference": "speaker001_utt02_seg0011_noisy.wav",
+        "lag_samples": 19036,
+        "correlation": 0.8927792383904161,
+        "overlap_samples": 28964,
+        "coarse_correlation_abs": 0.8540944200298328
+      },
+      {
+        "reference": "speaker002_utt02_seg0014_noisy.wav",
+        "lag_samples": -28196,
+        "correlation": 0.8853333390318149,
+        "overlap_samples": 19804,
+        "coarse_correlation_abs": 0.8448445309997267
+      },
+      {
+        "reference": "speaker022_utt02_seg0005_noisy.wav",
+        "lag_samples": -14692,
+        "correlation": 0.8837455358070556,
+        "overlap_samples": 33308,
+        "coarse_correlation_abs": 0.8362156381791097
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4601284769415943
+  },
+  {
+    "file": "speaker015_utt02_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker003_utt01_seg0007_noisy.wav",
+        "lag_samples": 26839,
+        "correlation": 0.9170170263964936,
+        "overlap_samples": 21161,
+        "coarse_correlation_abs": 0.8992752514940336
+      },
+      {
+        "reference": "speaker001_utt01_seg0003_noisy.wav",
+        "lag_samples": 9813,
+        "correlation": 0.8975023586350339,
+        "overlap_samples": 38187,
+        "coarse_correlation_abs": 0.8764167457027093
+      },
+      {
+        "reference": "speaker034_utt01_seg0013_noisy.wav",
+        "lag_samples": 17537,
+        "correlation": 0.8837353991703061,
+        "overlap_samples": 30463,
+        "coarse_correlation_abs": 0.8677494665777359
+      },
+      {
+        "reference": "speaker024_utt02_seg0005_noisy.wav",
+        "lag_samples": -10739,
+        "correlation": 0.8750129486621768,
+        "overlap_samples": 37261,
+        "coarse_correlation_abs": 0.8578333091750682
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.42722481180985056
+  },
+  {
+    "file": "speaker015_utt02_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt02_seg0021_noisy.wav",
+        "lag_samples": 20553,
+        "correlation": 0.9150688186162297,
+        "overlap_samples": 27447,
+        "coarse_correlation_abs": 0.8113689221155307
+      },
+      {
+        "reference": "speaker005_utt01_seg0005_noisy.wav",
+        "lag_samples": -23207,
+        "correlation": 0.8788948572650228,
+        "overlap_samples": 24793,
+        "coarse_correlation_abs": 0.8022667311034233
+      },
+      {
+        "reference": "speaker030_utt01_seg0005_noisy.wav",
+        "lag_samples": 27673,
+        "correlation": 0.792789752474827,
+        "overlap_samples": 20327,
+        "coarse_correlation_abs": 0.7087850051756518
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6203904609369275
+  },
+  {
+    "file": "speaker015_utt02_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker021_utt02_seg0010_noisy.wav",
+        "lag_samples": -5345,
+        "correlation": 0.9901821143890431,
+        "overlap_samples": 42655,
+        "coarse_correlation_abs": 0.8259208973392359
+      },
+      {
+        "reference": "speaker001_utt01_seg0023_noisy.wav",
+        "lag_samples": -4800,
+        "correlation": 0.9862677759489865,
+        "overlap_samples": 43200,
+        "coarse_correlation_abs": 0.9854796976528681
+      },
+      {
+        "reference": "speaker020_utt01_seg0006_noisy.wav",
+        "lag_samples": -7415,
+        "correlation": 0.9857322928908104,
+        "overlap_samples": 40585,
+        "coarse_correlation_abs": 0.8178908486159115
+      },
+      {
+        "reference": "speaker017_utt02_seg0012_noisy.wav",
+        "lag_samples": -16577,
+        "correlation": 0.983960664885942,
+        "overlap_samples": 31423,
+        "coarse_correlation_abs": 0.8173955496522481
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7028484716076737
+  },
+  {
+    "file": "speaker015_utt02_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker014_utt01_seg0010_noisy.wav",
+        "lag_samples": 2415,
+        "correlation": 0.7879765073785765,
+        "overlap_samples": 45585,
+        "coarse_correlation_abs": 0.7830818830834504
+      },
+      {
+        "reference": "speaker019_utt01_seg0011_noisy.wav",
+        "lag_samples": -17066,
+        "correlation": 0.7726061914392055,
+        "overlap_samples": 30934,
+        "coarse_correlation_abs": 0.7534283433499335
+      },
+      {
+        "reference": "speaker030_utt02_seg0013_noisy.wav",
+        "lag_samples": -14413,
+        "correlation": 0.7703106838365573,
+        "overlap_samples": 33587,
+        "coarse_correlation_abs": 0.7668695912271464
+      },
+      {
+        "reference": "speaker039_utt01_seg0012_noisy.wav",
+        "lag_samples": -16383,
+        "correlation": 0.7469936384135072,
+        "overlap_samples": 31617,
+        "coarse_correlation_abs": 0.7408325865182933
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.10364677742150225
+  },
+  {
+    "file": "speaker015_utt02_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker027_utt01_seg0020_noisy.wav",
+        "lag_samples": 14636,
+        "correlation": -0.650219984826556,
+        "overlap_samples": 33364,
+        "coarse_correlation_abs": 0.6684901699161905
+      },
+      {
+        "reference": "speaker039_utt01_seg0008_noisy.wav",
+        "lag_samples": -4796,
+        "correlation": 0.6211096055113173,
+        "overlap_samples": 43204,
+        "coarse_correlation_abs": 0.5622441621377746
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5051967982966369
+  },
+  {
+    "file": "speaker015_utt02_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0003_noisy.wav",
+        "lag_samples": -24625,
+        "correlation": 0.9852414285129164,
+        "overlap_samples": 23375,
+        "coarse_correlation_abs": 0.980041247483571
+      },
+      {
+        "reference": "speaker026_utt02_seg0012_noisy.wav",
+        "lag_samples": -25003,
+        "correlation": 0.9795008441365718,
+        "overlap_samples": 22997,
+        "coarse_correlation_abs": 0.9760878129682554
+      },
+      {
+        "reference": "speaker030_utt01_seg0008_noisy.wav",
+        "lag_samples": -18708,
+        "correlation": 0.9633688707165244,
+        "overlap_samples": 29292,
+        "coarse_correlation_abs": 0.9635244363484571
+      },
+      {
+        "reference": "speaker006_utt02_seg0012_noisy.wav",
+        "lag_samples": -2179,
+        "correlation": 0.9522477972719653,
+        "overlap_samples": 45821,
+        "coarse_correlation_abs": 0.9470405410413205
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5728835631526199
+  },
+  {
+    "file": "speaker015_utt02_seg0011_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker027_utt01_seg0011_noisy.wav",
+        "lag_samples": -4864,
+        "correlation": 0.5821615355279216,
+        "overlap_samples": 43136,
+        "coarse_correlation_abs": 0.6109757268129065
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.16127272751710386
+  },
+  {
+    "file": "speaker015_utt02_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker035_utt02_seg0007_noisy.wav",
+        "lag_samples": -18509,
+        "correlation": 0.8969889345697666,
+        "overlap_samples": 29491,
+        "coarse_correlation_abs": 0.895755704702993
+      },
+      {
+        "reference": "speaker034_utt02_seg0002_noisy.wav",
+        "lag_samples": 30146,
+        "correlation": 0.8615028614428946,
+        "overlap_samples": 17854,
+        "coarse_correlation_abs": 0.8538493294385632
+      },
+      {
+        "reference": "speaker008_utt02_seg0002_noisy.wav",
+        "lag_samples": -21127,
+        "correlation": 0.685557201496079,
+        "overlap_samples": 26873,
+        "coarse_correlation_abs": 0.6849311434840385
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.301627651750472
+  },
+  {
+    "file": "speaker015_utt02_seg0013_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0024_noisy.wav",
+        "lag_samples": 12895,
+        "correlation": 0.8646737593726762,
+        "overlap_samples": 35105,
+        "coarse_correlation_abs": 0.8484568250806449
+      },
+      {
+        "reference": "speaker023_utt01_seg0011_noisy.wav",
+        "lag_samples": -11736,
+        "correlation": 0.8038796431958769,
+        "overlap_samples": 36264,
+        "coarse_correlation_abs": 0.8041426130446538
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4264351379833293
+  },
+  {
+    "file": "speaker015_utt02_seg0015_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0001_noisy.wav",
+        "lag_samples": 28080,
+        "correlation": 0.9964228144542228,
+        "overlap_samples": 19920,
+        "coarse_correlation_abs": 0.995001942378324
+      },
+      {
+        "reference": "speaker024_utt02_seg0013_noisy.wav",
+        "lag_samples": 16564,
+        "correlation": 0.9943950878451101,
+        "overlap_samples": 31436,
+        "coarse_correlation_abs": 0.9946024439825614
+      },
+      {
+        "reference": "speaker011_utt01_seg0001_noisy.wav",
+        "lag_samples": 756,
+        "correlation": 0.9942412586906209,
+        "overlap_samples": 47244,
+        "coarse_correlation_abs": 0.9949505385576904
+      },
+      {
+        "reference": "speaker031_utt02_seg0012_noisy.wav",
+        "lag_samples": 1169,
+        "correlation": 0.9926757442166785,
+        "overlap_samples": 46831,
+        "coarse_correlation_abs": 0.9919846188174104
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7829257347590178
+  },
+  {
+    "file": "speaker015_utt02_seg0016_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt01_seg0030_noisy.wav",
+        "lag_samples": 26627,
+        "correlation": 0.9563608972804845,
+        "overlap_samples": 21373,
+        "coarse_correlation_abs": 0.8220332473834301
+      },
+      {
+        "reference": "speaker001_utt01_seg0029_noisy.wav",
+        "lag_samples": -3512,
+        "correlation": 0.9442961498438597,
+        "overlap_samples": 44488,
+        "coarse_correlation_abs": 0.9143168041220967
+      },
+      {
+        "reference": "speaker012_utt01_seg0006_noisy.wav",
+        "lag_samples": 19355,
+        "correlation": 0.9283163574762304,
+        "overlap_samples": 28645,
+        "coarse_correlation_abs": 0.7723471483946327
+      },
+      {
+        "reference": "speaker004_utt02_seg0002_noisy.wav",
+        "lag_samples": 1304,
+        "correlation": 0.8955398417355473,
+        "overlap_samples": 46696,
+        "coarse_correlation_abs": 0.8426442256455663
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6496077210069712
+  },
+  {
+    "file": "speaker016_utt01_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker024_utt01_seg0008_noisy.wav",
+        "lag_samples": 3702,
+        "correlation": 0.7863433902225917,
+        "overlap_samples": 44298,
+        "coarse_correlation_abs": 0.7537757298919853
+      },
+      {
+        "reference": "speaker011_utt02_seg0007_noisy.wav",
+        "lag_samples": -14841,
+        "correlation": 0.7858696995737094,
+        "overlap_samples": 33159,
+        "coarse_correlation_abs": 0.7859475304303829
+      },
+      {
+        "reference": "speaker010_utt02_seg0015_noisy.wav",
+        "lag_samples": -4461,
+        "correlation": 0.7503822931694093,
+        "overlap_samples": 43539,
+        "coarse_correlation_abs": 0.7613095337966804
+      },
+      {
+        "reference": "speaker039_utt02_seg0003_noisy.wav",
+        "lag_samples": -27129,
+        "correlation": -0.5464849589901072,
+        "overlap_samples": 20871,
+        "coarse_correlation_abs": 0.5833566068260027
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.17331352376628104
+  },
+  {
+    "file": "speaker016_utt01_seg0002_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker032_utt02_seg0015_noisy.wav",
+        "lag_samples": 11851,
+        "correlation": 0.8781870750423748,
+        "overlap_samples": 36149,
+        "coarse_correlation_abs": 0.8137822072892774
+      },
+      {
+        "reference": "speaker019_utt02_seg0011_noisy.wav",
+        "lag_samples": -3543,
+        "correlation": 0.8781426559141883,
+        "overlap_samples": 44457,
+        "coarse_correlation_abs": 0.8122443207166534
+      },
+      {
+        "reference": "speaker001_utt02_seg0004_noisy.wav",
+        "lag_samples": 10083,
+        "correlation": 0.863318248398677,
+        "overlap_samples": 37917,
+        "coarse_correlation_abs": 0.7988269252050741
+      },
+      {
+        "reference": "speaker004_utt01_seg0012_noisy.wav",
+        "lag_samples": 6296,
+        "correlation": 0.8511726209053575,
+        "overlap_samples": 41704,
+        "coarse_correlation_abs": 0.8500798045591254
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.43740292265688185
+  },
+  {
+    "file": "speaker016_utt01_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker003_utt02_seg0002_noisy.wav",
+        "lag_samples": -19185,
+        "correlation": 0.9173042532371828,
+        "overlap_samples": 28815,
+        "coarse_correlation_abs": 0.9069763783222072
+      },
+      {
+        "reference": "speaker038_utt02_seg0016_noisy.wav",
+        "lag_samples": -25855,
+        "correlation": 0.9165832962521301,
+        "overlap_samples": 22145,
+        "coarse_correlation_abs": 0.9093734699403604
+      },
+      {
+        "reference": "speaker005_utt02_seg0014_noisy.wav",
+        "lag_samples": -10650,
+        "correlation": 0.9117743160882281,
+        "overlap_samples": 37350,
+        "coarse_correlation_abs": 0.8764352711842303
+      },
+      {
+        "reference": "speaker027_utt01_seg0018_noisy.wav",
+        "lag_samples": 12296,
+        "correlation": 0.8882835856959028,
+        "overlap_samples": 35704,
+        "coarse_correlation_abs": 0.8902627211048847
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4136395253749185
+  },
+  {
+    "file": "speaker016_utt01_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt02_seg0021_noisy.wav",
+        "lag_samples": -5830,
+        "correlation": 0.9227362989005827,
+        "overlap_samples": 42170,
+        "coarse_correlation_abs": 0.5358101276255368
+      },
+      {
+        "reference": "speaker020_utt01_seg0011_noisy.wav",
+        "lag_samples": 6809,
+        "correlation": 0.9182532731151051,
+        "overlap_samples": 41191,
+        "coarse_correlation_abs": 0.7970386437901799
+      },
+      {
+        "reference": "speaker023_utt02_seg0018_noisy.wav",
+        "lag_samples": 604,
+        "correlation": 0.9056135373072745,
+        "overlap_samples": 47396,
+        "coarse_correlation_abs": 0.9050072559328469
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6104740082405399
+  },
+  {
+    "file": "speaker016_utt01_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker029_utt01_seg0003_noisy.wav",
+        "lag_samples": -11668,
+        "correlation": 0.890434498337146,
+        "overlap_samples": 36332,
+        "coarse_correlation_abs": 0.8929589420895322
+      },
+      {
+        "reference": "speaker039_utt01_seg0006_noisy.wav",
+        "lag_samples": 12212,
+        "correlation": 0.8856240805298968,
+        "overlap_samples": 35788,
+        "coarse_correlation_abs": 0.8826590070004942
+      },
+      {
+        "reference": "speaker032_utt01_seg0006_noisy.wav",
+        "lag_samples": -30284,
+        "correlation": 0.8819800696880066,
+        "overlap_samples": 17716,
+        "coarse_correlation_abs": 0.8847119119210444
+      },
+      {
+        "reference": "speaker036_utt02_seg0016_noisy.wav",
+        "lag_samples": -11232,
+        "correlation": 0.8795938234223615,
+        "overlap_samples": 36768,
+        "coarse_correlation_abs": 0.8773519800273797
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4330824755046663
+  },
+  {
+    "file": "speaker016_utt01_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker004_utt02_seg0003_noisy.wav",
+        "lag_samples": -30807,
+        "correlation": 0.7196830002685429,
+        "overlap_samples": 17193,
+        "coarse_correlation_abs": 0.62844529252527
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.16589174784751434
+  },
+  {
+    "file": "speaker016_utt01_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker029_utt02_seg0016_noisy.wav",
+        "lag_samples": -864,
+        "correlation": 0.712370141081114,
+        "overlap_samples": 47136,
+        "coarse_correlation_abs": 0.7181261923310637
+      },
+      {
+        "reference": "speaker020_utt02_seg0015_noisy.wav",
+        "lag_samples": -16348,
+        "correlation": 0.7018677778338253,
+        "overlap_samples": 31652,
+        "coarse_correlation_abs": 0.7072045579100935
+      },
+      {
+        "reference": "speaker021_utt02_seg0001_noisy.wav",
+        "lag_samples": -5211,
+        "correlation": 0.6969929397138654,
+        "overlap_samples": 42789,
+        "coarse_correlation_abs": 0.6925254203555095
+      },
+      {
+        "reference": "speaker026_utt02_seg0002_noisy.wav",
+        "lag_samples": -8547,
+        "correlation": 0.664976766371749,
+        "overlap_samples": 39453,
+        "coarse_correlation_abs": 0.6645448758742889
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.03418100684581106
+  },
+  {
+    "file": "speaker016_utt01_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker018_utt02_seg0001_noisy.wav",
+        "lag_samples": 17849,
+        "correlation": 0.9623850236784458,
+        "overlap_samples": 30151,
+        "coarse_correlation_abs": 0.9445561435965186
+      },
+      {
+        "reference": "speaker026_utt01_seg0006_noisy.wav",
+        "lag_samples": 31136,
+        "correlation": 0.9605778000182672,
+        "overlap_samples": 16864,
+        "coarse_correlation_abs": 0.9681351207693788
+      },
+      {
+        "reference": "speaker012_utt01_seg0008_noisy.wav",
+        "lag_samples": -20655,
+        "correlation": 0.9580966444823013,
+        "overlap_samples": 27345,
+        "coarse_correlation_abs": 0.9420072667794097
+      },
+      {
+        "reference": "speaker001_utt01_seg0013_noisy.wav",
+        "lag_samples": 26648,
+        "correlation": 0.9537433383048433,
+        "overlap_samples": 21352,
+        "coarse_correlation_abs": 0.9625953838099467
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6765959570725033
+  },
+  {
+    "file": "speaker016_utt01_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0010_noisy.wav",
+        "lag_samples": -12842,
+        "correlation": 0.8089667327221622,
+        "overlap_samples": 35158,
+        "coarse_correlation_abs": 0.6694571973658938
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.18332854189139142
+  },
+  {
+    "file": "speaker016_utt01_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker006_utt01_seg0009_noisy.wav",
+        "lag_samples": 5433,
+        "correlation": 0.6707132729596103,
+        "overlap_samples": 42567,
+        "coarse_correlation_abs": 0.5238712856343051
+      },
+      {
+        "reference": "speaker029_utt02_seg0011_noisy.wav",
+        "lag_samples": -15353,
+        "correlation": 0.5599707822427532,
+        "overlap_samples": 32647,
+        "coarse_correlation_abs": 0.39859967118850254
+      },
+      {
+        "reference": "speaker008_utt01_seg0017_noisy.wav",
+        "lag_samples": -22952,
+        "correlation": 0.5296191800737734,
+        "overlap_samples": 25048,
+        "coarse_correlation_abs": 0.4507416380815394
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.21018093841018967
+  },
+  {
+    "file": "speaker016_utt01_seg0011_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker020_utt02_seg0015_noisy.wav",
+        "lag_samples": -7955,
+        "correlation": 0.6352697185185103,
+        "overlap_samples": 40045,
+        "coarse_correlation_abs": 0.6305092378334632
+      },
+      {
+        "reference": "speaker023_utt01_seg0001_noisy.wav",
+        "lag_samples": 31970,
+        "correlation": 0.6330947357359862,
+        "overlap_samples": 16030,
+        "coarse_correlation_abs": 0.616941313191947
+      },
+      {
+        "reference": "speaker026_utt02_seg0002_noisy.wav",
+        "lag_samples": -154,
+        "correlation": 0.6193379890185582,
+        "overlap_samples": 47846,
+        "coarse_correlation_abs": 0.5983680274027025
+      },
+      {
+        "reference": "speaker034_utt01_seg0009_noisy.wav",
+        "lag_samples": 4762,
+        "correlation": 0.6159445401320935,
+        "overlap_samples": 43238,
+        "coarse_correlation_abs": 0.5912894549939738
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.01935521741120191
+  },
+  {
+    "file": "speaker016_utt01_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker028_utt01_seg0013_noisy.wav",
+        "lag_samples": -23432,
+        "correlation": 0.7548380268067432,
+        "overlap_samples": 24568,
+        "coarse_correlation_abs": 0.7498559705776813
+      },
+      {
+        "reference": "speaker038_utt01_seg0010_noisy.wav",
+        "lag_samples": -22787,
+        "correlation": 0.7430876014106099,
+        "overlap_samples": 25213,
+        "coarse_correlation_abs": 0.712198717081238
+      },
+      {
+        "reference": "speaker005_utt01_seg0018_noisy.wav",
+        "lag_samples": -724,
+        "correlation": 0.7185966121175518,
+        "overlap_samples": 47276,
+        "coarse_correlation_abs": 0.7084680438927592
+      },
+      {
+        "reference": "speaker010_utt02_seg0005_noisy.wav",
+        "lag_samples": -3680,
+        "correlation": 0.7185660398512773,
+        "overlap_samples": 44320,
+        "coarse_correlation_abs": 0.7067859827939266
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.14173396183374048
+  },
+  {
+    "file": "speaker016_utt01_seg0013_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt01_seg0001_noisy.wav",
+        "lag_samples": 19831,
+        "correlation": 0.882223789868164,
+        "overlap_samples": 28169,
+        "coarse_correlation_abs": 0.8609496572351184
+      },
+      {
+        "reference": "speaker025_utt01_seg0006_noisy.wav",
+        "lag_samples": -22877,
+        "correlation": 0.8749717171243369,
+        "overlap_samples": 25123,
+        "coarse_correlation_abs": 0.8522803036850263
+      },
+      {
+        "reference": "speaker003_utt02_seg0006_noisy.wav",
+        "lag_samples": -5949,
+        "correlation": 0.86939109895224,
+        "overlap_samples": 42051,
+        "coarse_correlation_abs": 0.8478393843655838
+      },
+      {
+        "reference": "speaker012_utt02_seg0019_noisy.wav",
+        "lag_samples": -7202,
+        "correlation": 0.8670787945851055,
+        "overlap_samples": 40798,
+        "coarse_correlation_abs": 0.8671509558125408
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.41360586126560733
+  },
+  {
+    "file": "speaker016_utt01_seg0014_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt02_seg0004_noisy.wav",
+        "lag_samples": 30648,
+        "correlation": 0.8072712876918164,
+        "overlap_samples": 17352,
+        "coarse_correlation_abs": 0.7364604347558769
+      },
+      {
+        "reference": "speaker001_utt01_seg0030_noisy.wav",
+        "lag_samples": -5903,
+        "correlation": 0.7719358431518624,
+        "overlap_samples": 42097,
+        "coarse_correlation_abs": 0.6845293846370197
+      },
+      {
+        "reference": "speaker030_utt01_seg0003_noisy.wav",
+        "lag_samples": -28772,
+        "correlation": 0.7620873126883837,
+        "overlap_samples": 19228,
+        "coarse_correlation_abs": 0.7184118780976284
+      },
+      {
+        "reference": "speaker026_utt02_seg0021_noisy.wav",
+        "lag_samples": -16787,
+        "correlation": 0.7385326058974975,
+        "overlap_samples": 31213,
+        "coarse_correlation_abs": 0.6502282348269111
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.09378212371220372
+  },
+  {
+    "file": "speaker016_utt01_seg0015_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker004_utt02_seg0007_noisy.wav",
+        "lag_samples": 14804,
+        "correlation": 0.5583774211079742,
+        "overlap_samples": 33196,
+        "coarse_correlation_abs": 0.5167717835004957
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.026194233819137963
+  },
+  {
+    "file": "speaker016_utt01_seg0016_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0017_noisy.wav",
+        "lag_samples": 28772,
+        "correlation": 0.7465691638716505,
+        "overlap_samples": 19228,
+        "coarse_correlation_abs": 0.7559580922767608
+      },
+      {
+        "reference": "speaker036_utt02_seg0001_noisy.wav",
+        "lag_samples": 29854,
+        "correlation": 0.7406736577075731,
+        "overlap_samples": 18146,
+        "coarse_correlation_abs": 0.653346341167676
+      },
+      {
+        "reference": "speaker023_utt01_seg0013_noisy.wav",
+        "lag_samples": 18005,
+        "correlation": 0.6982063133962562,
+        "overlap_samples": 29995,
+        "coarse_correlation_abs": 0.6806181582300959
+      },
+      {
+        "reference": "speaker012_utt02_seg0007_noisy.wav",
+        "lag_samples": 26667,
+        "correlation": 0.6974547721341587,
+        "overlap_samples": 21333,
+        "coarse_correlation_abs": 0.6780183031428465
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.08320127205110936
+  },
+  {
+    "file": "speaker016_utt01_seg0017_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker024_utt02_seg0002_noisy.wav",
+        "lag_samples": -29815,
+        "correlation": 0.843590732726213,
+        "overlap_samples": 18185,
+        "coarse_correlation_abs": 0.7523074584425246
+      },
+      {
+        "reference": "speaker027_utt02_seg0004_noisy.wav",
+        "lag_samples": 1360,
+        "correlation": 0.7928376972480451,
+        "overlap_samples": 46640,
+        "coarse_correlation_abs": 0.7243217568932553
+      },
+      {
+        "reference": "speaker011_utt01_seg0002_noisy.wav",
+        "lag_samples": 27176,
+        "correlation": 0.5404228760057338,
+        "overlap_samples": 20824,
+        "coarse_correlation_abs": 0.43043516660791936
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.37454554970884013
+  },
+  {
+    "file": "speaker016_utt01_seg0018_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker014_utt02_seg0020_noisy.wav",
+        "lag_samples": -29548,
+        "correlation": 0.6967488329457068,
+        "overlap_samples": 18452,
+        "coarse_correlation_abs": 0.6624328301409667
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.05518065792254724
+  },
+  {
+    "file": "speaker016_utt02_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker013_utt01_seg0010_noisy.wav",
+        "lag_samples": -19986,
+        "correlation": 0.7598919116102699,
+        "overlap_samples": 28014,
+        "coarse_correlation_abs": 0.7392500336469672
+      },
+      {
+        "reference": "speaker034_utt01_seg0005_noisy.wav",
+        "lag_samples": -28043,
+        "correlation": 0.7264061406628544,
+        "overlap_samples": 19957,
+        "coarse_correlation_abs": 0.7259686809828861
+      },
+      {
+        "reference": "speaker001_utt02_seg0008_noisy.wav",
+        "lag_samples": -4057,
+        "correlation": 0.6871291772744427,
+        "overlap_samples": 43943,
+        "coarse_correlation_abs": 0.6843839736668097
+      },
+      {
+        "reference": "speaker010_utt02_seg0014_noisy.wav",
+        "lag_samples": -26922,
+        "correlation": 0.6606965707008995,
+        "overlap_samples": 21078,
+        "coarse_correlation_abs": 0.6493257295107894
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.09255692694481933
+  },
+  {
+    "file": "speaker016_utt02_seg0002_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker009_utt02_seg0002_noisy.wav",
+        "lag_samples": -31976,
+        "correlation": 0.9357959855064749,
+        "overlap_samples": 16024,
+        "coarse_correlation_abs": 0.9395622457296547
+      },
+      {
+        "reference": "speaker023_utt01_seg0007_noisy.wav",
+        "lag_samples": -31949,
+        "correlation": 0.9238628292051936,
+        "overlap_samples": 16051,
+        "coarse_correlation_abs": 0.9118381278849441
+      },
+      {
+        "reference": "speaker031_utt02_seg0012_noisy.wav",
+        "lag_samples": -31940,
+        "correlation": 0.9201987840989609,
+        "overlap_samples": 16060,
+        "coarse_correlation_abs": 0.9233349927134769
+      },
+      {
+        "reference": "speaker012_utt02_seg0024_noisy.wav",
+        "lag_samples": -31703,
+        "correlation": 0.9197324255623702,
+        "overlap_samples": 16297,
+        "coarse_correlation_abs": 0.9203012623523867
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.17415990842467768
+  },
+  {
+    "file": "speaker016_utt02_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker006_utt02_seg0012_noisy.wav",
+        "lag_samples": 22189,
+        "correlation": 0.75961377402002,
+        "overlap_samples": 25811,
+        "coarse_correlation_abs": 0.7666763535906047
+      },
+      {
+        "reference": "speaker022_utt01_seg0013_noisy.wav",
+        "lag_samples": 23299,
+        "correlation": 0.7573404839034559,
+        "overlap_samples": 24701,
+        "coarse_correlation_abs": 0.7657311546907523
+      },
+      {
+        "reference": "speaker035_utt01_seg0010_noisy.wav",
+        "lag_samples": 26862,
+        "correlation": 0.7563109899744512,
+        "overlap_samples": 21138,
+        "coarse_correlation_abs": 0.7498429904369697
+      },
+      {
+        "reference": "speaker034_utt02_seg0003_noisy.wav",
+        "lag_samples": 17586,
+        "correlation": 0.7487378347030161,
+        "overlap_samples": 30414,
+        "coarse_correlation_abs": 0.7482926650471217
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.07248539754740013
+  },
+  {
+    "file": "speaker016_utt02_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker002_utt01_seg0012_noisy.wav",
+        "lag_samples": 25383,
+        "correlation": 0.5857181713059633,
+        "overlap_samples": 22617,
+        "coarse_correlation_abs": 0.38317765334976683
+      },
+      {
+        "reference": "speaker006_utt02_seg0001_noisy.wav",
+        "lag_samples": 9598,
+        "correlation": 0.5320293995250646,
+        "overlap_samples": 38402,
+        "coarse_correlation_abs": 0.27415718483779655
+      },
+      {
+        "reference": "speaker033_utt02_seg0001_noisy.wav",
+        "lag_samples": 18180,
+        "correlation": 0.46994412918582795,
+        "overlap_samples": 29820,
+        "coarse_correlation_abs": 0.3273714912586961
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.06101670627620381
+  },
+  {
+    "file": "speaker016_utt02_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker036_utt02_seg0002_noisy.wav",
+        "lag_samples": 3055,
+        "correlation": 0.9284869738000013,
+        "overlap_samples": 44945,
+        "coarse_correlation_abs": 0.9085778855429323
+      },
+      {
+        "reference": "speaker004_utt02_seg0009_noisy.wav",
+        "lag_samples": -26585,
+        "correlation": 0.9266727102744993,
+        "overlap_samples": 21415,
+        "coarse_correlation_abs": 0.9044984378966958
+      },
+      {
+        "reference": "speaker003_utt01_seg0007_noisy.wav",
+        "lag_samples": 5300,
+        "correlation": 0.9229285001576694,
+        "overlap_samples": 42700,
+        "coarse_correlation_abs": 0.9244405312792388
+      },
+      {
+        "reference": "speaker012_utt02_seg0025_noisy.wav",
+        "lag_samples": -24141,
+        "correlation": 0.9190736795133343,
+        "overlap_samples": 23859,
+        "coarse_correlation_abs": 0.9002725002279007
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5985322093278029
+  },
+  {
+    "file": "speaker016_utt02_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker039_utt01_seg0016_noisy.wav",
+        "lag_samples": 3441,
+        "correlation": 0.7380571087459277,
+        "overlap_samples": 44559,
+        "coarse_correlation_abs": 0.615884278661122
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.22516027411734021
+  },
+  {
+    "file": "speaker016_utt02_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker024_utt01_seg0011_noisy.wav",
+        "lag_samples": -19700,
+        "correlation": 0.9069274449213203,
+        "overlap_samples": 28300,
+        "coarse_correlation_abs": 0.6933555000519795
+      },
+      {
+        "reference": "speaker012_utt01_seg0022_noisy.wav",
+        "lag_samples": 6477,
+        "correlation": 0.8898576553758009,
+        "overlap_samples": 41523,
+        "coarse_correlation_abs": 0.6385489338041925
+      },
+      {
+        "reference": "speaker025_utt02_seg0019_noisy.wav",
+        "lag_samples": -17947,
+        "correlation": 0.8882956662624836,
+        "overlap_samples": 30053,
+        "coarse_correlation_abs": 0.5912981192420785
+      },
+      {
+        "reference": "speaker014_utt01_seg0002_noisy.wav",
+        "lag_samples": -30033,
+        "correlation": 0.8698584380151291,
+        "overlap_samples": 17967,
+        "coarse_correlation_abs": 0.5264366292500805
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.44239877846461156
+  },
+  {
+    "file": "speaker016_utt02_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker021_utt02_seg0007_noisy.wav",
+        "lag_samples": -11561,
+        "correlation": 0.9427577328196128,
+        "overlap_samples": 36439,
+        "coarse_correlation_abs": 0.8228281513490371
+      },
+      {
+        "reference": "speaker018_utt02_seg0015_noisy.wav",
+        "lag_samples": -6271,
+        "correlation": 0.9220124592184913,
+        "overlap_samples": 41729,
+        "coarse_correlation_abs": 0.7915944238334854
+      },
+      {
+        "reference": "speaker012_utt01_seg0021_noisy.wav",
+        "lag_samples": -7696,
+        "correlation": 0.8403347377673253,
+        "overlap_samples": 40304,
+        "coarse_correlation_abs": 0.8013252658714726
+      },
+      {
+        "reference": "speaker001_utt01_seg0027_noisy.wav",
+        "lag_samples": -23453,
+        "correlation": 0.8307947341468469,
+        "overlap_samples": 24547,
+        "coarse_correlation_abs": 0.7755205325402856
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5266446167175699
+  },
+  {
+    "file": "speaker016_utt02_seg0011_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker031_utt01_seg0018_noisy.wav",
+        "lag_samples": 19540,
+        "correlation": 0.921727679754187,
+        "overlap_samples": 28460,
+        "coarse_correlation_abs": 0.9242213403500922
+      },
+      {
+        "reference": "speaker019_utt01_seg0006_noisy.wav",
+        "lag_samples": 19626,
+        "correlation": 0.9200339053874707,
+        "overlap_samples": 28374,
+        "coarse_correlation_abs": 0.8662707976026457
+      },
+      {
+        "reference": "speaker001_utt02_seg0020_noisy.wav",
+        "lag_samples": 19681,
+        "correlation": 0.9162233320968136,
+        "overlap_samples": 28319,
+        "coarse_correlation_abs": 0.853660482177834
+      },
+      {
+        "reference": "speaker026_utt01_seg0028_noisy.wav",
+        "lag_samples": 29580,
+        "correlation": 0.9111130140159802,
+        "overlap_samples": 18420,
+        "coarse_correlation_abs": 0.9134677627070492
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.2220426755272259
+  },
+  {
+    "file": "speaker016_utt02_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker023_utt02_seg0013_noisy.wav",
+        "lag_samples": 10589,
+        "correlation": 0.8648128116117622,
+        "overlap_samples": 37411,
+        "coarse_correlation_abs": 0.8609123257789826
+      },
+      {
+        "reference": "speaker035_utt01_seg0004_noisy.wav",
+        "lag_samples": 19536,
+        "correlation": 0.847428270909527,
+        "overlap_samples": 28464,
+        "coarse_correlation_abs": 0.8498484116403503
+      },
+      {
+        "reference": "speaker030_utt01_seg0017_noisy.wav",
+        "lag_samples": -19396,
+        "correlation": 0.7607781583617275,
+        "overlap_samples": 28604,
+        "coarse_correlation_abs": 0.7608875699259352
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.38679578622924926
+  },
+  {
+    "file": "speaker037_utt01_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt01_seg0018_noisy.wav",
+        "lag_samples": 16483,
+        "correlation": 0.9322609374118159,
+        "overlap_samples": 31517,
+        "coarse_correlation_abs": 0.9005419303951134
+      },
+      {
+        "reference": "speaker027_utt02_seg0007_noisy.wav",
+        "lag_samples": -28123,
+        "correlation": 0.9253153279161374,
+        "overlap_samples": 19877,
+        "coarse_correlation_abs": 0.8933747707722038
+      },
+      {
+        "reference": "speaker018_utt01_seg0001_noisy.wav",
+        "lag_samples": -31366,
+        "correlation": 0.9247770726096181,
+        "overlap_samples": 16634,
+        "coarse_correlation_abs": 0.9247168310026577
+      },
+      {
+        "reference": "speaker036_utt01_seg0003_noisy.wav",
+        "lag_samples": -19263,
+        "correlation": 0.9206341208153814,
+        "overlap_samples": 28737,
+        "coarse_correlation_abs": 0.8918904762550525
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5072242789663531
+  },
+  {
+    "file": "speaker037_utt01_seg0002_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker002_utt02_seg0014_noisy.wav",
+        "lag_samples": -27181,
+        "correlation": 0.890049685887013,
+        "overlap_samples": 20819,
+        "coarse_correlation_abs": 0.7827760876115564
+      },
+      {
+        "reference": "speaker006_utt02_seg0011_noisy.wav",
+        "lag_samples": 1085,
+        "correlation": 0.888735445260273,
+        "overlap_samples": 46915,
+        "coarse_correlation_abs": 0.7564991935558351
+      },
+      {
+        "reference": "speaker022_utt02_seg0005_noisy.wav",
+        "lag_samples": -13677,
+        "correlation": 0.8763444644750784,
+        "overlap_samples": 34323,
+        "coarse_correlation_abs": 0.7529267645174966
+      },
+      {
+        "reference": "speaker001_utt02_seg0011_noisy.wav",
+        "lag_samples": 20051,
+        "correlation": 0.8565968773186494,
+        "overlap_samples": 27949,
+        "coarse_correlation_abs": 0.7360153747093737
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.471638113822194
+  },
+  {
+    "file": "speaker037_utt01_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0030_noisy.wav",
+        "lag_samples": -25409,
+        "correlation": 0.8794914671601337,
+        "overlap_samples": 22591,
+        "coarse_correlation_abs": 0.8463465075173748
+      },
+      {
+        "reference": "speaker038_utt01_seg0007_noisy.wav",
+        "lag_samples": 2371,
+        "correlation": 0.8257804603186277,
+        "overlap_samples": 45629,
+        "coarse_correlation_abs": 0.7572706864373767
+      },
+      {
+        "reference": "speaker018_utt02_seg0013_noisy.wav",
+        "lag_samples": -2414,
+        "correlation": 0.8159215844563159,
+        "overlap_samples": 45586,
+        "coarse_correlation_abs": 0.6471922806240348
+      },
+      {
+        "reference": "speaker010_utt02_seg0016_noisy.wav",
+        "lag_samples": 16388,
+        "correlation": 0.8139413811967213,
+        "overlap_samples": 31612,
+        "coarse_correlation_abs": 0.7714971324005556
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.11448702407160563
+  },
+  {
+    "file": "speaker037_utt01_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker036_utt01_seg0010_noisy.wav",
+        "lag_samples": 22312,
+        "correlation": 0.976567021829512,
+        "overlap_samples": 25688,
+        "coarse_correlation_abs": 0.977355012457446
+      },
+      {
+        "reference": "speaker011_utt02_seg0008_noisy.wav",
+        "lag_samples": 20680,
+        "correlation": 0.9522169941143624,
+        "overlap_samples": 27320,
+        "coarse_correlation_abs": 0.9558770812876369
+      },
+      {
+        "reference": "speaker017_utt02_seg0001_noisy.wav",
+        "lag_samples": -9213,
+        "correlation": -0.9408549500508688,
+        "overlap_samples": 38787,
+        "coarse_correlation_abs": 0.9458854058119445
+      },
+      {
+        "reference": "speaker023_utt01_seg0016_noisy.wav",
+        "lag_samples": 19160,
+        "correlation": 0.9309581202254418,
+        "overlap_samples": 28840,
+        "coarse_correlation_abs": 0.9312682030177235
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4921483877998164
+  },
+  {
+    "file": "speaker037_utt01_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker017_utt02_seg0012_noisy.wav",
+        "lag_samples": -19353,
+        "correlation": 0.9625807672961098,
+        "overlap_samples": 28647,
+        "coarse_correlation_abs": 0.8034714300262105
+      },
+      {
+        "reference": "speaker001_utt01_seg0023_noisy.wav",
+        "lag_samples": -7576,
+        "correlation": 0.9624281613190298,
+        "overlap_samples": 40424,
+        "coarse_correlation_abs": 0.9675358486806702
+      },
+      {
+        "reference": "speaker020_utt01_seg0006_noisy.wav",
+        "lag_samples": -10191,
+        "correlation": 0.9609191004694977,
+        "overlap_samples": 37809,
+        "coarse_correlation_abs": 0.8024273026040569
+      },
+      {
+        "reference": "speaker029_utt02_seg0017_noisy.wav",
+        "lag_samples": -5700,
+        "correlation": 0.9479545148782534,
+        "overlap_samples": 42300,
+        "coarse_correlation_abs": 0.9445486242948629
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5658660943012176
+  },
+  {
+    "file": "speaker037_utt01_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker018_utt02_seg0001_noisy.wav",
+        "lag_samples": -11692,
+        "correlation": 0.9943727485484751,
+        "overlap_samples": 36308,
+        "coarse_correlation_abs": 0.9944143289079924
+      },
+      {
+        "reference": "speaker025_utt01_seg0004_noisy.wav",
+        "lag_samples": 31756,
+        "correlation": 0.9860119580889692,
+        "overlap_samples": 16244,
+        "coarse_correlation_abs": 0.9866106116926738
+      },
+      {
+        "reference": "speaker008_utt01_seg0018_noisy.wav",
+        "lag_samples": 14348,
+        "correlation": 0.9824088946228612,
+        "overlap_samples": 33652,
+        "coarse_correlation_abs": 0.9832896748331306
+      },
+      {
+        "reference": "speaker026_utt01_seg0006_noisy.wav",
+        "lag_samples": 1456,
+        "correlation": 0.9707987057716407,
+        "overlap_samples": 46544,
+        "coarse_correlation_abs": 0.978311721712039
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.748277726047842
+  },
+  {
+    "file": "speaker037_utt01_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt01_seg0007_noisy.wav",
+        "lag_samples": -27904,
+        "correlation": 0.990508560672409,
+        "overlap_samples": 20096,
+        "coarse_correlation_abs": 0.9918868819359827
+      },
+      {
+        "reference": "speaker032_utt01_seg0006_noisy.wav",
+        "lag_samples": -4500,
+        "correlation": 0.981445926785858,
+        "overlap_samples": 43500,
+        "coarse_correlation_abs": 0.9843781055960816
+      },
+      {
+        "reference": "speaker029_utt01_seg0003_noisy.wav",
+        "lag_samples": 14116,
+        "correlation": 0.9775146810802313,
+        "overlap_samples": 33884,
+        "coarse_correlation_abs": 0.9816726939147057
+      },
+      {
+        "reference": "speaker036_utt02_seg0004_noisy.wav",
+        "lag_samples": 27684,
+        "correlation": 0.9593509876205338,
+        "overlap_samples": 20316,
+        "coarse_correlation_abs": 0.9604765224885692
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7039656278115114
+  },
+  {
+    "file": "speaker037_utt01_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker004_utt01_seg0007_noisy.wav",
+        "lag_samples": -22087,
+        "correlation": 0.9417993190111775,
+        "overlap_samples": 25913,
+        "coarse_correlation_abs": 0.6876567534782798
+      },
+      {
+        "reference": "speaker024_utt01_seg0011_noisy.wav",
+        "lag_samples": -13621,
+        "correlation": 0.9389417987302568,
+        "overlap_samples": 34379,
+        "coarse_correlation_abs": 0.7031615874241391
+      },
+      {
+        "reference": "speaker012_utt01_seg0022_noisy.wav",
+        "lag_samples": 12556,
+        "correlation": 0.9358918748590087,
+        "overlap_samples": 35444,
+        "coarse_correlation_abs": 0.7984835816921162
+      },
+      {
+        "reference": "speaker025_utt02_seg0019_noisy.wav",
+        "lag_samples": -11868,
+        "correlation": 0.925852168854324,
+        "overlap_samples": 36132,
+        "coarse_correlation_abs": 0.7295646051794176
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5386258133440399
+  },
+  {
+    "file": "speaker037_utt01_seg0011_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0017_noisy.wav",
+        "lag_samples": -2959,
+        "correlation": 0.7645347554022941,
+        "overlap_samples": 45041,
+        "coarse_correlation_abs": 0.7393122291197386
+      },
+      {
+        "reference": "speaker017_utt01_seg0006_noisy.wav",
+        "lag_samples": -19539,
+        "correlation": 0.7499433727270509,
+        "overlap_samples": 28461,
+        "coarse_correlation_abs": 0.7234301106979457
+      },
+      {
+        "reference": "speaker013_utt02_seg0001_noisy.wav",
+        "lag_samples": -20481,
+        "correlation": 0.7389206909174197,
+        "overlap_samples": 27519,
+        "coarse_correlation_abs": 0.7114923547617159
+      },
+      {
+        "reference": "speaker012_utt02_seg0007_noisy.wav",
+        "lag_samples": -5064,
+        "correlation": 0.7270517003701269,
+        "overlap_samples": 42936,
+        "coarse_correlation_abs": 0.7296215593216531
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.09073914302974148
+  },
+  {
+    "file": "speaker037_utt01_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker029_utt01_seg0005_noisy.wav",
+        "lag_samples": -27605,
+        "correlation": 0.9373193110149257,
+        "overlap_samples": 20395,
+        "coarse_correlation_abs": 0.4590290106847161
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.27827356621024957
+  },
+  {
+    "file": "speaker037_utt01_seg0013_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker005_utt01_seg0018_noisy.wav",
+        "lag_samples": -12549,
+        "correlation": 0.8873607652310598,
+        "overlap_samples": 35451,
+        "coarse_correlation_abs": 0.8523771542119436
+      },
+      {
+        "reference": "speaker028_utt01_seg0013_noisy.wav",
+        "lag_samples": 16041,
+        "correlation": 0.869810995554115,
+        "overlap_samples": 31959,
+        "coarse_correlation_abs": 0.839664282665529
+      },
+      {
+        "reference": "speaker011_utt02_seg0014_noisy.wav",
+        "lag_samples": -14017,
+        "correlation": 0.8688276434376851,
+        "overlap_samples": 33983,
+        "coarse_correlation_abs": 0.8318367742198404
+      },
+      {
+        "reference": "speaker021_utt01_seg0018_noisy.wav",
+        "lag_samples": 3477,
+        "correlation": 0.8607750136098556,
+        "overlap_samples": 44523,
+        "coarse_correlation_abs": 0.8159160576465834
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.2666603959293081
+  },
+  {
+    "file": "speaker037_utt01_seg0014_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0005_noisy.wav",
+        "lag_samples": 28698,
+        "correlation": 0.92995477067732,
+        "overlap_samples": 19302,
+        "coarse_correlation_abs": 0.7914084126034031
+      },
+      {
+        "reference": "speaker001_utt01_seg0009_noisy.wav",
+        "lag_samples": -17527,
+        "correlation": 0.9131965835942766,
+        "overlap_samples": 30473,
+        "coarse_correlation_abs": 0.7908511088626412
+      },
+      {
+        "reference": "speaker012_utt02_seg0018_noisy.wav",
+        "lag_samples": -26021,
+        "correlation": 0.9088812445708899,
+        "overlap_samples": 21979,
+        "coarse_correlation_abs": 0.7713758830047667
+      },
+      {
+        "reference": "speaker014_utt01_seg0014_noisy.wav",
+        "lag_samples": -19284,
+        "correlation": 0.8761290686193532,
+        "overlap_samples": 28716,
+        "coarse_correlation_abs": 0.8477087166247194
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4608924021873937
+  },
+  {
+    "file": "speaker037_utt01_seg0015_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker028_utt02_seg0007_noisy.wav",
+        "lag_samples": -7688,
+        "correlation": -0.9962999333213047,
+        "overlap_samples": 40312,
+        "coarse_correlation_abs": 0.9963568218826337
+      },
+      {
+        "reference": "speaker001_utt02_seg0017_noisy.wav",
+        "lag_samples": -30789,
+        "correlation": -0.9957103074329365,
+        "overlap_samples": 17211,
+        "coarse_correlation_abs": 0.9929805671805452
+      },
+      {
+        "reference": "speaker034_utt02_seg0011_noisy.wav",
+        "lag_samples": -5679,
+        "correlation": -0.9950759116266987,
+        "overlap_samples": 42321,
+        "coarse_correlation_abs": 0.991168331445237
+      },
+      {
+        "reference": "speaker009_utt02_seg0013_noisy.wav",
+        "lag_samples": -22604,
+        "correlation": 0.993214373135478,
+        "overlap_samples": 25396,
+        "coarse_correlation_abs": 0.9945535917674853
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5834708999749323
+  },
+  {
+    "file": "speaker037_utt01_seg0016_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker034_utt02_seg0013_noisy.wav",
+        "lag_samples": -21750,
+        "correlation": 0.9212248619415826,
+        "overlap_samples": 26250,
+        "coarse_correlation_abs": 0.8941163846565986
+      },
+      {
+        "reference": "speaker039_utt02_seg0003_noisy.wav",
+        "lag_samples": -6627,
+        "correlation": 0.8851603757703468,
+        "overlap_samples": 41373,
+        "coarse_correlation_abs": 0.8788375126042993
+      },
+      {
+        "reference": "speaker005_utt01_seg0034_noisy.wav",
+        "lag_samples": -747,
+        "correlation": 0.698832361727234,
+        "overlap_samples": 47253,
+        "coarse_correlation_abs": 0.7036398139085382
+      },
+      {
+        "reference": "speaker018_utt01_seg0007_noisy.wav",
+        "lag_samples": -16848,
+        "correlation": 0.532580504343532,
+        "overlap_samples": 31152,
+        "coarse_correlation_abs": 0.5665094977323201
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.28636030482033253
+  },
+  {
+    "file": "speaker037_utt01_seg0017_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0013_noisy.wav",
+        "lag_samples": 23630,
+        "correlation": 0.7976194540882076,
+        "overlap_samples": 24370,
+        "coarse_correlation_abs": 0.7799317458509957
+      },
+      {
+        "reference": "speaker018_utt02_seg0014_noisy.wav",
+        "lag_samples": 25348,
+        "correlation": 0.7678355681302581,
+        "overlap_samples": 22652,
+        "coarse_correlation_abs": 0.7713331461646147
+      },
+      {
+        "reference": "speaker001_utt01_seg0001_noisy.wav",
+        "lag_samples": 25769,
+        "correlation": 0.7650919945180379,
+        "overlap_samples": 22231,
+        "coarse_correlation_abs": 0.7636504576877046
+      },
+      {
+        "reference": "speaker014_utt01_seg0010_noisy.wav",
+        "lag_samples": -23542,
+        "correlation": 0.7555812026760867,
+        "overlap_samples": 24458,
+        "coarse_correlation_abs": 0.740673587763758
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.11478701486130605
+  },
+  {
+    "file": "speaker037_utt02_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker002_utt02_seg0002_noisy.wav",
+        "lag_samples": 6692,
+        "correlation": 0.8044167119622276,
+        "overlap_samples": 41308,
+        "coarse_correlation_abs": 0.7870647936846488
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.18235527582971864
+  },
+  {
+    "file": "speaker037_utt02_seg0002_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker006_utt02_seg0013_noisy.wav",
+        "lag_samples": 20794,
+        "correlation": 0.8603838696342709,
+        "overlap_samples": 27206,
+        "coarse_correlation_abs": 0.6108529414060572
+      },
+      {
+        "reference": "speaker026_utt02_seg0016_noisy.wav",
+        "lag_samples": 12859,
+        "correlation": 0.5775107614472611,
+        "overlap_samples": 35141,
+        "coarse_correlation_abs": 0.4375040252247582
+      },
+      {
+        "reference": "speaker033_utt01_seg0005_noisy.wav",
+        "lag_samples": 10869,
+        "correlation": 0.5287124294977253,
+        "overlap_samples": 37131,
+        "coarse_correlation_abs": 0.5245443866934463
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.46079606175523513
+  },
+  {
+    "file": "speaker037_utt02_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker004_utt02_seg0003_noisy.wav",
+        "lag_samples": -29857,
+        "correlation": 0.6919400748503618,
+        "overlap_samples": 18143,
+        "coarse_correlation_abs": 0.635407003564822
+      },
+      {
+        "reference": "speaker026_utt01_seg0013_noisy.wav",
+        "lag_samples": -31198,
+        "correlation": 0.6770411306698418,
+        "overlap_samples": 16802,
+        "coarse_correlation_abs": 0.5818048305067086
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.11979775433448019
+  },
+  {
+    "file": "speaker037_utt02_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt02_seg0020_noisy.wav",
+        "lag_samples": -9692,
+        "correlation": 0.9675646088361125,
+        "overlap_samples": 38308,
+        "coarse_correlation_abs": 0.9697575698421163
+      },
+      {
+        "reference": "speaker031_utt01_seg0018_noisy.wav",
+        "lag_samples": -9833,
+        "correlation": 0.9572812595986993,
+        "overlap_samples": 38167,
+        "coarse_correlation_abs": 0.9570962454618119
+      },
+      {
+        "reference": "speaker002_utt02_seg0012_noisy.wav",
+        "lag_samples": -28488,
+        "correlation": 0.9548391903550163,
+        "overlap_samples": 19512,
+        "coarse_correlation_abs": 0.9569381601513302
+      },
+      {
+        "reference": "speaker001_utt01_seg0002_noisy.wav",
+        "lag_samples": 16348,
+        "correlation": 0.93661267335284,
+        "overlap_samples": 31652,
+        "coarse_correlation_abs": 0.9391661614908426
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.46305992680621905
+  },
+  {
+    "file": "speaker037_utt02_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker023_utt02_seg0011_noisy.wav",
+        "lag_samples": 7351,
+        "correlation": 0.7492197437973199,
+        "overlap_samples": 40649,
+        "coarse_correlation_abs": 0.7513785718907674
+      },
+      {
+        "reference": "speaker018_utt02_seg0007_noisy.wav",
+        "lag_samples": -281,
+        "correlation": 0.5492691207434542,
+        "overlap_samples": 47719,
+        "coarse_correlation_abs": 0.5571076109682609
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.049761559412486424
+  },
+  {
+    "file": "speaker037_utt02_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt02_seg0001_noisy.wav",
+        "lag_samples": 1916,
+        "correlation": 0.9250132602360659,
+        "overlap_samples": 46084,
+        "coarse_correlation_abs": 0.9209320527954589
+      },
+      {
+        "reference": "speaker022_utt01_seg0010_noisy.wav",
+        "lag_samples": -19313,
+        "correlation": 0.8212089510366563,
+        "overlap_samples": 28687,
+        "coarse_correlation_abs": 0.7849457604275953
+      },
+      {
+        "reference": "speaker039_utt02_seg0007_noisy.wav",
+        "lag_samples": 2003,
+        "correlation": 0.5434655471794951,
+        "overlap_samples": 45997,
+        "coarse_correlation_abs": 0.4824207195514721
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4983254928916572
+  },
+  {
+    "file": "speaker037_utt02_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker003_utt01_seg0007_noisy.wav",
+        "lag_samples": 8847,
+        "correlation": 0.8618967065898216,
+        "overlap_samples": 39153,
+        "coarse_correlation_abs": 0.8457591356082808
+      },
+      {
+        "reference": "speaker001_utt01_seg0003_noisy.wav",
+        "lag_samples": -8179,
+        "correlation": 0.8477652183620114,
+        "overlap_samples": 39821,
+        "coarse_correlation_abs": 0.8271943532369523
+      },
+      {
+        "reference": "speaker031_utt02_seg0002_noisy.wav",
+        "lag_samples": -4588,
+        "correlation": 0.8440845058319456,
+        "overlap_samples": 43412,
+        "coarse_correlation_abs": 0.8454576994083783
+      },
+      {
+        "reference": "speaker005_utt01_seg0028_noisy.wav",
+        "lag_samples": 31703,
+        "correlation": 0.8434125528717777,
+        "overlap_samples": 16297,
+        "coarse_correlation_abs": 0.8285757752431753
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.3040485780938626
+  },
+  {
+    "file": "speaker037_utt02_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker021_utt02_seg0001_noisy.wav",
+        "lag_samples": 19976,
+        "correlation": 0.7643639807544482,
+        "overlap_samples": 28024,
+        "coarse_correlation_abs": 0.7695377929047501
+      },
+      {
+        "reference": "speaker029_utt02_seg0016_noisy.wav",
+        "lag_samples": 24323,
+        "correlation": 0.7540945481187576,
+        "overlap_samples": 23677,
+        "coarse_correlation_abs": 0.7496939114548872
+      },
+      {
+        "reference": "speaker026_utt02_seg0002_noisy.wav",
+        "lag_samples": 16640,
+        "correlation": 0.7534051148442021,
+        "overlap_samples": 31360,
+        "coarse_correlation_abs": 0.7594370685939963
+      },
+      {
+        "reference": "speaker023_utt01_seg0009_noisy.wav",
+        "lag_samples": -13472,
+        "correlation": 0.7424148638355579,
+        "overlap_samples": 34528,
+        "coarse_correlation_abs": 0.7486396098821776
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.03591495279158962
+  },
+  {
+    "file": "speaker037_utt02_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0003_noisy.wav",
+        "lag_samples": -26656,
+        "correlation": 0.9278424424337859,
+        "overlap_samples": 21344,
+        "coarse_correlation_abs": 0.9281292531648166
+      },
+      {
+        "reference": "speaker001_utt01_seg0007_noisy.wav",
+        "lag_samples": 18046,
+        "correlation": 0.9208807218600321,
+        "overlap_samples": 29954,
+        "coarse_correlation_abs": 0.9064398654013103
+      },
+      {
+        "reference": "speaker026_utt02_seg0012_noisy.wav",
+        "lag_samples": 6590,
+        "correlation": 0.919724013313875,
+        "overlap_samples": 41410,
+        "coarse_correlation_abs": 0.9079217901777292
+      },
+      {
+        "reference": "speaker034_utt02_seg0003_noisy.wav",
+        "lag_samples": 24811,
+        "correlation": 0.9185598865023512,
+        "overlap_samples": 23189,
+        "coarse_correlation_abs": 0.9136688120298172
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4245647134359883
+  },
+  {
+    "file": "speaker037_utt02_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt01_seg0006_noisy.wav",
+        "lag_samples": -18755,
+        "correlation": 0.9281093536054176,
+        "overlap_samples": 29245,
+        "coarse_correlation_abs": 0.765022830716068
+      },
+      {
+        "reference": "speaker030_utt01_seg0030_noisy.wav",
+        "lag_samples": -11483,
+        "correlation": 0.924116551753257,
+        "overlap_samples": 36517,
+        "coarse_correlation_abs": 0.7679487343207269
+      },
+      {
+        "reference": "speaker023_utt02_seg0008_noisy.wav",
+        "lag_samples": -19480,
+        "correlation": 0.9177188186823878,
+        "overlap_samples": 28520,
+        "coarse_correlation_abs": 0.8697302048841812
+      },
+      {
+        "reference": "speaker020_utt02_seg0003_noisy.wav",
+        "lag_samples": 14787,
+        "correlation": 0.9124856543868395,
+        "overlap_samples": 33213,
+        "coarse_correlation_abs": 0.7224226337495595
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.64749007216085
+  },
+  {
+    "file": "speaker037_utt02_seg0013_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0001_noisy.wav",
+        "lag_samples": 29314,
+        "correlation": 0.9972818128462183,
+        "overlap_samples": 18686,
+        "coarse_correlation_abs": 0.9958757617532166
+      },
+      {
+        "reference": "speaker011_utt01_seg0001_noisy.wav",
+        "lag_samples": 2370,
+        "correlation": 0.9939867223919555,
+        "overlap_samples": 45630,
+        "coarse_correlation_abs": 0.994641220885719
+      },
+      {
+        "reference": "speaker024_utt02_seg0013_noisy.wav",
+        "lag_samples": 17722,
+        "correlation": 0.9939495909489116,
+        "overlap_samples": 30278,
+        "coarse_correlation_abs": 0.9929799302458076
+      },
+      {
+        "reference": "speaker031_utt02_seg0012_noisy.wav",
+        "lag_samples": 18972,
+        "correlation": 0.9925979594209065,
+        "overlap_samples": 29028,
+        "coarse_correlation_abs": 0.9932075656258867
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7141184055050458
+  },
+  {
+    "file": "speaker037_utt02_seg0015_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt01_seg0025_noisy.wav",
+        "lag_samples": 31876,
+        "correlation": 0.8730046983534449,
+        "overlap_samples": 16124,
+        "coarse_correlation_abs": 0.8392970542075614
+      },
+      {
+        "reference": "speaker025_utt02_seg0008_noisy.wav",
+        "lag_samples": -21372,
+        "correlation": 0.8631868131789145,
+        "overlap_samples": 26628,
+        "coarse_correlation_abs": 0.8374455953677682
+      },
+      {
+        "reference": "speaker038_utt02_seg0007_noisy.wav",
+        "lag_samples": -22190,
+        "correlation": 0.4841693406099589,
+        "overlap_samples": 25810,
+        "coarse_correlation_abs": 0.3887913016596788
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6756060154467679
+  },
+  {
+    "file": "speaker037_utt02_seg0016_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker011_utt02_seg0005_noisy.wav",
+        "lag_samples": 12392,
+        "correlation": 0.9172630729696762,
+        "overlap_samples": 35608,
+        "coarse_correlation_abs": 0.9202737197683962
+      },
+      {
+        "reference": "speaker019_utt01_seg0013_noisy.wav",
+        "lag_samples": -30579,
+        "correlation": 0.9002538340996467,
+        "overlap_samples": 17421,
+        "coarse_correlation_abs": 0.7831527296243378
+      },
+      {
+        "reference": "speaker030_utt02_seg0011_noisy.wav",
+        "lag_samples": 3791,
+        "correlation": 0.886391806261196,
+        "overlap_samples": 44209,
+        "coarse_correlation_abs": 0.8118016038015043
+      },
+      {
+        "reference": "speaker005_utt01_seg0026_noisy.wav",
+        "lag_samples": 7466,
+        "correlation": -0.5622847021015849,
+        "overlap_samples": 40534,
+        "coarse_correlation_abs": 0.5979315593113302
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5532055512310844
+  },
+  {
+    "file": "speaker037_utt02_seg0018_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker005_utt02_seg0014_noisy.wav",
+        "lag_samples": -30841,
+        "correlation": 0.958529788197317,
+        "overlap_samples": 17159,
+        "coarse_correlation_abs": 0.9486555275335684
+      },
+      {
+        "reference": "speaker038_utt02_seg0016_noisy.wav",
+        "lag_samples": -21730,
+        "correlation": 0.9424678593051523,
+        "overlap_samples": 26270,
+        "coarse_correlation_abs": 0.9022585941034194
+      },
+      {
+        "reference": "speaker003_utt02_seg0002_noisy.wav",
+        "lag_samples": -15060,
+        "correlation": 0.9303235483394742,
+        "overlap_samples": 32940,
+        "coarse_correlation_abs": 0.9316199031205092
+      },
+      {
+        "reference": "speaker029_utt02_seg0007_noisy.wav",
+        "lag_samples": -17629,
+        "correlation": 0.924529724867055,
+        "overlap_samples": 30371,
+        "coarse_correlation_abs": 0.916465495538977
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.33405084598128093
+  },
+  {
+    "file": "speaker040_utt01_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker005_utt02_seg0014_noisy.wav",
+        "lag_samples": -25890,
+        "correlation": 0.9406550016522435,
+        "overlap_samples": 22110,
+        "coarse_correlation_abs": 0.9042980630174433
+      },
+      {
+        "reference": "speaker038_utt02_seg0016_noisy.wav",
+        "lag_samples": -16779,
+        "correlation": 0.9083236755137167,
+        "overlap_samples": 31221,
+        "coarse_correlation_abs": 0.8991128608705826
+      },
+      {
+        "reference": "speaker020_utt02_seg0016_noisy.wav",
+        "lag_samples": 16230,
+        "correlation": 0.8964062757769451,
+        "overlap_samples": 31770,
+        "coarse_correlation_abs": 0.8616027352216342
+      },
+      {
+        "reference": "speaker003_utt02_seg0002_noisy.wav",
+        "lag_samples": -10109,
+        "correlation": 0.8856855669075907,
+        "overlap_samples": 37891,
+        "coarse_correlation_abs": 0.8761526391953424
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4241601058498841
+  },
+  {
+    "file": "speaker040_utt01_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker008_utt01_seg0018_noisy.wav",
+        "lag_samples": -24284,
+        "correlation": 0.9783793380671856,
+        "overlap_samples": 23716,
+        "coarse_correlation_abs": 0.9782899701592437
+      },
+      {
+        "reference": "speaker023_utt02_seg0002_noisy.wav",
+        "lag_samples": 7646,
+        "correlation": 0.9745514448999596,
+        "overlap_samples": 40354,
+        "coarse_correlation_abs": 0.9734771671845318
+      },
+      {
+        "reference": "speaker012_utt01_seg0008_noisy.wav",
+        "lag_samples": -536,
+        "correlation": 0.9727531908063677,
+        "overlap_samples": 47464,
+        "coarse_correlation_abs": 0.978407047551487
+      },
+      {
+        "reference": "speaker038_utt02_seg0011_noisy.wav",
+        "lag_samples": 21353,
+        "correlation": 0.9670476210297347,
+        "overlap_samples": 26647,
+        "coarse_correlation_abs": 0.9577555534291328
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7627197437271759
+  },
+  {
+    "file": "speaker040_utt01_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker028_utt01_seg0004_noisy.wav",
+        "lag_samples": -28435,
+        "correlation": 0.8577107190420858,
+        "overlap_samples": 19565,
+        "coarse_correlation_abs": 0.7258637847070804
+      },
+      {
+        "reference": "speaker005_utt01_seg0017_noisy.wav",
+        "lag_samples": 20631,
+        "correlation": 0.845555199173999,
+        "overlap_samples": 27369,
+        "coarse_correlation_abs": 0.6496886523969925
+      },
+      {
+        "reference": "speaker026_utt01_seg0017_noisy.wav",
+        "lag_samples": -9107,
+        "correlation": 0.7821420440739183,
+        "overlap_samples": 38893,
+        "coarse_correlation_abs": 0.6820656397360404
+      },
+      {
+        "reference": "speaker027_utt01_seg0004_noisy.wav",
+        "lag_samples": 20023,
+        "correlation": 0.5985303262853531,
+        "overlap_samples": 27977,
+        "coarse_correlation_abs": 0.34858544686926346
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4807234106699421
+  },
+  {
+    "file": "speaker040_utt01_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0003_noisy.wav",
+        "lag_samples": -15971,
+        "correlation": 0.8866740036886154,
+        "overlap_samples": 32029,
+        "coarse_correlation_abs": 0.8839811216999529
+      },
+      {
+        "reference": "speaker026_utt02_seg0012_noisy.wav",
+        "lag_samples": -16349,
+        "correlation": 0.8818392260685042,
+        "overlap_samples": 31651,
+        "coarse_correlation_abs": 0.8781697835541173
+      },
+      {
+        "reference": "speaker009_utt02_seg0018_noisy.wav",
+        "lag_samples": 23379,
+        "correlation": 0.8711770076289731,
+        "overlap_samples": 24621,
+        "coarse_correlation_abs": 0.8685415226534113
+      },
+      {
+        "reference": "speaker035_utt01_seg0010_noisy.wav",
+        "lag_samples": 11148,
+        "correlation": 0.8697884452494162,
+        "overlap_samples": 36852,
+        "coarse_correlation_abs": 0.87046024573243
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.3454137847153401
+  },
+  {
+    "file": "speaker040_utt01_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker005_utt02_seg0007_noisy.wav",
+        "lag_samples": 5205,
+        "correlation": 0.8758308601598934,
+        "overlap_samples": 42795,
+        "coarse_correlation_abs": 0.834729225320123
+      },
+      {
+        "reference": "speaker038_utt01_seg0010_noisy.wav",
+        "lag_samples": -15845,
+        "correlation": 0.8681109833744892,
+        "overlap_samples": 32155,
+        "coarse_correlation_abs": 0.8298898261943983
+      },
+      {
+        "reference": "speaker021_utt01_seg0018_noisy.wav",
+        "lag_samples": 22244,
+        "correlation": 0.8642991030374133,
+        "overlap_samples": 25756,
+        "coarse_correlation_abs": 0.8483029480578357
+      },
+      {
+        "reference": "speaker012_utt01_seg0025_noisy.wav",
+        "lag_samples": -3219,
+        "correlation": 0.8607569539398401,
+        "overlap_samples": 44781,
+        "coarse_correlation_abs": 0.8141104754684299
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.28008694834131487
+  },
+  {
+    "file": "speaker040_utt01_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0009_noisy.wav",
+        "lag_samples": -10004,
+        "correlation": 0.8842136593761654,
+        "overlap_samples": 37996,
+        "coarse_correlation_abs": 0.8530562067040219
+      },
+      {
+        "reference": "speaker014_utt01_seg0014_noisy.wav",
+        "lag_samples": -11761,
+        "correlation": 0.8399376599183833,
+        "overlap_samples": 36239,
+        "coarse_correlation_abs": 0.7015070037273504
+      },
+      {
+        "reference": "speaker017_utt02_seg0003_noisy.wav",
+        "lag_samples": 18797,
+        "correlation": 0.8324632068468216,
+        "overlap_samples": 29203,
+        "coarse_correlation_abs": 0.7110882018935774
+      },
+      {
+        "reference": "speaker004_utt01_seg0002_noisy.wav",
+        "lag_samples": -14167,
+        "correlation": 0.8295396501849932,
+        "overlap_samples": 33833,
+        "coarse_correlation_abs": 0.7016664265997435
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.40666897137896085
+  },
+  {
+    "file": "speaker040_utt01_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker025_utt01_seg0009_noisy.wav",
+        "lag_samples": 18093,
+        "correlation": 0.7742725280234017,
+        "overlap_samples": 29907,
+        "coarse_correlation_abs": 0.7747703707967485
+      },
+      {
+        "reference": "speaker039_utt02_seg0003_noisy.wav",
+        "lag_samples": -30270,
+        "correlation": -0.5447495317185884,
+        "overlap_samples": 17730,
+        "coarse_correlation_abs": 0.5747461967109917
+      },
+      {
+        "reference": "speaker024_utt01_seg0008_noisy.wav",
+        "lag_samples": 28834,
+        "correlation": 0.5403859607117663,
+        "overlap_samples": 19166,
+        "coarse_correlation_abs": 0.5627657867455939
+      },
+      {
+        "reference": "speaker008_utt01_seg0014_noisy.wav",
+        "lag_samples": 31526,
+        "correlation": 0.524047734115232,
+        "overlap_samples": 16474,
+        "coarse_correlation_abs": 0.5448594475879315
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.1619295859960378
+  },
+  {
+    "file": "speaker040_utt01_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker039_utt01_seg0006_noisy.wav",
+        "lag_samples": 31764,
+        "correlation": 0.9917244965503269,
+        "overlap_samples": 16236,
+        "coarse_correlation_abs": 0.9943658889884107
+      },
+      {
+        "reference": "speaker032_utt01_seg0006_noisy.wav",
+        "lag_samples": -10732,
+        "correlation": 0.986823500074298,
+        "overlap_samples": 37268,
+        "coarse_correlation_abs": 0.9889550639284399
+      },
+      {
+        "reference": "speaker029_utt01_seg0003_noisy.wav",
+        "lag_samples": 7884,
+        "correlation": 0.9789931412821062,
+        "overlap_samples": 40116,
+        "coarse_correlation_abs": 0.9818207765926108
+      },
+      {
+        "reference": "speaker019_utt02_seg0001_noisy.wav",
+        "lag_samples": 31632,
+        "correlation": 0.9729179704311673,
+        "overlap_samples": 16368,
+        "coarse_correlation_abs": 0.9728914381304665
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7539296145779757
+  },
+  {
+    "file": "speaker040_utt01_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker026_utt02_seg0009_noisy.wav",
+        "lag_samples": -18552,
+        "correlation": 0.8366525764558524,
+        "overlap_samples": 29448,
+        "coarse_correlation_abs": 0.8423325637789256
+      },
+      {
+        "reference": "speaker034_utt02_seg0012_noisy.wav",
+        "lag_samples": -6865,
+        "correlation": 0.7099640422101331,
+        "overlap_samples": 41135,
+        "coarse_correlation_abs": 0.6370223021411976
+      },
+      {
+        "reference": "speaker031_utt01_seg0016_noisy.wav",
+        "lag_samples": -26528,
+        "correlation": 0.7018717583066728,
+        "overlap_samples": 21472,
+        "coarse_correlation_abs": 0.7109931874997985
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6081372086503903
+  },
+  {
+    "file": "speaker040_utt01_seg0011_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker035_utt02_seg0007_noisy.wav",
+        "lag_samples": -28285,
+        "correlation": 0.8326870515843763,
+        "overlap_samples": 19715,
+        "coarse_correlation_abs": 0.8330662673753944
+      },
+      {
+        "reference": "speaker034_utt02_seg0002_noisy.wav",
+        "lag_samples": 20372,
+        "correlation": 0.7752582242317599,
+        "overlap_samples": 27628,
+        "coarse_correlation_abs": 0.7763207898795786
+      },
+      {
+        "reference": "speaker024_utt02_seg0016_noisy.wav",
+        "lag_samples": 28263,
+        "correlation": 0.7645704690194948,
+        "overlap_samples": 19737,
+        "coarse_correlation_abs": 0.7656708488744498
+      },
+      {
+        "reference": "speaker008_utt02_seg0002_noisy.wav",
+        "lag_samples": -30906,
+        "correlation": 0.6319488494297946,
+        "overlap_samples": 17094,
+        "coarse_correlation_abs": 0.6285610440098108
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.23061108827198748
+  },
+  {
+    "file": "speaker040_utt01_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker034_utt01_seg0001_noisy.wav",
+        "lag_samples": -8926,
+        "correlation": 0.7339741185539868,
+        "overlap_samples": 39074,
+        "coarse_correlation_abs": 0.5660618303282858
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.3253374281396555
+  },
+  {
+    "file": "speaker040_utt01_seg0013_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker005_utt01_seg0008_noisy.wav",
+        "lag_samples": -20921,
+        "correlation": 0.8555010299520589,
+        "overlap_samples": 27079,
+        "coarse_correlation_abs": 0.6574976982735223
+      },
+      {
+        "reference": "speaker005_utt02_seg0010_noisy.wav",
+        "lag_samples": 6399,
+        "correlation": 0.5312236348017887,
+        "overlap_samples": 41601,
+        "coarse_correlation_abs": 0.2675017344330562
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.473104097748905
+  },
+  {
+    "file": "speaker040_utt01_seg0014_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker036_utt02_seg0001_noisy.wav",
+        "lag_samples": 28128,
+        "correlation": 0.8611217388032678,
+        "overlap_samples": 19872,
+        "coarse_correlation_abs": 0.8633303395283102
+      },
+      {
+        "reference": "speaker027_utt01_seg0010_noisy.wav",
+        "lag_samples": -13231,
+        "correlation": 0.8574017824873033,
+        "overlap_samples": 34769,
+        "coarse_correlation_abs": 0.8269614614444369
+      },
+      {
+        "reference": "speaker013_utt02_seg0001_noisy.wav",
+        "lag_samples": 9524,
+        "correlation": 0.8528447287003506,
+        "overlap_samples": 38476,
+        "coarse_correlation_abs": 0.8537905338728622
+      },
+      {
+        "reference": "speaker023_utt01_seg0013_noisy.wav",
+        "lag_samples": 16279,
+        "correlation": 0.8377705128849502,
+        "overlap_samples": 31721,
+        "coarse_correlation_abs": 0.8051846672092896
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.22642184635885196
+  },
+  {
+    "file": "speaker040_utt01_seg0016_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker038_utt01_seg0003_noisy.wav",
+        "lag_samples": 20791,
+        "correlation": 0.6327476112495092,
+        "overlap_samples": 27209,
+        "coarse_correlation_abs": 0.5407327849995807
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.12268615804554246
+  },
+  {
+    "file": "speaker040_utt01_seg0017_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker032_utt01_seg0005_noisy.wav",
+        "lag_samples": -24847,
+        "correlation": 0.7452181561654868,
+        "overlap_samples": 23153,
+        "coarse_correlation_abs": 0.5337762458688593
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.30858494601384645
+  },
+  {
+    "file": "speaker040_utt02_seg0001_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker026_utt01_seg0023_noisy.wav",
+        "lag_samples": -31767,
+        "correlation": -0.99805449674302,
+        "overlap_samples": 16233,
+        "coarse_correlation_abs": 0.9924908088727195
+      },
+      {
+        "reference": "speaker028_utt02_seg0007_noisy.wav",
+        "lag_samples": -22389,
+        "correlation": 0.9966850991146909,
+        "overlap_samples": 25611,
+        "coarse_correlation_abs": 0.9928471331048011
+      },
+      {
+        "reference": "speaker004_utt01_seg0008_noisy.wav",
+        "lag_samples": 3997,
+        "correlation": -0.9965152909417799,
+        "overlap_samples": 44003,
+        "coarse_correlation_abs": 0.9926968278731895
+      },
+      {
+        "reference": "speaker034_utt02_seg0011_noisy.wav",
+        "lag_samples": -10332,
+        "correlation": 0.9958360032424486,
+        "overlap_samples": 37668,
+        "coarse_correlation_abs": 0.9966645238193478
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6844017408375034
+  },
+  {
+    "file": "speaker040_utt02_seg0002_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker014_utt02_seg0007_noisy.wav",
+        "lag_samples": 13645,
+        "correlation": 0.939631129808406,
+        "overlap_samples": 34355,
+        "coarse_correlation_abs": 0.7869536483301309
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4829835988385333
+  },
+  {
+    "file": "speaker040_utt02_seg0003_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker038_utt02_seg0014_noisy.wav",
+        "lag_samples": -12326,
+        "correlation": 0.7990001554293997,
+        "overlap_samples": 35674,
+        "coarse_correlation_abs": 0.7555279040329775
+      },
+      {
+        "reference": "speaker025_utt01_seg0002_noisy.wav",
+        "lag_samples": 19255,
+        "correlation": 0.7348596702174631,
+        "overlap_samples": 28745,
+        "coarse_correlation_abs": 0.7279415407556387
+      },
+      {
+        "reference": "speaker020_utt02_seg0015_noisy.wav",
+        "lag_samples": 31249,
+        "correlation": 0.7193429411107812,
+        "overlap_samples": 16751,
+        "coarse_correlation_abs": 0.7048977033114764
+      },
+      {
+        "reference": "speaker023_utt01_seg0009_noisy.wav",
+        "lag_samples": 8938,
+        "correlation": 0.7169235034404448,
+        "overlap_samples": 39062,
+        "coarse_correlation_abs": 0.6758992388835704
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.04559838493008276
+  },
+  {
+    "file": "speaker040_utt02_seg0004_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker005_utt01_seg0020_noisy.wav",
+        "lag_samples": -14624,
+        "correlation": 0.9637711309111636,
+        "overlap_samples": 33376,
+        "coarse_correlation_abs": 0.95499016837957
+      },
+      {
+        "reference": "speaker003_utt02_seg0016_noisy.wav",
+        "lag_samples": 13383,
+        "correlation": 0.961250336147982,
+        "overlap_samples": 34617,
+        "coarse_correlation_abs": 0.9612402431524266
+      },
+      {
+        "reference": "speaker032_utt02_seg0005_noisy.wav",
+        "lag_samples": 13713,
+        "correlation": 0.9574634067453195,
+        "overlap_samples": 34287,
+        "coarse_correlation_abs": 0.957463116607099
+      },
+      {
+        "reference": "speaker035_utt01_seg0020_noisy.wav",
+        "lag_samples": 13920,
+        "correlation": 0.95704994932001,
+        "overlap_samples": 34080,
+        "coarse_correlation_abs": 0.951506942510534
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.7427468494722432
+  },
+  {
+    "file": "speaker040_utt02_seg0005_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0024_noisy.wav",
+        "lag_samples": -29514,
+        "correlation": 0.9040299299684919,
+        "overlap_samples": 18486,
+        "coarse_correlation_abs": 0.8315101273497763
+      },
+      {
+        "reference": "speaker023_utt01_seg0011_noisy.wav",
+        "lag_samples": 9855,
+        "correlation": 0.7642779808740227,
+        "overlap_samples": 38145,
+        "coarse_correlation_abs": 0.749706283015539
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.3799141467668918
+  },
+  {
+    "file": "speaker040_utt02_seg0006_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker012_utt02_seg0025_noisy.wav",
+        "lag_samples": 29561,
+        "correlation": 0.9348770480181099,
+        "overlap_samples": 18439,
+        "coarse_correlation_abs": 0.9126861326513012
+      },
+      {
+        "reference": "speaker036_utt02_seg0002_noisy.wav",
+        "lag_samples": -7243,
+        "correlation": 0.93075919503724,
+        "overlap_samples": 40757,
+        "coarse_correlation_abs": 0.911529613814112
+      },
+      {
+        "reference": "speaker001_utt01_seg0003_noisy.wav",
+        "lag_samples": -22024,
+        "correlation": 0.9217805048698372,
+        "overlap_samples": 25976,
+        "coarse_correlation_abs": 0.9220818792141477
+      },
+      {
+        "reference": "speaker038_utt02_seg0001_noisy.wav",
+        "lag_samples": -12976,
+        "correlation": 0.9187328419444615,
+        "overlap_samples": 35024,
+        "coarse_correlation_abs": 0.9190612363977022
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5351631534439882
+  },
+  {
+    "file": "speaker040_utt02_seg0007_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker029_utt02_seg0014_noisy.wav",
+        "lag_samples": -14177,
+        "correlation": 0.9000136569462301,
+        "overlap_samples": 33823,
+        "coarse_correlation_abs": 0.8265996742760889
+      },
+      {
+        "reference": "speaker036_utt01_seg0020_noisy.wav",
+        "lag_samples": 13078,
+        "correlation": 0.8943651693396855,
+        "overlap_samples": 34922,
+        "coarse_correlation_abs": 0.7232739342098617
+      },
+      {
+        "reference": "speaker017_utt02_seg0002_noisy.wav",
+        "lag_samples": -1041,
+        "correlation": 0.8181314153564242,
+        "overlap_samples": 46959,
+        "coarse_correlation_abs": 0.7346381676479647
+      },
+      {
+        "reference": "speaker003_utt02_seg0013_noisy.wav",
+        "lag_samples": 17808,
+        "correlation": 0.6886484415595496,
+        "overlap_samples": 30192,
+        "coarse_correlation_abs": 0.6584398715926079
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.4293876805729986
+  },
+  {
+    "file": "speaker040_utt02_seg0008_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker013_utt01_seg0010_noisy.wav",
+        "lag_samples": -22809,
+        "correlation": 0.7577630774703391,
+        "overlap_samples": 25191,
+        "coarse_correlation_abs": 0.75947056467073
+      },
+      {
+        "reference": "speaker034_utt01_seg0005_noisy.wav",
+        "lag_samples": -30866,
+        "correlation": 0.7430800837773947,
+        "overlap_samples": 17134,
+        "coarse_correlation_abs": 0.7389392649091524
+      },
+      {
+        "reference": "speaker001_utt02_seg0008_noisy.wav",
+        "lag_samples": -6880,
+        "correlation": 0.7295198253018301,
+        "overlap_samples": 41120,
+        "coarse_correlation_abs": 0.7300547838906105
+      },
+      {
+        "reference": "speaker010_utt02_seg0014_noisy.wav",
+        "lag_samples": -29745,
+        "correlation": 0.6698439368506889,
+        "overlap_samples": 18255,
+        "coarse_correlation_abs": 0.677265543756824
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.07094720380603213
+  },
+  {
+    "file": "speaker040_utt02_seg0009_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker001_utt01_seg0030_noisy.wav",
+        "lag_samples": -17201,
+        "correlation": 0.9218992817513217,
+        "overlap_samples": 30799,
+        "coarse_correlation_abs": 0.8667221993462008
+      },
+      {
+        "reference": "speaker012_utt02_seg0004_noisy.wav",
+        "lag_samples": 19350,
+        "correlation": 0.8936095411130621,
+        "overlap_samples": 28650,
+        "coarse_correlation_abs": 0.710634693056716
+      },
+      {
+        "reference": "speaker010_utt02_seg0016_noisy.wav",
+        "lag_samples": 24596,
+        "correlation": 0.8935779535115193,
+        "overlap_samples": 23404,
+        "coarse_correlation_abs": 0.8693818818370561
+      },
+      {
+        "reference": "speaker038_utt01_seg0007_noisy.wav",
+        "lag_samples": 10579,
+        "correlation": 0.8849329739971353,
+        "overlap_samples": 37421,
+        "coarse_correlation_abs": 0.8002625365052591
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.13368677035710805
+  },
+  {
+    "file": "speaker040_utt02_seg0010_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker031_utt01_seg0018_noisy.wav",
+        "lag_samples": 29367,
+        "correlation": 0.963771346911536,
+        "overlap_samples": 18633,
+        "coarse_correlation_abs": 0.9633922365616501
+      },
+      {
+        "reference": "speaker001_utt02_seg0020_noisy.wav",
+        "lag_samples": -25732,
+        "correlation": 0.9635614571812722,
+        "overlap_samples": 22268,
+        "coarse_correlation_abs": 0.9649543037069267
+      },
+      {
+        "reference": "speaker002_utt02_seg0012_noisy.wav",
+        "lag_samples": 10712,
+        "correlation": 0.9599661273451084,
+        "overlap_samples": 37288,
+        "coarse_correlation_abs": 0.9610813279993862
+      },
+      {
+        "reference": "speaker001_utt01_seg0002_noisy.wav",
+        "lag_samples": 308,
+        "correlation": 0.9514994424046915,
+        "overlap_samples": 47692,
+        "coarse_correlation_abs": 0.9534452706071338
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5434563027210042
+  },
+  {
+    "file": "speaker040_utt02_seg0011_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker006_utt01_seg0004_noisy.wav",
+        "lag_samples": -7788,
+        "correlation": 0.9538220687638679,
+        "overlap_samples": 40212,
+        "coarse_correlation_abs": 0.9536723168440502
+      },
+      {
+        "reference": "speaker027_utt01_seg0019_noisy.wav",
+        "lag_samples": 13200,
+        "correlation": 0.9351020627507882,
+        "overlap_samples": 34800,
+        "coarse_correlation_abs": 0.9336723654111485
+      },
+      {
+        "reference": "speaker003_utt02_seg0023_noisy.wav",
+        "lag_samples": 4318,
+        "correlation": 0.9032049976122767,
+        "overlap_samples": 43682,
+        "coarse_correlation_abs": 0.808860503169072
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.6204131647258873
+  },
+  {
+    "file": "speaker040_utt02_seg0012_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker019_utt02_seg0011_noisy.wav",
+        "lag_samples": -22300,
+        "correlation": 0.9696661435448093,
+        "overlap_samples": 25700,
+        "coarse_correlation_abs": 0.9714841192627303
+      },
+      {
+        "reference": "speaker032_utt02_seg0015_noisy.wav",
+        "lag_samples": -6906,
+        "correlation": 0.9494318684623062,
+        "overlap_samples": 41094,
+        "coarse_correlation_abs": 0.9496739621102689
+      },
+      {
+        "reference": "speaker005_utt01_seg0022_noisy.wav",
+        "lag_samples": -21072,
+        "correlation": 0.9388236962671239,
+        "overlap_samples": 26928,
+        "coarse_correlation_abs": 0.9387070697545045
+      },
+      {
+        "reference": "speaker004_utt01_seg0012_noisy.wav",
+        "lag_samples": 20947,
+        "correlation": 0.9379006849514021,
+        "overlap_samples": 27053,
+        "coarse_correlation_abs": 0.8619329312542531
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5921413473459904
+  },
+  {
+    "file": "speaker040_utt02_seg0014_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt02_seg0001_noisy.wav",
+        "lag_samples": 31998,
+        "correlation": 0.99456615943052,
+        "overlap_samples": 16002,
+        "coarse_correlation_abs": 0.9953453836227101
+      },
+      {
+        "reference": "speaker024_utt02_seg0013_noisy.wav",
+        "lag_samples": 27740,
+        "correlation": 0.9939591951029628,
+        "overlap_samples": 20260,
+        "coarse_correlation_abs": 0.9944511653977987
+      },
+      {
+        "reference": "speaker031_utt02_seg0012_noisy.wav",
+        "lag_samples": 27090,
+        "correlation": 0.9917034828441985,
+        "overlap_samples": 20910,
+        "coarse_correlation_abs": 0.991794483882179
+      },
+      {
+        "reference": "speaker003_utt01_seg0004_noisy.wav",
+        "lag_samples": 20540,
+        "correlation": 0.9903825409442718,
+        "overlap_samples": 27460,
+        "coarse_correlation_abs": 0.9909599494735284
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.49473867422592843
+  },
+  {
+    "file": "speaker040_utt02_seg0015_noisy.wav",
+    "references": [
+      {
+        "reference": "speaker030_utt01_seg0018_noisy.wav",
+        "lag_samples": 30809,
+        "correlation": 0.9788520503380295,
+        "overlap_samples": 17191,
+        "coarse_correlation_abs": 0.945914616309804
+      },
+      {
+        "reference": "speaker036_utt01_seg0003_noisy.wav",
+        "lag_samples": 26059,
+        "correlation": 0.9343296815433026,
+        "overlap_samples": 21941,
+        "coarse_correlation_abs": 0.9043112755770318
+      },
+      {
+        "reference": "speaker003_utt02_seg0006_noisy.wav",
+        "lag_samples": -8280,
+        "correlation": 0.9340117679407999,
+        "overlap_samples": 39720,
+        "coarse_correlation_abs": 0.9353386247510609
+      },
+      {
+        "reference": "speaker012_utt01_seg0001_noisy.wav",
+        "lag_samples": 17500,
+        "correlation": 0.9300975338483707,
+        "overlap_samples": 30500,
+        "coarse_correlation_abs": 0.929621041793044
+      }
+    ],
+    "mean_estimate_to_residual_power": 0.5640799248843432
+  }
+]

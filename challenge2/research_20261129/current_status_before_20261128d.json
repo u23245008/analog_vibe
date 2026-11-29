@@ -1,0 +1,20 @@
+{
+  "date_kst": "2026-11-28",
+  "working_baseline": "r2_safe_balanced50",
+  "baseline_mean_pesq_wb": 3.4349211897791885,
+  "baseline_mean_snr_db": 14.030484490139099,
+  "first_target_mean_pesq_wb": 3.5,
+  "target_mean_pesq_wb": 3.6,
+  "target_achieved": false,
+  "first_target_achieved": false,
+  "new_numeric_review_candidate": "r3_context3000_delta_wave25",
+  "review_mean_pesq_wb": 3.4408826944304676,
+  "review_mean_snr_db": 14.079750530905867,
+  "new_outputs_fully_scored": 54,
+  "files_per_evaluation": 164,
+  "provided_clean_use": "Post-output numerical scoring only",
+  "provided_answer_code_opened": false,
+  "github_modified_this_round": false,
+  "details": "round_20261128c.json",
+  "human_listening_feedback": "Not yet available for new round; original baseline retained"
+}

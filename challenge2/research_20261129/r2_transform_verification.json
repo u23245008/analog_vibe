@@ -1,0 +1,7 @@
+{
+  "relative_spectrum_error": 1.6450326818011962e-07,
+  "identity_max_abs_error": 1.1920928955078125e-07,
+  "provided_clean_used": false,
+  "frames": 48000,
+  "official_torch_and_independent_scipy_agree": true
+}

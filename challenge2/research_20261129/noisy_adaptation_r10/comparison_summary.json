@@ -1,0 +1,122 @@
+[
+  {
+    "candidate": "r10_student_direct_wave10",
+    "files": 164,
+    "mean_pesq_wb": 3.682678379663607,
+    "mean_snr_db": 19.893386840408965,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_magnitude10",
+    "files": 164,
+    "mean_pesq_wb": 3.682135516550483,
+    "mean_snr_db": 19.90342612994961,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_envelope10",
+    "files": 164,
+    "mean_pesq_wb": 3.6811593422075597,
+    "mean_snr_db": 19.88009483434138,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_wave25",
+    "files": 164,
+    "mean_pesq_wb": 3.6790345151249957,
+    "mean_snr_db": 20.17679344707005,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_magnitude25",
+    "files": 164,
+    "mean_pesq_wb": 3.678362308478937,
+    "mean_snr_db": 20.211595837972474,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_envelope25",
+    "files": 164,
+    "mean_pesq_wb": 3.6778822301364524,
+    "mean_snr_db": 20.16037483178161,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_magnitude50",
+    "files": 164,
+    "mean_pesq_wb": 3.6644771433458097,
+    "mean_snr_db": 20.65135093225145,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_wave50",
+    "files": 164,
+    "mean_pesq_wb": 3.6533674743117355,
+    "mean_snr_db": 20.545548448811598,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_consensus",
+    "files": 164,
+    "mean_pesq_wb": 3.5493767588603786,
+    "mean_snr_db": 21.36759475629992,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_native",
+    "files": 164,
+    "mean_pesq_wb": 3.5135704998562978,
+    "mean_snr_db": 21.82613569729313,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct_calibrated100",
+    "files": 164,
+    "mean_pesq_wb": 3.513522427256514,
+    "mean_snr_db": 20.6365674785372,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  {
+    "candidate": "r10_student_direct",
+    "files": 164,
+    "mean_pesq_wb": 3.513467848300934,
+    "mean_snr_db": 20.636801176406756,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  }
+]

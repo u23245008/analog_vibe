@@ -1,0 +1,9 @@
+{
+  "date_kst": "2026-11-28",
+  "preferred_candidate": "r6_gap_predictor_magnitude25",
+  "mean_pesq_wb": 3.6126275622263186,
+  "mean_snr_db": 16.419670008922033,
+  "user_feedback": "B new 3.6126 is better",
+  "scope": "Two concatenated Noisy/A/B clips: lowest candidate PESQ and largest decline versus previous baseline; not all 164 files",
+  "comparison_baseline": "r5_final_merge_envelope100"
+}

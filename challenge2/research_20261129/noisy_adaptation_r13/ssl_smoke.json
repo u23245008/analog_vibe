@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "provided_clean_used": false,
+  "validation_audio_used": false,
+  "optimizer_updates": 0,
+  "feature_relative_difference_BF16_vs_FP32": 0.038283031433820724,
+  "input_gradient_norm": 1.2875559329986572,
+  "all_SSL_weights_frozen": true,
+  "seconds_forward_and_backward": 3.152316093444824,
+  "source": "Public GAP DeWavLM-Omni",
+  "Noisy_file": "speaker031_utt01_seg0014_noisy.wav"
+}

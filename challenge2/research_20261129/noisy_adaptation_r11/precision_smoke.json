@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "provided_clean_used": false,
+  "files": [
+    "speaker031_utt01_seg0014_noisy.wav",
+    "speaker001_utt01_seg0009_noisy.wav"
+  ],
+  "precision": "BF16 autocast, FP32 stored weights and parameter gradients",
+  "relative_output_difference_vs_FP32": 0.0034320501144975424,
+  "finite_loss": true,
+  "gradient_norm": 0.2133062183856964,
+  "seconds": 7.943965435028076,
+  "optimizer_updates": 0
+}

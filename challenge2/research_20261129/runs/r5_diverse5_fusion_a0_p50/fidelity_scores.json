@@ -1,0 +1,1160 @@
+{
+  "summary": {
+    "files": 164,
+    "mean_stoi": 0.9684718772879118,
+    "mean_active_error_snr_db": 14.910840550652011,
+    "mean_active_level_difference_db": -0.3264974499607468,
+    "mean_abs_active_level_difference_db": 0.34505657883272134,
+    "inactive_eligible_files": 160,
+    "mean_inactive_output_level_dbfs": -56.137060445019145,
+    "provided_clean_use": "Numerical post-result evaluation only in isolated scorer; activity masks not retained",
+    "gain_or_delay_fitted": false,
+    "activity_definition": "20ms Clean RMS above max(-35dB relative to peak frame, 1e-4); used only to calculate diagnostics"
+  },
+  "per_file": [
+    {
+      "file": "speaker015_utt01_seg0001_noisy.wav",
+      "stoi": 0.9774588767675769,
+      "active_error_snr_db": 16.919504573793805,
+      "active_level_difference_db": -0.007281058338718845,
+      "inactive_output_level_dbfs": -55.87925896922788
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "stoi": 0.9956809211397464,
+      "active_error_snr_db": 17.70249195262284,
+      "active_level_difference_db": -0.016703925460839042,
+      "inactive_output_level_dbfs": -57.83693385698625
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "stoi": 0.9937378986646414,
+      "active_error_snr_db": 18.31365401290505,
+      "active_level_difference_db": -0.017346252037638926,
+      "inactive_output_level_dbfs": -58.71738419461036
+    },
+    {
+      "file": "speaker015_utt01_seg0004_noisy.wav",
+      "stoi": 0.9933978468480701,
+      "active_error_snr_db": 18.397636302429035,
+      "active_level_difference_db": 0.02483084038456531,
+      "inactive_output_level_dbfs": -60.47665006634563
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "stoi": 0.9904650340315928,
+      "active_error_snr_db": 18.15798616328823,
+      "active_level_difference_db": -0.06640367718969005,
+      "inactive_output_level_dbfs": -55.52234737865128
+    },
+    {
+      "file": "speaker015_utt01_seg0006_noisy.wav",
+      "stoi": 0.9904948168038065,
+      "active_error_snr_db": 16.169284661912652,
+      "active_level_difference_db": -0.040981125431307,
+      "inactive_output_level_dbfs": -57.67278686083074
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "stoi": 0.9968179004016952,
+      "active_error_snr_db": 18.230516089816135,
+      "active_level_difference_db": -0.010438620814661207,
+      "inactive_output_level_dbfs": -57.81005612648137
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "stoi": 0.9756944335101593,
+      "active_error_snr_db": 13.507836071338957,
+      "active_level_difference_db": -0.08029970583124961,
+      "inactive_output_level_dbfs": -51.29985513212933
+    },
+    {
+      "file": "speaker015_utt01_seg0009_noisy.wav",
+      "stoi": 0.9969568941419708,
+      "active_error_snr_db": 17.94834513731176,
+      "active_level_difference_db": -0.04512779449054338,
+      "inactive_output_level_dbfs": -55.25805284643063
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "stoi": 0.9811444247223305,
+      "active_error_snr_db": 16.351949420267587,
+      "active_level_difference_db": -0.019140145145784764,
+      "inactive_output_level_dbfs": -59.421706322008845
+    },
+    {
+      "file": "speaker015_utt01_seg0011_noisy.wav",
+      "stoi": 0.9972194284602935,
+      "active_error_snr_db": 17.16452230674352,
+      "active_level_difference_db": 0.0818263452884515,
+      "inactive_output_level_dbfs": -57.54649802237418
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "stoi": 0.994955703637404,
+      "active_error_snr_db": 16.50147834668945,
+      "active_level_difference_db": 0.03717183978705922,
+      "inactive_output_level_dbfs": -56.345048234914245
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "stoi": 0.9656960326127172,
+      "active_error_snr_db": 14.03718671851226,
+      "active_level_difference_db": -0.07413410990647631,
+      "inactive_output_level_dbfs": -56.11103793031365
+    },
+    {
+      "file": "speaker015_utt01_seg0014_noisy.wav",
+      "stoi": 0.9855356538686524,
+      "active_error_snr_db": 16.657593773483896,
+      "active_level_difference_db": 0.01778521020213558,
+      "inactive_output_level_dbfs": -58.958577722839024
+    },
+    {
+      "file": "speaker015_utt01_seg0015_noisy.wav",
+      "stoi": 0.9707300275806146,
+      "active_error_snr_db": 16.0587199857987,
+      "active_level_difference_db": -0.024248423674872285,
+      "inactive_output_level_dbfs": -56.796388722462964
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "stoi": 0.9741048598938434,
+      "active_error_snr_db": 14.383253742005541,
+      "active_level_difference_db": -0.175334797647953,
+      "inactive_output_level_dbfs": -60.357880952090824
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "stoi": 0.9982339827631571,
+      "active_error_snr_db": 18.79874857577484,
+      "active_level_difference_db": -0.04845555509224901,
+      "inactive_output_level_dbfs": -55.96412538773582
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "stoi": 0.9993741109320468,
+      "active_error_snr_db": 16.805183912365873,
+      "active_level_difference_db": 0.0671433849812347,
+      "inactive_output_level_dbfs": -59.25846999495416
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "stoi": 0.9705648516081948,
+      "active_error_snr_db": 16.640101834698214,
+      "active_level_difference_db": -0.01335066061122248,
+      "inactive_output_level_dbfs": -59.96037328614305
+    },
+    {
+      "file": "speaker015_utt02_seg0002_noisy.wav",
+      "stoi": 0.9448193662460465,
+      "active_error_snr_db": 15.200475175459525,
+      "active_level_difference_db": 0.0025354582745989985,
+      "inactive_output_level_dbfs": -57.90666200352423
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "stoi": 0.9934197264272859,
+      "active_error_snr_db": 17.641813882990725,
+      "active_level_difference_db": -0.06497392328425709,
+      "inactive_output_level_dbfs": -56.8799427423009
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "stoi": 0.9546771163357245,
+      "active_error_snr_db": 17.142129902486342,
+      "active_level_difference_db": -0.02108272836234104,
+      "inactive_output_level_dbfs": -57.66608743801254
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "stoi": 0.9954176512137308,
+      "active_error_snr_db": 18.25056585743796,
+      "active_level_difference_db": -0.05447689798033942,
+      "inactive_output_level_dbfs": -59.69981987707928
+    },
+    {
+      "file": "speaker015_utt02_seg0006_noisy.wav",
+      "stoi": 0.9793717766923774,
+      "active_error_snr_db": 17.74314435410602,
+      "active_level_difference_db": -0.005310875602003692,
+      "inactive_output_level_dbfs": -57.940200069411034
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "stoi": 0.9853483108712895,
+      "active_error_snr_db": 17.209643558389843,
+      "active_level_difference_db": 0.03623673236705197,
+      "inactive_output_level_dbfs": -59.01464325841892
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "stoi": 0.9913527407448683,
+      "active_error_snr_db": 16.149563192919945,
+      "active_level_difference_db": -0.051355784606630726,
+      "inactive_output_level_dbfs": -52.89820379683949
+    },
+    {
+      "file": "speaker015_utt02_seg0009_noisy.wav",
+      "stoi": 0.9851417369188457,
+      "active_error_snr_db": 16.50410453926162,
+      "active_level_difference_db": 0.012813789899707658,
+      "inactive_output_level_dbfs": -53.095311804508015
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "stoi": 0.9885346834567016,
+      "active_error_snr_db": 13.420289152633195,
+      "active_level_difference_db": -0.5537830107814126,
+      "inactive_output_level_dbfs": -52.33331654087199
+    },
+    {
+      "file": "speaker015_utt02_seg0011_noisy.wav",
+      "stoi": 0.9810560928226042,
+      "active_error_snr_db": 16.787961837983918,
+      "active_level_difference_db": 0.054705242973923617,
+      "inactive_output_level_dbfs": -53.22895012147217
+    },
+    {
+      "file": "speaker015_utt02_seg0012_noisy.wav",
+      "stoi": 0.9886558183465167,
+      "active_error_snr_db": 15.647991391237461,
+      "active_level_difference_db": -0.0677134850858747,
+      "inactive_output_level_dbfs": -50.237857044849115
+    },
+    {
+      "file": "speaker015_utt02_seg0013_noisy.wav",
+      "stoi": 0.9963264410362527,
+      "active_error_snr_db": 16.226855657931548,
+      "active_level_difference_db": -0.02647751383594302,
+      "inactive_output_level_dbfs": -54.793306117375444
+    },
+    {
+      "file": "speaker015_utt02_seg0014_noisy.wav",
+      "stoi": 0.9488319010974715,
+      "active_error_snr_db": 16.547134411029248,
+      "active_level_difference_db": -0.005568062598123531,
+      "inactive_output_level_dbfs": -54.29274163944085
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "stoi": 0.9985269467751848,
+      "active_error_snr_db": 18.27895777744357,
+      "active_level_difference_db": -0.03811891100385921,
+      "inactive_output_level_dbfs": -57.67824041486793
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "stoi": 0.94667949559317,
+      "active_error_snr_db": 17.41071573858286,
+      "active_level_difference_db": 0.029147624788825044,
+      "inactive_output_level_dbfs": -54.897339653718255
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "stoi": 0.9743402329617195,
+      "active_error_snr_db": 10.616497231929827,
+      "active_level_difference_db": -1.6789025609021775,
+      "inactive_output_level_dbfs": -60.709665451254686
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "stoi": 0.9904690667505138,
+      "active_error_snr_db": 13.279561074528631,
+      "active_level_difference_db": -0.8722517272927682,
+      "inactive_output_level_dbfs": -57.75829694935112
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "stoi": 0.9782282876429479,
+      "active_error_snr_db": 10.070668637849558,
+      "active_level_difference_db": -1.5215785840691074,
+      "inactive_output_level_dbfs": -55.60476208680328
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "stoi": 0.9920500233141721,
+      "active_error_snr_db": 14.196310629688462,
+      "active_level_difference_db": -0.6760629212265213,
+      "inactive_output_level_dbfs": -59.1189785391787
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "stoi": 0.9956241499487611,
+      "active_error_snr_db": 13.585621286169685,
+      "active_level_difference_db": -1.0317480751526036,
+      "inactive_output_level_dbfs": -61.33812331137146
+    },
+    {
+      "file": "speaker016_utt01_seg0006_noisy.wav",
+      "stoi": 0.9053892617098083,
+      "active_error_snr_db": 8.48199704758468,
+      "active_level_difference_db": -1.272819015597122,
+      "inactive_output_level_dbfs": -52.36685788403362
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "stoi": 0.978299029467661,
+      "active_error_snr_db": 11.510938161285457,
+      "active_level_difference_db": -1.2480832502114867,
+      "inactive_output_level_dbfs": -52.53018704983329
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "stoi": 0.9973500784003922,
+      "active_error_snr_db": 12.267097549234222,
+      "active_level_difference_db": -1.1436214277347219,
+      "inactive_output_level_dbfs": -60.06347036932395
+    },
+    {
+      "file": "speaker016_utt01_seg0009_noisy.wav",
+      "stoi": 0.9752000192559566,
+      "active_error_snr_db": 11.589411630319962,
+      "active_level_difference_db": -1.206623039926694,
+      "inactive_output_level_dbfs": -58.77172825750074
+    },
+    {
+      "file": "speaker016_utt01_seg0010_noisy.wav",
+      "stoi": 0.9815833329514412,
+      "active_error_snr_db": 10.610209901826602,
+      "active_level_difference_db": -1.3564695167345564,
+      "inactive_output_level_dbfs": -59.83924230788675
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "stoi": 0.9887777690936664,
+      "active_error_snr_db": 11.913626519068218,
+      "active_level_difference_db": -0.9883226050713885
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "stoi": 0.9871968618754128,
+      "active_error_snr_db": 11.839567615823942,
+      "active_level_difference_db": -0.8215478082681413,
+      "inactive_output_level_dbfs": -58.23344371357078
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "stoi": 0.9776509666059842,
+      "active_error_snr_db": 12.226420299289284,
+      "active_level_difference_db": -0.8191029481995231,
+      "inactive_output_level_dbfs": -61.02885546384371
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "stoi": 0.9470103772448331,
+      "active_error_snr_db": 7.270107351233422,
+      "active_level_difference_db": -2.001263543053378,
+      "inactive_output_level_dbfs": -60.194070407622476
+    },
+    {
+      "file": "speaker016_utt01_seg0015_noisy.wav",
+      "stoi": 0.9694176734833424,
+      "active_error_snr_db": 9.263324354597671,
+      "active_level_difference_db": -1.2169227653799077,
+      "inactive_output_level_dbfs": -58.419353721305036
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "stoi": 0.9897956758625016,
+      "active_error_snr_db": 13.29132445885019,
+      "active_level_difference_db": -0.7210165264769518,
+      "inactive_output_level_dbfs": -60.19300474642088
+    },
+    {
+      "file": "speaker016_utt01_seg0017_noisy.wav",
+      "stoi": 0.9877498155883531,
+      "active_error_snr_db": 13.544321743146764,
+      "active_level_difference_db": -0.7115313717192677,
+      "inactive_output_level_dbfs": -58.810809366570034
+    },
+    {
+      "file": "speaker016_utt01_seg0018_noisy.wav",
+      "stoi": 0.8993556558863969,
+      "active_error_snr_db": 8.175139511798088,
+      "active_level_difference_db": -1.3109706178544476,
+      "inactive_output_level_dbfs": -56.15050060177932
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "stoi": 0.979389052838169,
+      "active_error_snr_db": 9.242492328845561,
+      "active_level_difference_db": -1.2659033141389056,
+      "inactive_output_level_dbfs": -55.170181391640384
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "stoi": 0.9958909839818836,
+      "active_error_snr_db": 8.901630972304027,
+      "active_level_difference_db": -2.495887031957555,
+      "inactive_output_level_dbfs": -59.41315718475242
+    },
+    {
+      "file": "speaker016_utt02_seg0003_noisy.wav",
+      "stoi": 0.8932198120192612,
+      "active_error_snr_db": 10.240188811276818,
+      "active_level_difference_db": -1.544282381484854,
+      "inactive_output_level_dbfs": -54.84343240835567
+    },
+    {
+      "file": "speaker016_utt02_seg0004_noisy.wav",
+      "stoi": 0.933221423524319,
+      "active_error_snr_db": 5.073666216856725,
+      "active_level_difference_db": -2.9060348168506622,
+      "inactive_output_level_dbfs": -54.894008652627974
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "stoi": 0.9868669980539658,
+      "active_error_snr_db": 9.824911680878692,
+      "active_level_difference_db": -1.719659032830994,
+      "inactive_output_level_dbfs": -51.86272607594382
+    },
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "stoi": 0.950059263131833,
+      "active_error_snr_db": 5.787036523433606,
+      "active_level_difference_db": -2.9779806425366804,
+      "inactive_output_level_dbfs": -58.560617279797384
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "stoi": 0.97915498505817,
+      "active_error_snr_db": 10.718576517486651,
+      "active_level_difference_db": -1.6233163241842405,
+      "inactive_output_level_dbfs": -54.77409310998376
+    },
+    {
+      "file": "speaker016_utt02_seg0008_noisy.wav",
+      "stoi": 0.9254184729186214,
+      "active_error_snr_db": 6.870151335867326,
+      "active_level_difference_db": -2.4930860982898038,
+      "inactive_output_level_dbfs": -57.640785183289424
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "stoi": 0.9611662906368611,
+      "active_error_snr_db": 12.072002754725279,
+      "active_level_difference_db": -1.1292484766884967,
+      "inactive_output_level_dbfs": -57.13922731182439
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "stoi": 0.874832072838634,
+      "active_error_snr_db": 9.876093144355927,
+      "active_level_difference_db": -1.0883466015393395,
+      "inactive_output_level_dbfs": -55.13187785846628
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "stoi": 0.9929075742043268,
+      "active_error_snr_db": 10.951762882833249,
+      "active_level_difference_db": -1.0780021101742947,
+      "inactive_output_level_dbfs": -54.6531629511466
+    },
+    {
+      "file": "speaker016_utt02_seg0012_noisy.wav",
+      "stoi": 0.9970245252471204,
+      "active_error_snr_db": 11.962639318181587,
+      "active_level_difference_db": -0.9941996119405534,
+      "inactive_output_level_dbfs": -55.27231647260736
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "stoi": 0.9714549338165487,
+      "active_error_snr_db": 13.273153766316057,
+      "active_level_difference_db": -0.12473021662434042,
+      "inactive_output_level_dbfs": -64.57726577540294
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "stoi": 0.9454288492883701,
+      "active_error_snr_db": 15.063823824735254,
+      "active_level_difference_db": -0.04630604693927932,
+      "inactive_output_level_dbfs": -62.609538383595876
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "stoi": 0.9856839086019155,
+      "active_error_snr_db": 16.496705325147282,
+      "active_level_difference_db": -0.0010199525777553483,
+      "inactive_output_level_dbfs": -59.18493253230893
+    },
+    {
+      "file": "speaker037_utt01_seg0004_noisy.wav",
+      "stoi": 0.9972394922972774,
+      "active_error_snr_db": 17.438987057201047,
+      "active_level_difference_db": -0.032009028729091435,
+      "inactive_output_level_dbfs": -60.64649996227959
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "stoi": 0.994386259883686,
+      "active_error_snr_db": 15.946080957945622,
+      "active_level_difference_db": 0.021167976107285803,
+      "inactive_output_level_dbfs": -56.62636932321871
+    },
+    {
+      "file": "speaker037_utt01_seg0006_noisy.wav",
+      "stoi": 0.9795580218707194,
+      "active_error_snr_db": 14.844086543668844,
+      "active_level_difference_db": 0.053161027341971936,
+      "inactive_output_level_dbfs": -52.387898220099544
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "stoi": 0.991655735295749,
+      "active_error_snr_db": 15.647192119058866,
+      "active_level_difference_db": -0.060491933703916485,
+      "inactive_output_level_dbfs": -60.47091975738585
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "stoi": 0.9942123826578472,
+      "active_error_snr_db": 16.124854413856763,
+      "active_level_difference_db": 0.054153009115888606,
+      "inactive_output_level_dbfs": -59.26169986891152
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "stoi": 0.9780992462110749,
+      "active_error_snr_db": 14.835965376240996,
+      "active_level_difference_db": 0.03122255407932609,
+      "inactive_output_level_dbfs": -58.082676544392974
+    },
+    {
+      "file": "speaker037_utt01_seg0010_noisy.wav",
+      "stoi": 0.9610642919114366,
+      "active_error_snr_db": 14.19980124717026,
+      "active_level_difference_db": 0.017801584713309657,
+      "inactive_output_level_dbfs": -58.86946090475134
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "stoi": 0.9823231738873147,
+      "active_error_snr_db": 14.898447235443035,
+      "active_level_difference_db": 0.06613605367818537,
+      "inactive_output_level_dbfs": -57.59307270261366
+    },
+    {
+      "file": "speaker037_utt01_seg0012_noisy.wav",
+      "stoi": 0.9900498381812047,
+      "active_error_snr_db": 15.791455953070718,
+      "active_level_difference_db": 0.07975635609383352,
+      "inactive_output_level_dbfs": -56.94243392794141
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "stoi": 0.9603863969683681,
+      "active_error_snr_db": 12.406132556837587,
+      "active_level_difference_db": -0.034666332493984445,
+      "inactive_output_level_dbfs": -56.45342685591578
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "stoi": 0.9640965598426134,
+      "active_error_snr_db": 13.067098691103574,
+      "active_level_difference_db": -0.04636180776712065,
+      "inactive_output_level_dbfs": -60.34297227634219
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "stoi": 0.9981939543065527,
+      "active_error_snr_db": 15.821229643746728,
+      "active_level_difference_db": 0.0116557278053836,
+      "inactive_output_level_dbfs": -53.66323636253213
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "stoi": 0.9254740318378951,
+      "active_error_snr_db": 11.464234947910247,
+      "active_level_difference_db": -0.0003235248919267171,
+      "inactive_output_level_dbfs": -59.30351995373403
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "stoi": 0.9866802330667058,
+      "active_error_snr_db": 16.261497617676305,
+      "active_level_difference_db": 0.08742091848733025,
+      "inactive_output_level_dbfs": -55.64083998486442
+    },
+    {
+      "file": "speaker037_utt02_seg0001_noisy.wav",
+      "stoi": 0.9630334302163563,
+      "active_error_snr_db": 15.7029964304631,
+      "active_level_difference_db": 0.05103573140863317,
+      "inactive_output_level_dbfs": -61.93348694093718
+    },
+    {
+      "file": "speaker037_utt02_seg0002_noisy.wav",
+      "stoi": 0.9787448909349481,
+      "active_error_snr_db": 15.386800167655295,
+      "active_level_difference_db": 0.020032092900288248,
+      "inactive_output_level_dbfs": -58.52236488199815
+    },
+    {
+      "file": "speaker037_utt02_seg0003_noisy.wav",
+      "stoi": 0.9287980777469811,
+      "active_error_snr_db": 13.13622421059649,
+      "active_level_difference_db": 0.06643984909335432
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "stoi": 0.9861629819376639,
+      "active_error_snr_db": 14.631540472331967,
+      "active_level_difference_db": 0.0035276049878208053
+    },
+    {
+      "file": "speaker037_utt02_seg0005_noisy.wav",
+      "stoi": 0.9264616102338836,
+      "active_error_snr_db": 15.598661760619404,
+      "active_level_difference_db": -0.009172754623883646,
+      "inactive_output_level_dbfs": -65.38621230684386
+    },
+    {
+      "file": "speaker037_utt02_seg0006_noisy.wav",
+      "stoi": 0.9358015828626143,
+      "active_error_snr_db": 13.147308569140455,
+      "active_level_difference_db": -0.04680005343193745,
+      "inactive_output_level_dbfs": -53.63568057720242
+    },
+    {
+      "file": "speaker037_utt02_seg0007_noisy.wav",
+      "stoi": 0.991006597149496,
+      "active_error_snr_db": 16.688402305947662,
+      "active_level_difference_db": 0.020550189167664594,
+      "inactive_output_level_dbfs": -53.32154515965807
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "stoi": 0.993428635261408,
+      "active_error_snr_db": 15.376624360012109,
+      "active_level_difference_db": -0.06511940767291088,
+      "inactive_output_level_dbfs": -52.558859922815486
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "stoi": 0.9897003847780125,
+      "active_error_snr_db": 16.011572874758592,
+      "active_level_difference_db": 0.0007273134787133071,
+      "inactive_output_level_dbfs": -55.51255598973582
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "stoi": 0.9821269656475634,
+      "active_error_snr_db": 15.45408492268869,
+      "active_level_difference_db": 0.034639652594321654,
+      "inactive_output_level_dbfs": -58.13890124800401
+    },
+    {
+      "file": "speaker037_utt02_seg0011_noisy.wav",
+      "stoi": 0.8959365530409302,
+      "active_error_snr_db": 11.265168418199337,
+      "active_level_difference_db": -0.1496377458625481,
+      "inactive_output_level_dbfs": -59.59961718292638
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "stoi": 0.9654594179969272,
+      "active_error_snr_db": 15.67306596596663,
+      "active_level_difference_db": 0.11766093963795132,
+      "inactive_output_level_dbfs": -56.3337899794427
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "stoi": 0.99715807459536,
+      "active_error_snr_db": 16.580232115669535,
+      "active_level_difference_db": -0.04115604165663048,
+      "inactive_output_level_dbfs": -52.899073598743485
+    },
+    {
+      "file": "speaker037_utt02_seg0014_noisy.wav",
+      "stoi": 0.9620659891282274,
+      "active_error_snr_db": 15.903199764602622,
+      "active_level_difference_db": 0.03901301401059047,
+      "inactive_output_level_dbfs": -58.255158410928786
+    },
+    {
+      "file": "speaker037_utt02_seg0015_noisy.wav",
+      "stoi": 0.9692858174337399,
+      "active_error_snr_db": 16.677534770191922,
+      "active_level_difference_db": 0.04469903689980771,
+      "inactive_output_level_dbfs": -56.149639550692044
+    },
+    {
+      "file": "speaker037_utt02_seg0016_noisy.wav",
+      "stoi": 0.9678849379709756,
+      "active_error_snr_db": 15.083842374856026,
+      "active_level_difference_db": 0.051980753397231655,
+      "inactive_output_level_dbfs": -53.64363560153063
+    },
+    {
+      "file": "speaker037_utt02_seg0017_noisy.wav",
+      "stoi": 0.9948079430853279,
+      "active_error_snr_db": 17.444618272317307,
+      "active_level_difference_db": -0.06792822106141246,
+      "inactive_output_level_dbfs": -57.399790314098055
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "stoi": 0.9731965250497389,
+      "active_error_snr_db": 13.707503732859399,
+      "active_level_difference_db": -0.07697233298838549,
+      "inactive_output_level_dbfs": -56.860606356414436
+    },
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "stoi": 0.9983823073029557,
+      "active_error_snr_db": 19.814130651486867,
+      "active_level_difference_db": -0.046611216714018,
+      "inactive_output_level_dbfs": -56.78164942914849
+    },
+    {
+      "file": "speaker007_utt01_seg0002_noisy.wav",
+      "stoi": 0.9887879241376432,
+      "active_error_snr_db": 18.697504281130435,
+      "active_level_difference_db": -0.11429689585850578,
+      "inactive_output_level_dbfs": -57.0222838183317
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "stoi": 0.9940149640715668,
+      "active_error_snr_db": 19.0199057688907,
+      "active_level_difference_db": -0.09140116897569592,
+      "inactive_output_level_dbfs": -56.7118940100508
+    },
+    {
+      "file": "speaker007_utt01_seg0004_noisy.wav",
+      "stoi": 0.9840957060584336,
+      "active_error_snr_db": 15.994891362764257,
+      "active_level_difference_db": 0.06445293945388986,
+      "inactive_output_level_dbfs": -54.93065039823898
+    },
+    {
+      "file": "speaker007_utt01_seg0005_noisy.wav",
+      "stoi": 0.9952806629136526,
+      "active_error_snr_db": 18.36724048904181,
+      "active_level_difference_db": -0.1227729155336566,
+      "inactive_output_level_dbfs": -54.819218159541236
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "stoi": 0.9393905257344765,
+      "active_error_snr_db": 10.664196681884224,
+      "active_level_difference_db": -0.717537087358578,
+      "inactive_output_level_dbfs": -55.954322721147214
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "stoi": 0.9906623479591707,
+      "active_error_snr_db": 15.385375434928726,
+      "active_level_difference_db": -0.15272373584199614,
+      "inactive_output_level_dbfs": -56.10888221309649
+    },
+    {
+      "file": "speaker007_utt01_seg0008_noisy.wav",
+      "stoi": 0.943611495927801,
+      "active_error_snr_db": 12.89752346639113,
+      "active_level_difference_db": -0.30217579294095037,
+      "inactive_output_level_dbfs": -56.49300235038452
+    },
+    {
+      "file": "speaker007_utt01_seg0009_noisy.wav",
+      "stoi": 0.983935583555903,
+      "active_error_snr_db": 16.44935802500252,
+      "active_level_difference_db": 0.022093328448623682,
+      "inactive_output_level_dbfs": -52.02624767664578
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "stoi": 0.94781990096456,
+      "active_error_snr_db": 15.113269869478072,
+      "active_level_difference_db": -0.4237527242612995
+    },
+    {
+      "file": "speaker007_utt01_seg0011_noisy.wav",
+      "stoi": 0.9848508677512928,
+      "active_error_snr_db": 16.70787422754637,
+      "active_level_difference_db": 0.03534358855981576,
+      "inactive_output_level_dbfs": -58.68689212195508
+    },
+    {
+      "file": "speaker007_utt01_seg0012_noisy.wav",
+      "stoi": 0.9919951605870034,
+      "active_error_snr_db": 16.407540160040178,
+      "active_level_difference_db": 0.0003318495279031812,
+      "inactive_output_level_dbfs": -52.85283788515895
+    },
+    {
+      "file": "speaker007_utt01_seg0013_noisy.wav",
+      "stoi": 0.9521355591683152,
+      "active_error_snr_db": 12.477534697049958,
+      "active_level_difference_db": -0.051535123544629614,
+      "inactive_output_level_dbfs": -57.312857574191085
+    },
+    {
+      "file": "speaker007_utt01_seg0014_noisy.wav",
+      "stoi": 0.976256567403386,
+      "active_error_snr_db": 14.873334957516239,
+      "active_level_difference_db": -0.3691452534536091,
+      "inactive_output_level_dbfs": -54.61791439548853
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "stoi": 0.9933684831415336,
+      "active_error_snr_db": 16.843914350326685,
+      "active_level_difference_db": -0.09795681792616787,
+      "inactive_output_level_dbfs": -54.7088214991366
+    },
+    {
+      "file": "speaker007_utt01_seg0016_noisy.wav",
+      "stoi": 0.9875811411147557,
+      "active_error_snr_db": 15.802759120260092,
+      "active_level_difference_db": -0.148311684249127,
+      "inactive_output_level_dbfs": -57.32069299931307
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "stoi": 0.9716222033891361,
+      "active_error_snr_db": 11.378208406486316,
+      "active_level_difference_db": -0.7351577724065229,
+      "inactive_output_level_dbfs": -58.11968088822306
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "stoi": 0.9809450990036078,
+      "active_error_snr_db": 18.78782990414026,
+      "active_level_difference_db": -0.06096161221566569,
+      "inactive_output_level_dbfs": -50.863827631423945
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "stoi": 0.9389895791716414,
+      "active_error_snr_db": 21.491457929050007,
+      "active_level_difference_db": -0.1663244595440548,
+      "inactive_output_level_dbfs": -51.88502707434998
+    },
+    {
+      "file": "speaker007_utt02_seg0003_noisy.wav",
+      "stoi": 0.9683951491257049,
+      "active_error_snr_db": 20.384125796056665,
+      "active_level_difference_db": -0.2130724438892988,
+      "inactive_output_level_dbfs": -51.009646084813596
+    },
+    {
+      "file": "speaker007_utt02_seg0004_noisy.wav",
+      "stoi": 0.9088666311572697,
+      "active_error_snr_db": 18.20898024785822,
+      "active_level_difference_db": -0.49367847183604163,
+      "inactive_output_level_dbfs": -53.0108887971747
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "stoi": 0.9639643046299177,
+      "active_error_snr_db": 20.11560834678544,
+      "active_level_difference_db": -0.15270363429314265,
+      "inactive_output_level_dbfs": -51.095081913911486
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "stoi": 0.9981398661404925,
+      "active_error_snr_db": 24.461214875400405,
+      "active_level_difference_db": -0.18941105795255817,
+      "inactive_output_level_dbfs": -49.753519036746624
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "stoi": 0.9653509037762211,
+      "active_error_snr_db": 19.45123329383096,
+      "active_level_difference_db": -0.17370796755321988,
+      "inactive_output_level_dbfs": -47.410560798342104
+    },
+    {
+      "file": "speaker007_utt02_seg0008_noisy.wav",
+      "stoi": 0.9927957246760334,
+      "active_error_snr_db": 23.247038968965967,
+      "active_level_difference_db": -0.19162166102962755,
+      "inactive_output_level_dbfs": -53.033878413237396
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "stoi": 0.9623068660158848,
+      "active_error_snr_db": 15.149778443307644,
+      "active_level_difference_db": -1.0723050975048989,
+      "inactive_output_level_dbfs": -57.678609651136284
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "stoi": 0.9812083142519479,
+      "active_error_snr_db": 20.53766667192341,
+      "active_level_difference_db": -0.0707591240709242,
+      "inactive_output_level_dbfs": -48.832125553678765
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "stoi": 0.941835393644446,
+      "active_error_snr_db": 17.10746347148571,
+      "active_level_difference_db": -0.4722652596896513,
+      "inactive_output_level_dbfs": -43.93214116608435
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "stoi": 0.977766095448742,
+      "active_error_snr_db": 19.15293396135518,
+      "active_level_difference_db": -0.2503422164421246,
+      "inactive_output_level_dbfs": -55.264044362642686
+    },
+    {
+      "file": "speaker007_utt02_seg0013_noisy.wav",
+      "stoi": 0.9773193584311652,
+      "active_error_snr_db": 15.920123103544853,
+      "active_level_difference_db": -0.23913416943061,
+      "inactive_output_level_dbfs": -54.47264359557201
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "stoi": 0.9597236276378461,
+      "active_error_snr_db": 16.478949268581083,
+      "active_level_difference_db": -0.18767742008585653,
+      "inactive_output_level_dbfs": -52.81209600764438
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "stoi": 0.9645172120258617,
+      "active_error_snr_db": 14.052358944626487,
+      "active_level_difference_db": -0.21489424352245362,
+      "inactive_output_level_dbfs": -58.867628086279325
+    },
+    {
+      "file": "speaker040_utt01_seg0002_noisy.wav",
+      "stoi": 0.9216979096870792,
+      "active_error_snr_db": 14.832342114624208,
+      "active_level_difference_db": -0.07958587629161462,
+      "inactive_output_level_dbfs": -66.83838321794747
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "stoi": 0.9926028831189199,
+      "active_error_snr_db": 16.640457238772115,
+      "active_level_difference_db": -0.146370868680368,
+      "inactive_output_level_dbfs": -62.47117292086919
+    },
+    {
+      "file": "speaker040_utt01_seg0004_noisy.wav",
+      "stoi": 0.9424077129347262,
+      "active_error_snr_db": 14.972105968104042,
+      "active_level_difference_db": -0.1388665006310586,
+      "inactive_output_level_dbfs": -53.67632723785028
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "stoi": 0.9831985963646165,
+      "active_error_snr_db": 15.420527533637799,
+      "active_level_difference_db": -0.20105758026823112,
+      "inactive_output_level_dbfs": -52.74288481415026
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "stoi": 0.9029862107997547,
+      "active_error_snr_db": 12.867854457269507,
+      "active_level_difference_db": -0.17615205993198407,
+      "inactive_output_level_dbfs": -48.67278187632711
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "stoi": 0.9476559002541413,
+      "active_error_snr_db": 15.238880374129145,
+      "active_level_difference_db": -0.29431583151668195,
+      "inactive_output_level_dbfs": -54.17170140257501
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "stoi": 0.9428324555460261,
+      "active_error_snr_db": 14.62497507557535,
+      "active_level_difference_db": -0.08813542100343282,
+      "inactive_output_level_dbfs": -57.506798290044976
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "stoi": 0.9842033477943677,
+      "active_error_snr_db": 16.759635362519127,
+      "active_level_difference_db": -0.026760075159022335,
+      "inactive_output_level_dbfs": -57.64385839802695
+    },
+    {
+      "file": "speaker040_utt01_seg0010_noisy.wav",
+      "stoi": 0.948204380068572,
+      "active_error_snr_db": 15.470685411094749,
+      "active_level_difference_db": -0.09647381239853146,
+      "inactive_output_level_dbfs": -58.636099815965665
+    },
+    {
+      "file": "speaker040_utt01_seg0011_noisy.wav",
+      "stoi": 0.9690124807472436,
+      "active_error_snr_db": 15.172438922195523,
+      "active_level_difference_db": -0.1204494770316542,
+      "inactive_output_level_dbfs": -51.538910073397204
+    },
+    {
+      "file": "speaker040_utt01_seg0012_noisy.wav",
+      "stoi": 0.9497989622904308,
+      "active_error_snr_db": 16.206477416282947,
+      "active_level_difference_db": -0.032999743060208496,
+      "inactive_output_level_dbfs": -56.71980880843768
+    },
+    {
+      "file": "speaker040_utt01_seg0013_noisy.wav",
+      "stoi": 0.9315192576931521,
+      "active_error_snr_db": 16.104754806085776,
+      "active_level_difference_db": 0.08736814104260372,
+      "inactive_output_level_dbfs": -56.45076973190342
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "stoi": 0.8834789933865037,
+      "active_error_snr_db": 12.317509447849677,
+      "active_level_difference_db": -0.19093204756117743,
+      "inactive_output_level_dbfs": -54.09092141551923
+    },
+    {
+      "file": "speaker040_utt01_seg0015_noisy.wav",
+      "stoi": 0.9836684364793313,
+      "active_error_snr_db": 15.846839565427583,
+      "active_level_difference_db": -0.1816481274979613,
+      "inactive_output_level_dbfs": -51.84226624161445
+    },
+    {
+      "file": "speaker040_utt01_seg0016_noisy.wav",
+      "stoi": 0.9438085902950475,
+      "active_error_snr_db": 14.582477452539536,
+      "active_level_difference_db": 0.0020488130566074943,
+      "inactive_output_level_dbfs": -52.78443501828575
+    },
+    {
+      "file": "speaker040_utt01_seg0017_noisy.wav",
+      "stoi": 0.967561069268472,
+      "active_error_snr_db": 16.33761765006229,
+      "active_level_difference_db": 0.0018089001283771913,
+      "inactive_output_level_dbfs": -57.315784775770624
+    },
+    {
+      "file": "speaker040_utt01_seg0018_noisy.wav",
+      "stoi": 0.9277470286315462,
+      "active_error_snr_db": 12.82730169317588,
+      "active_level_difference_db": -0.02415063667560054,
+      "inactive_output_level_dbfs": -48.77848378556671
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "stoi": 0.9672565808928637,
+      "active_error_snr_db": 15.973599353490025,
+      "active_level_difference_db": -0.03151218372548527,
+      "inactive_output_level_dbfs": -55.945464765740205
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "stoi": 0.9880077606457082,
+      "active_error_snr_db": 14.939208863516644,
+      "active_level_difference_db": -0.03597076376260692,
+      "inactive_output_level_dbfs": -55.387926115739376
+    },
+    {
+      "file": "speaker040_utt02_seg0002_noisy.wav",
+      "stoi": 0.860379842889069,
+      "active_error_snr_db": 12.515179303519442,
+      "active_level_difference_db": -0.0008093264804592588,
+      "inactive_output_level_dbfs": -54.47064908735976
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "stoi": 0.9764399302674316,
+      "active_error_snr_db": 14.077638992618835,
+      "active_level_difference_db": -0.15198519980743952,
+      "inactive_output_level_dbfs": -50.69654075304235
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "stoi": 0.9337082359649579,
+      "active_error_snr_db": 14.921240200233964,
+      "active_level_difference_db": -0.011884570802775723,
+      "inactive_output_level_dbfs": -53.66374428595675
+    },
+    {
+      "file": "speaker040_utt02_seg0005_noisy.wav",
+      "stoi": 0.9904774505075912,
+      "active_error_snr_db": 14.520605481636125,
+      "active_level_difference_db": -0.11601128116143804,
+      "inactive_output_level_dbfs": -53.711993382467824
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "stoi": 0.9632572547315357,
+      "active_error_snr_db": 12.877505332398915,
+      "active_level_difference_db": -0.26093699580894847,
+      "inactive_output_level_dbfs": -55.9915657330146
+    },
+    {
+      "file": "speaker040_utt02_seg0007_noisy.wav",
+      "stoi": 0.9576948706364778,
+      "active_error_snr_db": 13.560039682223836,
+      "active_level_difference_db": 0.07142315333764757,
+      "inactive_output_level_dbfs": -57.79406068065534
+    },
+    {
+      "file": "speaker040_utt02_seg0008_noisy.wav",
+      "stoi": 0.8849291355342488,
+      "active_error_snr_db": 15.071616138489123,
+      "active_level_difference_db": -0.11312075626988667,
+      "inactive_output_level_dbfs": -59.11683488563522
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "stoi": 0.9353989605219378,
+      "active_error_snr_db": 12.325658906183873,
+      "active_level_difference_db": -0.29086301195666253,
+      "inactive_output_level_dbfs": -54.95018646488017
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "stoi": 0.9863541632613623,
+      "active_error_snr_db": 14.644674503711908,
+      "active_level_difference_db": -0.025070043084853097,
+      "inactive_output_level_dbfs": -56.84322531271435
+    },
+    {
+      "file": "speaker040_utt02_seg0011_noisy.wav",
+      "stoi": 0.9387558584291261,
+      "active_error_snr_db": 15.489508270895534,
+      "active_level_difference_db": -0.07836095311124114,
+      "inactive_output_level_dbfs": -53.57332137473431
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "stoi": 0.9793181116428589,
+      "active_error_snr_db": 13.794435885398217,
+      "active_level_difference_db": -0.14146027532916117,
+      "inactive_output_level_dbfs": -53.035513176018874
+    },
+    {
+      "file": "speaker040_utt02_seg0013_noisy.wav",
+      "stoi": 0.9110762652808462,
+      "active_error_snr_db": 12.339477533322832,
+      "active_level_difference_db": -0.05441203207196516,
+      "inactive_output_level_dbfs": -50.4486680259957
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "stoi": 0.9822142359700273,
+      "active_error_snr_db": 16.69629955776276,
+      "active_level_difference_db": -0.0387435357406749,
+      "inactive_output_level_dbfs": -56.880602445201575
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "stoi": 0.9277085159041679,
+      "active_error_snr_db": 12.756190366117995,
+      "active_level_difference_db": -0.1505671527921171,
+      "inactive_output_level_dbfs": -56.09774857999532
+    }
+  ]
+}

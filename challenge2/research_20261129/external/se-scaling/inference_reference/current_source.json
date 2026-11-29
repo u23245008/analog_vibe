@@ -1,0 +1,9 @@
+{
+  "repo": "https://github.com/espnet/espnet",
+  "revision": "236c45e3e92763ff25763ada363511b6c1aba2df",
+  "files": [
+    "enh_inference.py",
+    "stft_encoder.py",
+    "stft_decoder.py"
+  ]
+}

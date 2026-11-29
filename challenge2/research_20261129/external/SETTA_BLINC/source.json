@@ -1,0 +1,90 @@
+{
+  "repository": "https://github.com/tobiaaa/SETTA",
+  "revision": "f3e92fdd48ce3fcdd9471a0e74ea45a659756c66",
+  "files": [
+    {
+      "file": "adaptation/blinc/blinc.py",
+      "url": "https://raw.githubusercontent.com/tobiaaa/SETTA/f3e92fdd48ce3fcdd9471a0e74ea45a659756c66/adaptation/blinc/blinc.py",
+      "sha256": "399e5dc095010eb13ae1f89bb043b2edd75d74db60d9cfe7a83fe1983842c382"
+    },
+    {
+      "file": "adaptation/blinc/util.py",
+      "url": "https://raw.githubusercontent.com/tobiaaa/SETTA/f3e92fdd48ce3fcdd9471a0e74ea45a659756c66/adaptation/blinc/util.py",
+      "sha256": "9c58ca6be166ff7c6bc97624df34ae9d216b3c93b5682274a29b9a9d41649bf0"
+    },
+    {
+      "file": "config/adaptation/blinc.yaml",
+      "url": "https://raw.githubusercontent.com/tobiaaa/SETTA/f3e92fdd48ce3fcdd9471a0e74ea45a659756c66/config/adaptation/blinc.yaml",
+      "sha256": "6d9e193d3cdf005a4d2bb702eb16dc912ee54a491cd628665d374ffdc949b961"
+    },
+    {
+      "file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/tobiaaa/SETTA/f3e92fdd48ce3fcdd9471a0e74ea45a659756c66/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    }
+  ],
+  "downloaded_audio": false,
+  "coefficient_files": [
+    {
+      "file": "config/adaptation/regress/am_pesq.yaml",
+      "sha256": "a76dc5e1d4d450f98c9d16ebdf8d7fe9f351bbb43d8bb0c9104982ee99ac1ccf",
+      "used_in_experiments": true
+    },
+    {
+      "file": "config/adaptation/regress/am_pesq_const.yaml",
+      "sha256": "c71e3c7dee784c1c7e2137f3ded7020b93bfe6b19cb04fc49daf6678cd90ba90",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/am_pesq_lin.yaml",
+      "sha256": "7c3042a7d9cd9cbd6b71932944fd60c44177b200c20246d8debd08e11d0ea796",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/am_pesq_vbd.yaml",
+      "sha256": "87bb56e2452717b10b27a95de15f2b3637289c42561ea64627ecf2a066110fd3",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/am_sisdr.yaml",
+      "sha256": "affed4e86b894abfb24ce86ed55cdd4a33f93be686a9cdf55376bdf2bb6cc451",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/am_stoi.yaml",
+      "sha256": "d0474a356d08cf2e8c4b4bcf07f9319d7a606bd0755d7170da9dbb333d63beb3",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/am_visqol.yaml",
+      "sha256": "5277b4c354d61650ed3392ed628429f6d3350c3bca09eb9df67562fafffb0e49",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/cmgan_pesq.yaml",
+      "sha256": "dff4ac482133128905d020504cf52f809ed08ddf3ea2a1497f509936ce453c5d",
+      "used_in_experiments": true
+    },
+    {
+      "file": "config/adaptation/regress/cmgan_pesq_const.yaml",
+      "sha256": "754463077d8f9d4e6a0f7f6514285a56f70da261b76d9d8cc16bebbc5146fd37",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/cmgan_pesq_lin.yaml",
+      "sha256": "de672d2f65cc507e79e85938c80b72f88dcf9a2b8138fe9c86f75aa099f9d36a",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/cmgan_sisdr.yaml",
+      "sha256": "8d0ae10ce26feb3ba6644e1e031cf677f388ab41d293a1585217b98441de8b4e",
+      "used_in_experiments": false
+    },
+    {
+      "file": "config/adaptation/regress/cmgan_stoi.yaml",
+      "sha256": "a128bff57d99a2728423349f2c1c0c1a6662c7901ac58453c9e8a975d2102d92",
+      "used_in_experiments": false
+    }
+  ],
+  "provided_course_clean_used": false
+}

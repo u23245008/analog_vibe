@@ -1,0 +1,15 @@
+{
+  "name": "r6_loco_diverse8",
+  "parents": [
+    "r5_loco_diverse5",
+    "r6_loco_shift32",
+    "r6_loco_shift64",
+    "r6_loco_shift96"
+  ],
+  "weights": [
+    0.625,
+    0.125,
+    0.125,
+    0.125
+  ]
+}

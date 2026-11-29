@@ -1,0 +1,121 @@
+{
+  "_id": "6a60bd030f9ac9b1b3d7446a",
+  "id": "nvidia/NVIDIA-NemotronLabs-RE-USE",
+  "private": false,
+  "pipeline_tag": "audio-to-audio",
+  "library_name": "mamba-ssm",
+  "tags": [
+    "mamba-ssm",
+    "safetensors",
+    "speech-enhancement",
+    "universal speech enhancement",
+    "multiple input sampling rates",
+    "language-agnostic",
+    "audio-to-audio",
+    "arxiv:2603.02641",
+    "arxiv:2606.25621",
+    "license:openmdw-1.1",
+    "region:us"
+  ],
+  "downloads": 39917,
+  "likes": 252,
+  "modelId": "nvidia/NVIDIA-NemotronLabs-RE-USE",
+  "author": "nvidia",
+  "sha": "31f82f2efad1095034492f236e8dac9239ba713b",
+  "lastModified": "2026-10-22T21:41:39.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "openmdw-1.1",
+    "track_downloads": true,
+    "pipeline_tag": "audio-to-audio",
+    "library_name": "mamba-ssm",
+    "tags": [
+      "speech-enhancement",
+      "universal speech enhancement",
+      "multiple input sampling rates",
+      "language-agnostic"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "bias.md"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "explainability.md"
+    },
+    {
+      "rfilename": "inference.py"
+    },
+    {
+      "rfilename": "inference.sh"
+    },
+    {
+      "rfilename": "inference_chunk.py"
+    },
+    {
+      "rfilename": "inference_chunk.sh"
+    },
+    {
+      "rfilename": "long_noisy_audio/mic_test2.wav"
+    },
+    {
+      "rfilename": "model.safetensors"
+    },
+    {
+      "rfilename": "models/codec_module_time_d4.py"
+    },
+    {
+      "rfilename": "models/generator_SEMamba_time_d4.py"
+    },
+    {
+      "rfilename": "models/mamba_block2_SEMamba.py"
+    },
+    {
+      "rfilename": "models/stfts.py"
+    },
+    {
+      "rfilename": "noisy_audio/mic_test2.wav"
+    },
+    {
+      "rfilename": "privacy.md"
+    },
+    {
+      "rfilename": "recipes/USEMamba_30x1_lr_00002_norm_05_vq_065_nfft_320_hop_40_NRIR_012_pha_0005_com_04_early_001.yaml"
+    },
+    {
+      "rfilename": "safety_security.md"
+    },
+    {
+      "rfilename": "utils/util.py"
+    }
+  ],
+  "spaces": [
+    "nvidia/NVIDIA-NemotronLabs-RE-USE",
+    "eustlb/audio-to-audio-models-on-the-hub",
+    "nvidia/NVIDIA-NemotronLabs-RE-USE-laughter_VideoOut_1min",
+    "danielrosehill/Audio-To-Audio-Index"
+  ],
+  "createdAt": "2026-07-22T12:52:19.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 9607747
+    },
+    "total": 9607747
+  },
+  "usedStorage": 39783585
+}

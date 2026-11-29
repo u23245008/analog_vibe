@@ -1,0 +1,12 @@
+{
+  "name": "dpdf_spectral50_p2",
+  "parents": [
+    "tta_triple_mp50_p2",
+    "dpdf8"
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "spectral_power": 2
+}
