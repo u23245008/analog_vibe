@@ -17,7 +17,7 @@
 - 추가 실험의 최고 PESQ는 3.69035로 상승 폭이 작아 기준을 교체하지 않았습니다. 목표 3.8은 아직 달성하지 못했습니다.
 - 모델 가중치는 Git LFS로 받습니다: `git lfs install`, `git lfs pull`.
 
-새 WAV를 처리하는 **3.69 실행기는 루트 `main.py`**입니다. `challenge2/denoise.py`는 이전 **3.3556** 실행기로 보존했습니다. 기존 CNN 진입점은 `main_cnn_history.py`에 보존했습니다.
+새 WAV를 처리하는 **3.69 실행기는 루트 `main.py`**입니다. `challenge2/denoise.py`는 이전 **3.3556** 실행기로 보존했습니다.
 
 제공 Clean은 출력 저장 후 별도 수치 채점에만 사용합니다. 새 실행기는 기존 연구의 고정 Train-Noisy 참조 자료를 사용하며, Validation 처리본이나 과거 파일별 분기 목록을 추론에 재사용하지 않습니다.
 
@@ -70,6 +70,5 @@ python challenge2/denoise.py --input input --output output
 - [전체 실험 수치](challenge2/results/summary.csv)
 - [현재 후보의 전체 Validation 평가](challenge2/results/experiments/pcs_25_dpdf_mix10/evaluation.json)
 - [모델 출처·해시](challenge2/model_manifest.json)
-- [기존 CNN 실험 설명](README_CNN_history.md)
 
-기존 루트 CNN 코드와 기록은 보존했습니다. 그 실험은 이번에 추가한 Noisy-only 연구 단계 및 현재 선호 후보와 별개이며, 이번 구현/추론에서는 참조하지 않았습니다.
+과거 Train Clean 지도학습 CNN의 코드·가중치·실험 결과는 2026-11-30 현재 브랜치에서 제거했습니다. 현재 Noisy-only 실행기와 연구 자료는 유지합니다. 이 삭제는 과거 Git 커밋을 변경하지 않습니다.

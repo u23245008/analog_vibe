@@ -241,3 +241,7 @@ challenge2/research_20261129/external/checkpoints/DPDFNet/onnx/
 challenge2/research_20261129/external/checkpoints/MossFormerGAN_SE_16K/
 challenge2/research_20261129/external/checkpoints/ZipEnhancer_16K/pytorch_model.bin
 
+
+# Retired Clean-supervised CNN artifacts
+/checkpoints/mask_cnn.pt
+/runs/001_baseline/
