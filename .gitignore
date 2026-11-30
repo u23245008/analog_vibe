@@ -229,3 +229,7 @@ output/
 local_previews/
 *.tmp
 
+
+# Retired Clean-supervised CNN artifacts
+/checkpoints/mask_cnn.pt
+/runs/001_baseline/
