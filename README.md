@@ -11,7 +11,7 @@
 
 이번 브랜치는 **연구 스냅샷**입니다. 3.6900 전체 알고리즘을 임의의 새 Noisy 입력에 적용하는 범용 제출 패키지 이식은 포함하지 않습니다. 아래 `challenge2/denoise.py`는 이전 **3.3556** 실행기이며, 3.6900 점수의 실행 명령으로 사용하지 않습니다. 이전 루트 설명은 [이전 README](README_3.3556_history.md)에 보존했습니다.
 
-제공 Clean은 출력 저장 후 별도 수치 채점에만 사용했고, 새 스냅샷에는 원본 Noisy/Clean 음성과 과제 답안 코드를 포함하지 않았습니다. 기존 루트 CNN 자료는 별도 역사 자료이며 이번 연구에서 분석·참조하지 않았습니다.
+제공 Clean은 출력 저장 후 별도 수치 채점에만 사용했고, 새 스냅샷에는 원본 Noisy/Clean 음성과 과제 답안 코드를 포함하지 않았습니다.
 
 ## 이전 3.3556 실행기 안내
 
@@ -24,11 +24,10 @@ python -m pip install -r challenge2/requirements.txt
 python challenge2/denoise.py --input input --output output
 ```
 
-CPU가 기본값입니다. PyTorch의 CPU/CUDA/XPU 설치 방법과 재현 안내는 위 문서를 확인합니다. 현재 버전은 루트의 `main.py` 대신 **`challenge2/denoise.py`**를 실행합니다.
+CPU가 기본값입니다. PyTorch의 CPU/CUDA/XPU 설치 방법과 재현 안내는 위 문서를 확인합니다. 3.3556 버전은 **`challenge2/denoise.py`**를 실행합니다.
 
 - [전체 실험 수치](challenge2/results/summary.csv)
 - [현재 후보의 전체 Validation 평가](challenge2/results/experiments/pcs_25_dpdf_mix10/evaluation.json)
 - [모델 출처·해시](challenge2/model_manifest.json)
-- [기존 CNN 실험 설명](README_CNN_history.md)
 
-기존 루트 CNN 코드와 기록은 보존했습니다. 그 실험은 이번에 추가한 Noisy-only 연구 단계 및 현재 선호 후보와 별개이며, 이번 구현/추론에서는 참조하지 않았습니다.
+과거 Train Clean 지도학습 CNN의 코드·가중치·실험 결과는 2026-11-30 현재 브랜치에서 제거했습니다. 현재 Noisy-only 실행기와 연구 자료는 유지합니다. 이 삭제는 과거 Git 커밋을 변경하지 않습니다.
