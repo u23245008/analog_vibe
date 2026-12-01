@@ -1,85 +1,59 @@
-# analog_vibe — 2차 음성 잡음 제거 챌린지
+# analog_vibe — 2차 음성 잡음 제거
 
-최신 연구 후보는 **PESQ-WB 3.8005 / SNR 21.1641 dB** (`r99_native_ceiling150`)입니다. 제공 Validation 164개 전체의 평균이며 히든 테스트 결과는 아닙니다.
+팀: **2조 상하이조** · 실행 버전 태그: **`runner-3.8005-20261202`**. 제출 회차와 AI 활용 내역서는 실제 제출 시 별도로 확정합니다.
 
-**[2026-12-01 연구 스냅샷과 재구성 안내](challenge2/research_20261201/README.md)**
+`main.py`는 **3.8005 연구 후보(`r99_native_ceiling150`)의 처리 방식**을 새 Noisy 입력에 적용하는 실행기입니다. 기존 3.69 실행기와 연구 기록도 별도로 보존합니다.
 
-- 코드·선택 가중치·실험 결과와 새 후보/기존 선호 기준 3.7743의 출력 164개씩을 보존했습니다.
-- 새 3.8005 후보의 사용자 비교 청취 확인은 대기 중입니다.
-- Git LFS로 가중치와 ZIP을 받습니다: `git lfs install`, `git lfs pull`.
-- **3.8005는 연구 산출물입니다. 아래 `main.py` 실행기는 3.69 버전이며, 3.8005 범용 추론 실행기로 이식한 상태는 아닙니다.**
+새 `main.py`로 Validation Noisy 164개를 처음부터 처리하고 독립 채점한 평균은 **PESQ-WB 3.800427 / SNR 21.163986 dB**입니다. 원래 연구 산출물은 PESQ-WB 3.800461 / SNR 21.164128 dB였으며, 두 측정을 구분해 [검증 기록](challenge2/results/runner38005_validation/README.md)에 보존합니다. 이 수치는 히든 테스트 점수가 아닙니다.
 
-## 기존 3.69 범용 실행기와 검증 결과
+## 설치와 실행
 
-새 `main.py` 실행기로 원본 Noisy **164개를 다시 처리한 실측 평균은 PESQ-WB 3.6891 / SNR 19.7731 dB**입니다. 기존 연구 기준 `r11_joint_r11`은 **3.6900 / 19.9831 dB**입니다. PESQ는 거의 유지됐지만 SNR은 약 **0.21 dB 낮아**, 두 지표가 완전히 같다고 주장하지 않습니다. 히든 테스트 점수는 아닙니다.
-
-| 검증 164개 전체 | PESQ-WB | SNR (dB) |
-|---|---:|---:|
-| 기존 연구 산출물 | 3.6899931140 | 19.9830852619 |
-| 새 실행기, CUDA | 3.6890739173 | 19.7730583281 |
-| 차이 | -0.0009191967 | -0.2100269338 |
-
-[실측 평가](challenge2/results/runner369_validation/evaluation.json), [파일별 점수](challenge2/results/runner369_validation/per_file_scores.json), [입출력·출처 검증](challenge2/results/runner369_validation/verification.json), [새 파일 CPU 시험](challenge2/results/runner369_validation/new_input_smoke.json)을 확인할 수 있습니다. 모든 파일을 포함했고 정답에 맞춘 음량·시간 보정은 하지 않았습니다. 마지막 예측을 FP32로 다시 계산한 비교도 SNR 차이를 해소하지 못해 기존 BF16 경로를 유지했습니다.
-
-**[2026-11-29 연구 스냅샷과 재현 안내](challenge2/research_20261129/README.md)**
-
-- 기준 출력 164개, 마지막 결합 재구성 도구, 연구 코드와 선택 학습 가중치를 보존했습니다.
-- 전체 완료 실험 1,356개 설정과 마지막 추가 실험 116개 설정의 결과를 포함합니다.
-- 이전 스냅샷 당시 추가 실험의 최고 PESQ는 3.69035였으며, 해당 기록과 실행기는 보존했습니다. 최신 3.8005 연구 후보는 위의 새 스냅샷에서 확인합니다.
-- 모델 가중치는 Git LFS로 받습니다: `git lfs install`, `git lfs pull`.
-
-새 WAV를 처리하는 **3.69 실행기는 루트 `main.py`**입니다. `challenge2/denoise.py`는 이전 **3.3556** 실행기로 보존했습니다.
-
-제공 Clean은 출력 저장 후 별도 수치 채점에만 사용합니다. 새 실행기는 기존 연구의 고정 Train-Noisy 참조 자료를 사용하며, Validation 처리본이나 과거 파일별 분기 목록을 추론에 재사용하지 않습니다.
-
-## 새 음성 처리: 3.69 실행기
-
-Python 3.12 이상에서 저장소 루트에서 실행합니다. 최초 설치에는 인터넷이 필요하고, 가중치와 참조 자료 준비가 끝나면 오프라인으로 처리합니다.
+Python 3.13에서 개발·검증합니다. 저장소 루트에서 실행하세요. 최초 설치·Git LFS 다운로드가 끝나면 추론 중 추가 다운로드는 하지 않습니다.
 
 ```powershell
 git lfs install
-git lfs pull --include "challenge2/artifacts/runner369_bank.zip,challenge2/research_20261129/external/checkpoints/gap-urgenet/Predictor.pt,challenge2/research_20261129/noisy_adaptation_r11/checkpoints/ema_step0192.pt" --exclude ""
+git lfs pull
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r challenge2/requirements-369.txt
-.venv\Scripts\python.exe challenge2/prepare_369.py
+.venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe main.py --input input --output output
 ```
 
-`--input`에 WAV 한 개 또는 WAV 폴더를 지정합니다. 하위 폴더 구조를 유지해 PCM-16 WAV로 저장하고, 샘플링 주파수·샘플 수·채널 수를 유지합니다. 여러 채널은 모노로 평균한 후 처리한 소리를 모든 채널에 기록합니다. 내부에서는 16 kHz·3초로 나누어 처리하며 짧은 구간은 반사 패딩합니다. 원래 16 kHz·모노·3초 입력은 샘플 단위로 그대로 모델에 전달합니다.
+Linux에서는 가상환경의 Python 경로를 `.venv/bin/python`으로 바꿉니다. 실행 전 `input/` 폴더에 처리할 Noisy WAV를 넣으세요.
 
-CUDA/XPU가 사용 가능하면 자동 선택하며 `--device cuda`, `--device xpu`, `--device cpu`로 지정할 수도 있습니다. CUDA/XPU에는 해당 장치용 PyTorch/TorchAudio 빌드가 필요합니다. Windows에서는 `run_369.cmd`를 실행하거나 그 파일 위에 입력 파일/폴더를 끌어다 놓아도 됩니다. 기본 출력은 `output/`입니다. 기존 출력 교체에는 `--overwrite`가 필요합니다.
+Windows에서는 `run_38005.cmd`를 실행해도 됩니다. CUDA/XPU 사용 시 해당 장치용 PyTorch와 TorchAudio를 먼저 설치하고 나머지 requirements를 설치합니다. `--device cpu`, `--device cuda`, `--device xpu`로 장치를 지정할 수 있으며 기본은 자동 선택입니다.
 
-3.69는 여러 신경망과 통계 처리 단계를 사용하는 **오프라인 폴더 처리 방식**으로 실행 시간이 깁니다. 같은 폴더의 입력들에서 공통 잡음을 찾고, `*_seg0001_noisy.wav` 형식의 인접 파일을 문맥으로 사용합니다. 일반 이름의 파일이나 인접 파일이 없으면 반사 패딩을 사용합니다. 입력 파일의 조합이 달라지면 결과도 달라질 수 있으며, 새 음성의 PESQ가 항상 3.69라는 뜻은 아닙니다. 긴 음성은 3초 경계에서 처리 차이가 들릴 수 있습니다.
+전체 Validation 수치 검증 장치는 Intel Arc 140V XPU입니다. CPU는 별도의 빈 환경에서 실제 Noisy 한 파일의 전체 처리까지 확인했습니다. CUDA 전체 처리 및 CPU의 전체 164개 수치 재현은 아직 측정하지 않았습니다. BF16을 지원하지 않는 CUDA에서는 FP32로 처리합니다.
 
-`challenge2/artifacts/runner369_bank.zip`은 약 443 MB의 고정 참조 자료입니다. **Train Noisy 1,296개와 모델이 추정한 잡음 잔차를 포함**하며, Clean과 Validation 음성은 포함하지 않습니다. 원래 훈련용 Noisy를 직접 갖고 있으면 다음 명령으로 다시 만들 수도 있습니다.
+- 입력 폴더의 WAV마다 같은 이름의 결과 WAV를 생성합니다. 과제의 16 kHz 모노·3초 입력은 출력도 48,000샘플입니다.
+- 일반 길이의 파일은 3초 단위로 처리합니다. 출력의 샘플링 주파수·샘플 수·채널 수를 유지합니다. 다채널은 평균 모노로 처리 후 채널 수를 복원합니다.
+- 입력을 덮어쓰지 않습니다. 기존 결과 교체에는 `--overwrite`가 필요하며 관련 없는 WAV가 들어 있는 출력 폴더는 사용하지 않습니다.
+- 여러 신경망과 참조 잡음 분석을 순차 실행하는 오프라인 방식이라 실행 시간이 깁니다. 모든 중간 파일은 `challenge2/.runtime38005/jobs/`에 보관합니다.
+- 이번 전체 164개 추론은 Intel Arc 140V XPU에서 약 **4시간 39분** 걸렸습니다. CPU 한 파일은 약 15분이었고, 다른 장치·파일 수·배치에 따른 시간은 달라집니다. 작업 폴더에는 중간 WAV가 다수 생성되므로 여유 저장 공간이 필요합니다.
+- 중단한 작업을 계속하려면 같은 입력으로 `--work-dir 작업폴더 --resume`을 지정합니다. 코드·가중치가 바뀌면 새 작업 폴더를 사용합니다.
+
+## 처리 방식과 데이터 제한
+
+공개 신경망 및 Train Noisy만으로 추가학습한 모델, 고정 Train Noisy 참조 자료, 입력에서 재계산하는 잡음 상관도와 보수적 스펙트럼·위상 결합을 사용합니다. 고정된 하나의 규칙을 사용하며 추론 중 PESQ/SNR로 파일별 처리 방식을 선택하지 않습니다.
+
+제공 **Clean은 출력 생성 완료 후 분리된 수치 채점에만 사용**합니다. 추론·교사·추가학습·음량이나 시간 보정에는 사용하지 않습니다. 과제 답안 코드를 참고하지 않았으며 새로운 음성을 합성하지 않았습니다. 원래 Validation 처리 WAV와 과거 파일별 분기 목록을 새 입력 추론에 재사용하지 않습니다.
+
+참조 ZIP에는 Train Noisy 원본과 그 모델 추정 잡음·음성만 포함합니다. 제공 Clean과 Validation 원본/처리본은 포함하지 않습니다. 학습된 가중치·모델 설정·참조 ZIP은 저장소에 포함하며 Git LFS로 내려받습니다. 런타임은 파일 해시를 검사합니다.
+
+원래 세그먼트 이름의 인접 파일이 함께 있으면 음성 문맥으로 사용하고, 인접 파일이 없으면 입력 자체를 반사 패딩합니다. 같은 배치에서 공통 잡음을 추정하는 단계도 있어 입력 파일의 조합에 따라 결과가 달라질 수 있습니다. 알려지지 않은 잡음에서는 참조 일치 신뢰도가 부족하면 신경망 추정으로 되돌아갑니다. 모든 파일의 완벽한 잡음 제거와 음성 보존을 보장하지 않습니다.
+
+## 검증과 자료
 
 ```powershell
-.venv\Scripts\python.exe challenge2/prepare_369.py --train-noisy "D:/dataset/train/noisy" --device cuda
+.venv\Scripts\python.exe -m unittest challenge2.test_runner38005 -v
 ```
 
-처리 중간 결과·입력 SHA-256·단계별 출처는 `challenge2/.runtime369/jobs/`에 저장합니다. 중단 후 입력이 같을 때 로그의 작업 폴더를 `--work-dir`로 지정하고 `--resume`을 붙입니다. 코드·가중치가 바뀌면 새 작업 폴더를 사용합니다. 평가 프로그램은 추론과 분리돼 있습니다. CPU에서는 마지막 예측을 FP32로 계산합니다.
+- `challenge2/runner38005/`: 새 입력용 실행 파이프라인과 오프라인 자산 검사
+- `challenge2/assets38005/manifest.json`: 실행 자산 SHA-256
+- `challenge2/artifacts/runner38005_bank.json`: Train Noisy 참조 ZIP 정보
+- [3.8005 원본 연구 기록](challenge2/research_20261201/README.md): 실험 비교와 고정 연구 출력
+- [이전 연구 기록](challenge2/research_20261129/README.md): 3.6900 단계까지의 연구 이력
+- [교체 전 3.69 실행기 보존 태그](https://github.com/u23245008/analog_vibe/tree/archive/main-with-runner-3.69-20261202): 이전 실행기·참조 자료까지 다시 실행할 때 사용합니다. 과거 점수와 실험 기록은 현재 저장소에서도 보존합니다.
+- 현재 저장소의 3.69 실행기는 `python challenge2/denoise_369.py` 또는 `run_369.cmd`로 별도 실행합니다. 기본 `main.py`와 `run_38005.cmd`는 3.8005 처리 방식을 사용합니다.
+- [외부 구현·모델 출처](challenge2/THIRD_PARTY_NOTICES.md)
 
-```powershell
-.venv\Scripts\python.exe -m pip install -r challenge2/requirements-evaluation.txt
-.venv\Scripts\python.exe main.py --input "D:/dataset/validation/noisy" --output output --device cuda
-.venv\Scripts\python.exe challenge2/evaluate.py --dataset "D:/dataset" --output output
-```
-
-## 이전 3.3556 실행기 안내
-
-아래 설명과 명령은 **PESQ-WB 3.3556 / SNR 16.4883 dB**인 이전 실행기에 해당합니다.
-
-실행 코드·가중치·설치 방법·평가 결과·연구 기록은 **[challenge2/README.md](challenge2/README.md)**에 있습니다.
-
-```powershell
-python -m pip install -r challenge2/requirements.txt
-python challenge2/denoise.py --input input --output output
-```
-
-이전 3.3556 실행기는 CPU가 기본값입니다. 위 역사 자료의 실행 명령은 **`challenge2/denoise.py`**이며, 새 3.69 실행기는 루트 **`main.py`**입니다.
-
-- [전체 실험 수치](challenge2/results/summary.csv)
-- [현재 후보의 전체 Validation 평가](challenge2/results/experiments/pcs_25_dpdf_mix10/evaluation.json)
-- [모델 출처·해시](challenge2/model_manifest.json)
-
-과거 Train Clean 지도학습 CNN의 코드·가중치·실험 결과는 2026-11-30 현재 브랜치에서 제거했습니다. 현재 Noisy-only 실행기와 연구 자료는 유지합니다. 이 삭제는 과거 Git 커밋을 변경하지 않습니다.
+최종 보고서와 이번 제출용 AI 활용 내역서는 아직 작성하지 않았습니다.

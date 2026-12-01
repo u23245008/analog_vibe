@@ -1,0 +1,2206 @@
+{
+  "files": [
+    {
+      "path": "assets38005/.gitattributes",
+      "sha256": "d9aa519eccc4b3c9eba610654848528b5ed49abb0884807fab065a18572698ac",
+      "bytes": 182
+    },
+    {
+      "path": "assets38005/original_sources/bandnet_r65.py",
+      "sha256": "10313398e2c375bc45851acca899d1da933a1a9b57f6bcec62bff041d67b73b2",
+      "bytes": 1373
+    },
+    {
+      "path": "assets38005/original_sources/train_bandnet_r65.py",
+      "sha256": "601f1d49600b5115dbce2c0a336fbd86f26405c20c0f2c01dcf7fd181c8ce057",
+      "bytes": 5375
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/meta.py",
+      "sha256": "0834977429c33ee90b9249783d5b4280cbe4de241c7cbc13a102db6e5f99b1b0",
+      "bytes": 16500
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/__init__.py",
+      "sha256": "8b89846b9967a46362f9bf4a6d4e0f03681974d1a63243126d5d6768f0274f33",
+      "bytes": 12611
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/rotary_embedding_torch/rotary_embedding_torch.py",
+      "sha256": "15c97c5478eb68e7d7e6316ece6f036b7abf2dcef6d91fcee7751162ef450410",
+      "bytes": 8933
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/rotary_embedding_torch/__init__.py",
+      "sha256": "8ec84018dc9d8df95d94d8b8ba1b16579706cbd159ce719c2faca2bed1550d67",
+      "bytes": 147
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/rotary_embedding_torch-0.6.1.dist-info/top_level.txt",
+      "sha256": "7cabb619ae526a8d311685fc8fd927b125e305fdbca17bab50062d89830897ea",
+      "bytes": 23
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/_infermain.py",
+      "sha256": "6759cbbfa1eb4ebeff00c6b6ad2d71f1926b7b8b4f2501fb7323e17a710e9c9f",
+      "bytes": 16353
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/__init__.py",
+      "sha256": "0adf33847bd5757911974a134385b658c510be50d002abec6ec30ba5d1a59091",
+      "bytes": 1015
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/cave/_cavelib.py",
+      "sha256": "e203810d9843ea2c23e5add68a23330f3e60c55444fd4119519febd21138056c",
+      "bytes": 3153
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/cave/__init__.py",
+      "sha256": "1779e04ee6df728449ec4cf91144e8ad0b9ce6c856b3ad21703d802573acf22c",
+      "bytes": 9826
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_clawmain.py",
+      "sha256": "49cbc7df722bad637b66420a60ad53004f0417bc9ae5d40957f5c29ec2f8f245",
+      "bytes": 19306
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_clawstate.py",
+      "sha256": "26d127daefb8ac782caf31e91e6e8004d87ef472d4dfc515152d3164a87b2efe",
+      "bytes": 13428
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/__init__.py",
+      "sha256": "757072421211a8420a6afa7a412da79469a6d39e13eb970b48f6b1da9a5961bf",
+      "bytes": 1859
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/__init__.py",
+      "sha256": "c12fc12e2e56cfcfb60f105368907d5ea1b383ac180ddb93991793ae508390bd",
+      "bytes": 5745
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/peps/_pep563.py",
+      "sha256": "6fb124bb5dfa48ba9ffb72176abafe24452f7882ce38747b1fa2e7133300d943",
+      "bytes": 19492
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/peps/__init__.py",
+      "sha256": "e1ec4a16f43453fa32f85c2defa61868953d6044c59d90bb956595da884fbb90",
+      "bytes": 1315
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/plug/_plughintable.py",
+      "sha256": "927b1848a5c6d4f37e4434c330c3f3f7aa4639fff8ad9bef007aa03e20bfd262",
+      "bytes": 14320
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/plug/__init__.py",
+      "sha256": "97b78f611b3d4dbe1d8bde33239064d7f93141a9dfed223e7d31f5aab9e2b2c7",
+      "bytes": 965
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/roar/_roarexc.py",
+      "sha256": "032db13bb6e1ba54a6df36c55fc1a29f773519293fa18d56da088ec8c98b7ce9",
+      "bytes": 80378
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/roar/_roarwarn.py",
+      "sha256": "ba348246e7a3074ded44d817c47f6b130104b3586aa5b91831b022f38e7b8f27",
+      "bytes": 17715
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/roar/__init__.py",
+      "sha256": "beb4df9ced1585c6eda81d2c31ac8d295c8422c099d32db43dd84e1fb8211879",
+      "bytes": 12232
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/typing/_typingcache.py",
+      "sha256": "d816e91e0410887d51b3ab85364c6db0b1f0514b27a6470274c5ef370dd12a38",
+      "bytes": 7005
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/typing/_typingpep544.py",
+      "sha256": "5d847bb5fcce04366a221bc6755609e6292166190c68a08e345c8c28c7d05c7a",
+      "bytes": 30632
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/typing/__init__.py",
+      "sha256": "b9ee8fa9bd4d9dc8035670ef8174a2f8807670b0dff9906b0e23d771eed053be",
+      "bytes": 20097
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/__init__.py",
+      "sha256": "b4a399bf6987f729fb4a44718f0732d51da96418948e8f70156b9e0ac2e7b85c",
+      "bytes": 7787
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_cave/_caveabc.py",
+      "sha256": "ea53f6fec567aa6b446bbc09ec01385d847077a150dfa92d1954c51318562a44",
+      "bytes": 6240
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_cave/_cavefast.py",
+      "sha256": "90cac99e0d7de515389c5f2f91e6d4b50c2ef2060596661928d193f2f0da961c",
+      "bytes": 69152
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_cave/_cavemap.py",
+      "sha256": "ad68c182459fac7f5b81091d5d8b2e24c339d1a5c90878f3f38259445318005b",
+      "bytes": 10018
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_cave/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/checkmake.py",
+      "sha256": "3a4707cbcbdfeeb2d97a8461e85987b45c191c0bea5009736e03bb7e5ec101f6",
+      "bytes": 39499
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/_checksnip.py",
+      "sha256": "ad818703f1c0ef9a1ea41352a84419830920187e4a91f4d8280a882480b0b41f",
+      "bytes": 6278
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/confcommon.py",
+      "sha256": "c00d4266548b9d42d4d92cbb3f14cfa01856e4650a0c79016479495aa37692a2",
+      "bytes": 2287
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/confenum.py",
+      "sha256": "a765c6558f588c9fcd75c34933f1b9d3115e27e4045bd8f0e1f655aae8185965",
+      "bytes": 5644
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/confmain.py",
+      "sha256": "4fbe9f5482c9f82b98737e91c3b4b6d3e338342906863d4bfcad8d98eb0ddf22",
+      "bytes": 70754
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/conftest.py",
+      "sha256": "7ea77b3d4095ed991ee7086332cb2f1ce2d05aa4fcafcf56b1cc74577b614faa",
+      "bytes": 15238
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/_confget.py",
+      "sha256": "781ecf92ab30b023672e9ae91d6454f929e5b7712aadd218e4f7f5aeec1d5f42",
+      "bytes": 6493
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/_confoverrides.py",
+      "sha256": "fdc44bb5ab58bb65cded4a19579df8a7501c2d9317d08504a72e4a2363b8e8dd",
+      "bytes": 5265
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/decorcache.py",
+      "sha256": "512c3320ccb75e36775de8a78957803a10f85ec386fe725c8a09996163888905",
+      "bytes": 6762
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/decorcore.py",
+      "sha256": "51d11ff876203bfccd76a31d1afc117e22509c795411717e83c201d2ae2e1152",
+      "bytes": 11780
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/decormain.py",
+      "sha256": "2d4c97685f9e74eb0f1872b8c49b37e71fee3f028d3145af5b6cd5dc8c62799e",
+      "bytes": 12094
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/__init__.py",
+      "sha256": "ac0b5c03e1aeab95b4045bc75ff792bbbdff3d8b5bddc093b3b9c8408b4ce7a2",
+      "bytes": 11885
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/utilobjattr.py",
+      "sha256": "309a80ee899a11a381acc7aecb26425cb48eb3cfd2f2bd193fdcd38bacea601f",
+      "bytes": 12623
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/utilobject.py",
+      "sha256": "71a1507ca7d669b958dab6749434ac55a101b520726d4051247c94da896837fe",
+      "bytes": 16209
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/utilobjmake.py",
+      "sha256": "332110b829537a2103e9ed4484c9acbcf43d18decffd1fbaf41a49657458bdfc",
+      "bytes": 8517
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/ast/utilastget.py",
+      "sha256": "a8af097d2b288eaa54ccdb8fd3c4ffa0a8058286014cfc34c40a8875142a00d3",
+      "bytes": 12929
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/ast/utilastmake.py",
+      "sha256": "d9dca054e5e175161fb175cca65f35cafae94298ac2f97a69f65be1d299ef802",
+      "bytes": 19928
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/ast/utilastmunge.py",
+      "sha256": "27177a543e4b72977a2c7bfd6e3f1272175b02c0ecded1a1323b46c46571e805",
+      "bytes": 4414
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/ast/utilasttest.py",
+      "sha256": "6657cf4486468624dd8608a7a86ee3144c550024ba2fdb100a003ac87110c68b",
+      "bytes": 6780
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/ast/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/bear/utilbearblack.py",
+      "sha256": "7c910de92343e9b4aab3d079aeba8aa7f985a707a08db0a70ee6d9bfc6967726",
+      "bytes": 9984
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/bear/utilbearfunc.py",
+      "sha256": "bdc5922906f0f27e4626e7ca09d54522d219a53bf275955b347af0a82e023893",
+      "bytes": 5607
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/bear/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/utilcachecall.py",
+      "sha256": "4a2738c14a85efeabd5a42f8d2724e7fd7713cfc7c55e4a5f3a2f6fe8a30dde7",
+      "bytes": 32379
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/utilcacheclear.py",
+      "sha256": "6516146d2b10c2dc484d1470da776b69567537c0e86f4698423ccea4d9562b48",
+      "bytes": 2948
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/utilcachemeta.py",
+      "sha256": "74ba5d6bdb536a6abbe148e9f6cddb363fd2b41a7eb46ca7c64d54bf26ac6fbe",
+      "bytes": 3507
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/utilcacheobjattr.py",
+      "sha256": "c13b43f451dfe554b4fd06a38e0a9d574c5551e3ecaee607773c3433e7bded48",
+      "bytes": 32225
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/utilclsget.py",
+      "sha256": "db34407c1b2042e046d8de423f3e0d17d30b05a0d823d652a7f1387c604c45f1",
+      "bytes": 6425
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/utilclsmake.py",
+      "sha256": "20c637bb330d4f7e8438d31b73fdb50fd3a27d9b695796f77a5460d348634ff8",
+      "bytes": 5116
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/utilclsset.py",
+      "sha256": "c6fd43a30e133d7bb699a59f1c13dc891025491f23dc6ac8feafdbd8651ff08e",
+      "bytes": 5113
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/utilclstest.py",
+      "sha256": "ae66c3ea7600b3db56150f60c312b0da5aedc929e4582c0e06b01cd33326ac19",
+      "bytes": 13272
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/error/utilerrget.py",
+      "sha256": "1fc63a76599f1e5f4f6460f6f3bd9492765fcf2307b8bd2974c26fd32d1e192d",
+      "bytes": 5949
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/error/utilerrraise.py",
+      "sha256": "bc88760a3f2af03a6b2649119bcc2cbb820b30eced0b66ba77410d74fd4d3f8c",
+      "bytes": 6455
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/error/utilerrtest.py",
+      "sha256": "99f5b9c13b913db8a55d4883034cc5d56035e7ca068ab5104baac9835bb570d7",
+      "bytes": 1632
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/error/utilerrwarn.py",
+      "sha256": "207504318ab8eb5d4e79927a2091d9ab3d08f74d0df8af98ad413fe8b2ad66bf",
+      "bytes": 10503
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/error/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfunccode.py",
+      "sha256": "9b7a54e0262ec65c4b174dd62256bc9a09f3fe915b22ca538ee1bf812d51b945",
+      "bytes": 30992
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfunccodeobj.py",
+      "sha256": "6f712480d6944044996b026fdc9b5b3db6facee082d8a662da4a46e974486214",
+      "bytes": 13392
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfuncfile.py",
+      "sha256": "38be27d1792d090569e402a28cb9eec8caaa67dfbb330d04bd260fcc1238bb1d",
+      "bytes": 7871
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfuncframe.py",
+      "sha256": "76a3232b00f1b6a45b79741a18be7f835bf07191a167deda477ab0b6c7da187c",
+      "bytes": 24908
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfuncget.py",
+      "sha256": "92603e04a4f0bf94dd2a94dcd5419c5e046e483eb98cb68c775be3a4779f7c65",
+      "bytes": 2987
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfuncmake.py",
+      "sha256": "9190bbf6126b820b4e4259bd130dc5406c2b5ee0e17942ad7ac359822e6f776f",
+      "bytes": 21288
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfuncscope.py",
+      "sha256": "7d671198e6f018f3072245337666c57a15e6f33d1ca13d7ed808387c22c72d1b",
+      "bytes": 33623
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfunctest.py",
+      "sha256": "464282cb4db2594289af920f6b6a6dc8519b8ca79e887e13513a39cf2f3ac0e7",
+      "bytes": 43708
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/utilfuncwrap.py",
+      "sha256": "c1f1b4f9580d3cb69c60fcdd90ef178abb766781e4f4eb3a9b1f2736ff4ee79d",
+      "bytes": 19057
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/utilhintfactory.py",
+      "sha256": "5f254502c7997a7bea3c4d5d9904fa0c6ff7b740dc736b867f6234491f784c66",
+      "bytes": 6431
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/utilhintget.py",
+      "sha256": "fc9878020457191862a5ee9b6d83d9c0ccac5916bd877f02644da9a37380bf69",
+      "bytes": 1692
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/utilhinttest.py",
+      "sha256": "98fce6a62cd19207f9a7415231fa95eec56c91c6849a21635a4675b109b9a884",
+      "bytes": 17614
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/module/utilmoddeprecate.py",
+      "sha256": "e890cc61b05e2ad6a86a57e0e14de8eb2555f5f99f45be536058166f0ce7e3f0",
+      "bytes": 10061
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/module/utilmodget.py",
+      "sha256": "685ab9b107a29b24b9ba34bfa3ed31e7535db13fc8ade1323915635428bfdfb5",
+      "bytes": 13902
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/module/utilmodimport.py",
+      "sha256": "591a156e0b9f1e931a91c9b1a0cccb0524a014f297abb3ce11f51fb243dd775d",
+      "bytes": 20065
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/module/utilmodtest.py",
+      "sha256": "e7250ff9ce76e89b81cbebce84000f39b534d9acb0413041eec74019eef0c4f5",
+      "bytes": 9564
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/module/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/os/utilosshell.py",
+      "sha256": "3545d6d3aec41104634bd2e9084adb964e08fd79d6d9fcd21538f20489702c33",
+      "bytes": 1410
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/os/utilostest.py",
+      "sha256": "f4d4d0c6d50e7cd79fb336c896677e1ca5726e7b6682ca6411cb106e45a1df13",
+      "bytes": 1516
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/os/utilostty.py",
+      "sha256": "64b5e08f33eefa99de2996c71127851c6752341dbd3c4990c9f6d093f109cbb4",
+      "bytes": 2811
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/os/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/path/utilpathcopy.py",
+      "sha256": "a8b9e24623f4508fb575d33bd7f017045013cd88b45dd67adc8ebb962c4c3e48",
+      "bytes": 18236
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/path/utilpathremove.py",
+      "sha256": "97baeacb6ed1cdd117fcfeadca6d899ed924e9a79840ec8efe29808e9f6e0535",
+      "bytes": 8335
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/path/utilpathtest.py",
+      "sha256": "8f9b41babd19421e1a6446650d43525392079d5b4ab4a14ff632f7b6c7adf17e",
+      "bytes": 11700
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/path/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/py/utilpyinterpreter.py",
+      "sha256": "390f7adb8ba7720e0e3284e9ce9111ef6ac4e44addc85553f02995ed1c66dddb",
+      "bytes": 9712
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/py/utilpyversion.py",
+      "sha256": "d09e69cbdfa000dd69ea9303889d2c04f5e54495d85b9dc98018ffb1bb852529",
+      "bytes": 6109
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/py/utilpyweakref.py",
+      "sha256": "21a8fb464613c67c29c636d7ff8ca6fdd9e272535cd483980bbe06c76a01cafd",
+      "bytes": 8043
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/py/utilpyword.py",
+      "sha256": "b24bf50e213ac9899754ac1406ca74798eff6bbeadf94f7aa9ec05db2a1e3b7f",
+      "bytes": 2318
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/py/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextansi.py",
+      "sha256": "83e46ac05a3bad81149bb478ccd710f16b6736f3f6681d944fc97c2508f52911",
+      "bytes": 11479
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextget.py",
+      "sha256": "d36e450c3f8c24aed181698487587b5b43d5419a832c23afd66289d19314c6a8",
+      "bytes": 3768
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextidentifier.py",
+      "sha256": "3334b855af5cf9952b772aab4112004d769d6194e81b56b4238903ba6b0fe519",
+      "bytes": 6913
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextjoin.py",
+      "sha256": "01c93899329ff5b130c8128d1c1afa6f319cc1206d30de3aa4335a9d0d7573ce",
+      "bytes": 9873
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextlabel.py",
+      "sha256": "f8219050a076db216dc39905e84a099b8d88be2d2a2b9fd29f32e142476714d4",
+      "bytes": 22981
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextmunge.py",
+      "sha256": "dfe88de9ed74c77e18d019d9b223299a97333b29ffabf1649759c4674ba45c70",
+      "bytes": 11953
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextprefix.py",
+      "sha256": "1ddc6f8fed3652e93fe6d5f5186b14ba9b942c2057105349467de88e1ca21535",
+      "bytes": 10579
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextrepr.py",
+      "sha256": "d8c264cae704760a25df0d96f5afae431fa33482cba6a243b62558105c7188f6",
+      "bytes": 12589
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltexttest.py",
+      "sha256": "eb1c45f84105bacf53272303c4eb8db59a54c09151fad467c7a95f11e087e2ab",
+      "bytes": 1673
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/utiltextversion.py",
+      "sha256": "08e11636657e5a14fbdd03afada0057ae35a11104bc4b00f79a67af029b941e5",
+      "bytes": 6035
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/text/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/module/pep/modpep328.py",
+      "sha256": "e13412f6e0023fe0478266bc7ff31c1f599d30eaf087e9d6d2896b47eefb230b",
+      "bytes": 5914
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/module/pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/integer/utilintget.py",
+      "sha256": "07e945ea4830f8359a0288bfd9a97cdca0e43977b8aa15fbb19b5ab67e13e622",
+      "bytes": 1584
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/integer/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/maplike/utilmapfrozen.py",
+      "sha256": "aad8da2e5a983ec96e154a6d1031e02d82993b1d03e45c13cb5dade78c0a6acf",
+      "bytes": 7890
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/maplike/utilmapset.py",
+      "sha256": "20242a2a5313bf6cedeeb8e5c911d7d2497415dbb08997cd95db2570e7678d94",
+      "bytes": 15134
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/maplike/utilmaptest.py",
+      "sha256": "affec0c162df8f6f50d3e7cf2e6e373608788eb4885c96a958d03a4c1e04534d",
+      "bytes": 8823
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/maplike/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/sequence/utilseqmake.py",
+      "sha256": "15e03617942d4d07ddf85494e9dff250e6280e8f2ff5c52ac2b8072d6a02efad",
+      "bytes": 2116
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/sequence/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/setlike/utilsetchain.py",
+      "sha256": "d25c7dc247156d8d051ef0e5b310f7d4c8850016d20140904cc76b8ab60c115d",
+      "bytes": 1232
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/kind/setlike/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/nonpep/utilnonpeptest.py",
+      "sha256": "1d1c8ab3b05c2889c287f1083495fed989701d0c7802081b23f52b8dc9485337",
+      "bytes": 26010
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/nonpep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/utilpepget.py",
+      "sha256": "51a6d3f53421c50130e5a635a260f43bda3195d649131e85d4941f07a5dbb2cf",
+      "bytes": 37856
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/utilpepsign.py",
+      "sha256": "426366d924df78744776dcb7d39fa026feeb8fdcc20c0cadae405be1c7d5d111",
+      "bytes": 35608
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/utilpeptest.py",
+      "sha256": "c125c22a05d8ab7d27497614ce527245a60ae277291989668e236dbe9d99f6d6",
+      "bytes": 23009
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585646.py",
+      "sha256": "41964de6b3eb2e6b378f2edbefea37e5d9129707cda7c48d6f3ef736273c3041",
+      "bytes": 12087
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484604.py",
+      "sha256": "110c1dae1e5b882a467cdc16112382c510c260db47cfe37040163661dfcb66dc",
+      "bytes": 12359
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484612646.py",
+      "sha256": "6aa7524cc831500e2ceee7c10f15311ae2195ca5200168d62000b4afc1e50f24",
+      "bytes": 13213
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep544.py",
+      "sha256": "47327a6eda9be5d95c4b389fbc951e6525520da4b88355028eaa8eaad9fd1686",
+      "bytes": 18637
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep557.py",
+      "sha256": "63eb127d35a8097406169119c0c03264f3bd3653b7a13e4f1867e01bf307841b",
+      "bytes": 3074
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep560.py",
+      "sha256": "d844cdd85613ab6e006c939a4f6271e7d262f68eb45d4668c550ec842415a33f",
+      "bytes": 9137
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep585.py",
+      "sha256": "f13a28b777329bddbaeee2e445098e36ec09da7e6f94e22018475beb63ade347",
+      "bytes": 20479
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep586.py",
+      "sha256": "91d925c6f8d62c4fddfc010440cb97c09fdbcee72fdbd295f1be5d60e02fafd3",
+      "bytes": 8565
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep589.py",
+      "sha256": "a47132349c21cd2025f6d6aa263c0eb3a27b6bf492e2a1e62f708d568b12d7a3",
+      "bytes": 7868
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep591.py",
+      "sha256": "a56640a0559755f02fdfec550c5251e3de3cad3be77a35035dfcae314323f37f",
+      "bytes": 4042
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep593.py",
+      "sha256": "dd67c873bd51670c693f931a29dfb4a1732d3cf884a441aab1e42ab0974b4b11",
+      "bytes": 9073
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep612.py",
+      "sha256": "879a994fd9ec17666202e9547967648d15f577c3d3ed242566b7a957b40980ff",
+      "bytes": 25540
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep613.py",
+      "sha256": "354ca43f14ee6fad9c08b6d74b7533eeb3e55161516240d4679dfb383c008d02",
+      "bytes": 5706
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep646692.py",
+      "sha256": "162a22dac66af8bcb35a25f95220131dc2b4571e567414ca071afee86ccd7c6d",
+      "bytes": 21271
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep647.py",
+      "sha256": "71a0a9c78e197b1562030fa6b6f0faf82eb6dec1c4dcc363d995730f3494fdbe",
+      "bytes": 3178
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep649.py",
+      "sha256": "a578ce9627061cff502856b1633214f2524fa1d9f229caa4be9ec0abeac40fe3",
+      "bytes": 73631
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep695.py",
+      "sha256": "051d444b3bb25f53dd3dbda2c83e38c584a084d513b6cacb398f0f8723e900e1",
+      "bytes": 30797
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep696.py",
+      "sha256": "a415ff731542c330d6073999c7583c3e7be3af78829671deebcae6a0f682e122",
+      "bytes": 4750
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep749.py",
+      "sha256": "a69fea1b254736ee823f9e06b3a338b702db706c3e74c6ebc2492c6ce827531e",
+      "bytes": 24935
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484/pep484.py",
+      "sha256": "137e5fbf9c7de062b6ef5e6f5954ff0ba007771ecfbe049e5725c49b8390473c",
+      "bytes": 817
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484/pep484generic.py",
+      "sha256": "671227da46ef2eeac0792eb941710fa0294994558825e2f9a31b5c6ca9167451",
+      "bytes": 21779
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484/pep484namedtuple.py",
+      "sha256": "17aebc8d1256c60471a38fcc197cae350b6f8fd0b5e3683079c324f0b78ac378",
+      "bytes": 6167
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484/pep484newtype.py",
+      "sha256": "9ddc83f649fcbedd7905cf5b1acfae7d94df99b8600ff6e8d2c218b762dd462c",
+      "bytes": 3395
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484/pep484typevar.py",
+      "sha256": "7d8cfb80ddd3df6f8f3d82014c44cd56ea1a1b5509cdfcfbb2b5a9f2ad76dd40",
+      "bytes": 14219
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484/pep484union.py",
+      "sha256": "eef167b6a17ea21b3078a6e17e5771c486f5359b33a048e943bebb18da3318ae",
+      "bytes": 3630
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/pep484585.py",
+      "sha256": "1f49f581425a6f8f2c3423684392fdff51aa14f31f3cc9143080f282b7115325",
+      "bytes": 5817
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/pep484585callable.py",
+      "sha256": "4a9b5a36d160f05913cbe86d917a98893ef6aefa102905f7faf705ce2b65bcdc",
+      "bytes": 16690
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/pep484585func.py",
+      "sha256": "c63b42d77904b9b76f6a31ba501cdeb930e02e2195415a708f720c34b3a302e6",
+      "bytes": 10516
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/pep484585ref.py",
+      "sha256": "4013c4b5d4b1fa7e55840c236671e8b496bc8934acab39d446136cbbcd7455ba",
+      "bytes": 27783
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/generic/pep484585genget.py",
+      "sha256": "e6d95ae5b731f53bfb224e7b6aefd7a3ff50214d9de99c8056fdf001c464cf1e",
+      "bytes": 82918
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/generic/pep484585gentest.py",
+      "sha256": "6e57038a92985ed6ee39073112440c51593ec2f595698fa5a5c80be8789d4bef",
+      "bytes": 14246
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/pep/proposal/pep484585/generic/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/nonpep/api/utilmodpandera.py",
+      "sha256": "93f468877a183bebd24502acc5373e8e7d9cc6890890272b45d57f9ef44cb04c",
+      "bytes": 1017
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/hint/nonpep/api/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/arg/utilfuncargget.py",
+      "sha256": "de4062b944cd2b58d824a36c2d1d273f1bb6a062d5b257b2263a4f55bce03112",
+      "bytes": 15422
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/arg/utilfuncargiter.py",
+      "sha256": "481498fef1b306172a4f08b93f60d77809ece26190a80ad513c31f05c257d070",
+      "bytes": 35194
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/arg/utilfuncarglen.py",
+      "sha256": "3530da0505de1e715c0fe9d2667bd3c1fa5a9c889a486082162636653c73cead",
+      "bytes": 21057
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/arg/utilfuncargtest.py",
+      "sha256": "4c998f432c02d129f2781d1d897d9ecb6401ca0f295c2fbdabf8e8a615e851c7",
+      "bytes": 18054
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/arg/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/pep/utilpep484func.py",
+      "sha256": "a54ca134e35f4a125549b67f1dcf8e8e4ed2547eca6c677cdaea3c8c7a175abd",
+      "bytes": 1479
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/func/pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/pep/clspep3119.py",
+      "sha256": "1da73b909d1b260e2c4541b680561cf4324b3721c898bde343d3da2ee5d99322",
+      "bytes": 50583
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/pep/clspep557.py",
+      "sha256": "3dd5c09facfff1a42746502aa4409663d6a0af5525f1be192aa8d46c3cfbf5dc",
+      "bytes": 8679
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cls/pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/map/utilmapbig.py",
+      "sha256": "bac1b68bda658afd4d972a22d95eef52f4ad7488cad916ca5f4c34579de2022c",
+      "bytes": 10313
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/map/utilmaplru.py",
+      "sha256": "eb64cf18d45b703d51d95c47dc39fac6cae9f8cda3198cbf39de7255da07f66f",
+      "bytes": 8983
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/map/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/pool/utilcachepool.py",
+      "sha256": "87af576c783c24d0f63ecad57bd000a57400070c0bac2b440cdecf56ca94be81",
+      "bytes": 12896
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/pool/utilcachepoolinstance.py",
+      "sha256": "01092eb46389505909145dc907533101dbaa40df8a0be1098c65681a985a1883",
+      "bytes": 5515
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/pool/utilcachepoollistfixed.py",
+      "sha256": "a71d38d96fc16a987888bad5e4ceeb5dc983ba2d887365e6c222a1b3a46cda73",
+      "bytes": 15767
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/cache/pool/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/external/utilclick.py",
+      "sha256": "565b361aa7447cff64ba5f023ac50039c77afadd1cf73ba5bc1a4cfbe91c9540",
+      "bytes": 4847
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/external/utiljaxtyping.py",
+      "sha256": "9633817bbfad389e289ae39edbb1eade1aa0aade6105071e59994be2ce040051",
+      "bytes": 2954
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/external/utilnumpy.py",
+      "sha256": "2d11aed9c36ecc7986d8ef4e3f4dcaec53c1dd642498edf16611f168b2ffc577",
+      "bytes": 10686
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/external/utilsphinx.py",
+      "sha256": "9f9c4c7ff33d792a20042367072500615bc3b174301ecb15cb2f481c46870311",
+      "bytes": 3984
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/external/utiltensordict.py",
+      "sha256": "ba0ff4d73e5849cc96719ddbc0ee49fd0bc10ad4ee1722a72ed774b51d662593",
+      "bytes": 3376
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/external/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/standard/utilcontextlib.py",
+      "sha256": "855890293d174f5c524b848ed51ecc7666f8d85ff2dc0c90c1ad0bbcc790ea7f",
+      "bytes": 5853
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/standard/utilfunctools.py",
+      "sha256": "d456a85181bdc424db04ec5cd7c4f11e2c3ccb730c475212cb09720fb80c80e1",
+      "bytes": 12819
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/standard/utiltyping.py",
+      "sha256": "cf2cfb8aa92ce12fe79ef0f02468e3e917609dae471486a4793a1ce587df7535",
+      "bytes": 13838
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_util/api/standard/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/decornontype.py",
+      "sha256": "7dcb3fa458601f813aded9551c86f6db5d45aa5c5181a6925d2f2a343d7ff3c9",
+      "bytes": 30291
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/_decordescriptor.py",
+      "sha256": "6a00651b6ee26e4120c8cdbf11c63b3f26b2a9de90c9bb596b9beeedfde4ef50",
+      "bytes": 12477
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/_decornontypemap.py",
+      "sha256": "539c3b491a81cfe2aad513e6cafeb610319ddc539dd2718c6de845ea8d590d45",
+      "bytes": 4413
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_type/decortype.py",
+      "sha256": "5fb325b963c463690c9d3da9e5912353972a10e98d00077941e3cb3910d7b552",
+      "bytes": 18832
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_type/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_type/_pep/_decortypepep557.py",
+      "sha256": "0876d94e786a73a3f3992bee614f08b39323ba60a2da6abf6997f81be9b1d87b",
+      "bytes": 25294
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_type/_pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/_wrap/wrapmain.py",
+      "sha256": "3fc2f8162accefcbb75192503450c0d8120719a1bf653215ee6ee86540b82a6f",
+      "bytes": 9669
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/_wrap/_wrapargs.py",
+      "sha256": "4994382b72fdb387aef6b3596017affc274f65ac1f9a4e4c9cc6574af630c654",
+      "bytes": 28400
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/_wrap/_wrapreturn.py",
+      "sha256": "16d3d98c838c0ed7ddbd1afa635a073c6b72561f90edae02fc7915863285e8ad",
+      "bytes": 12729
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/_wrap/_wraputil.py",
+      "sha256": "b334d53f970a5aec647076fda43d5fa8fb38bb9813334226330f6aa6c50721b4",
+      "bytes": 6205
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_decor/_nontype/_wrap/__init__.py",
+      "sha256": "fd656e9811e96f994f1c64a05c26398d8f6aaf6d6ef92b3f39876ddec732ec7a",
+      "bytes": 35282
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/claw/dataclawmagic.py",
+      "sha256": "f5433ab25420f1e7bcb78a67bba50fd907b7df09096385daccaf4b18a12588f9",
+      "bytes": 4550
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/cls/datacls.py",
+      "sha256": "64448e119fbd18f982bf5d8b65b5dbce801dce9cf4744f4477069fbacef97a2e",
+      "bytes": 13571
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/cls/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/datacodefunc.py",
+      "sha256": "ef7de69f855e28a44ae59617bf4c50a6ed6fce84bf277ac14c57aee8d8ccc786",
+      "bytes": 9088
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/datacodeindent.py",
+      "sha256": "e139988b70af5cf2df86ce600e6f06257189916272b39e3aa2707b71aa5a29cc",
+      "bytes": 3691
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/datacodelen.py",
+      "sha256": "09b94f63aaa64cc3fde61e048e88df12e091b30f04a408879278c195309bf63f",
+      "bytes": 951
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/datacodename.py",
+      "sha256": "41c85e15829fea21ca42ceb2888d98a9d3c17c48221d1adf4d39ee582a7b9a04",
+      "bytes": 7295
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/conf/dataconfblack.py",
+      "sha256": "9bd8306b9cd1b14327950f1641ab6c4499319bcb7e8f219ca224442657d4e2c4",
+      "bytes": 9858
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/conf/dataconfplace.py",
+      "sha256": "ff001d111079765e04cf8b0b4157cdd796629e2bb418e74f1dfc10792711ec18",
+      "bytes": 6489
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/conf/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/error/dataerrmagic.py",
+      "sha256": "4bb14b85e326f8dc84ea01188ff5b2377b874b9ea3d96247dabafee7eea85eda",
+      "bytes": 4960
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/error/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/func/datafunc.py",
+      "sha256": "a622a7817d61c501705ccfe1ec15eb9c6f20abd0414140dd21d649f67e4bb9f2",
+      "bytes": 2553
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/func/datafuncarg.py",
+      "sha256": "a911fb151f7c6a8a9ec8577d59ffdd5077e481f73f25f476e79e104bcb58752a",
+      "bytes": 2534
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/func/datafunccodeobj.py",
+      "sha256": "105c84fcd0e73273348521d0003915e9a19bc1448343b5157bf0c3bad52fc7d9",
+      "bytes": 964
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/func/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/hint/datahintrepr.py",
+      "sha256": "f281ea60cc1f3d63b0d5a735ad637f3b8b075d747443b2fa828e69e2a862514e",
+      "bytes": 20472
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/hint/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/kind/datakindiota.py",
+      "sha256": "24f3ac4fe4bc944f9a3a24ebfa1ba653fffd670e3b0c23fd838ed1d2879171da",
+      "bytes": 1515
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/kind/datakindmap.py",
+      "sha256": "8f76008a119447bbd28cd81d10e26025685daec5c9087a36ef3c77fa2ad396f1",
+      "bytes": 1378
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/kind/datakindsequence.py",
+      "sha256": "69be6f1d3c20a960f85e8fb4c8e3efb7c45356e122ad1877738d04e7ffdc8918",
+      "bytes": 1576
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/kind/datakindset.py",
+      "sha256": "4ea5b254bb72c5d3c9939ce3702ce81a43db1ffed5ad5150677b1e17e889f93e",
+      "bytes": 1408
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/kind/datakindtext.py",
+      "sha256": "645c71b972071e3a3bca1fcd2fca993ba946019e4160a05558217fcc1c918759",
+      "bytes": 1088
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/kind/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/os/dataosshell.py",
+      "sha256": "7321d97acef3855c239e479b5b5941b586ac8689d03711846c9dc83f1506539e",
+      "bytes": 1561
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/os/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/typing/datatyping.py",
+      "sha256": "6a09c94c095b41d8c3a5eb1a112daf54842e135882c075763060557cbd755319",
+      "bytes": 32786
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/typing/datatypingport.py",
+      "sha256": "c04637f7e56e5b57311c413c5a6d87d584b4fac2d155b05f141ed3d9f985d035",
+      "bytes": 12875
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/typing/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/hint/sign/datahintsigncls.py",
+      "sha256": "7fde805bd03d3416ef5828c1eb0dc1dc4b9240086d59d54d408745570bf6c412",
+      "bytes": 2397
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/hint/sign/datahintsignmap.py",
+      "sha256": "9a1d707eb90e1c91ba156db5048cfc7d7d3ecb4ae43b027355b721b0ba6cdb80",
+      "bytes": 28993
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/hint/sign/datahintsigns.py",
+      "sha256": "fbe1de96fb8bae04c33f08af1aa45b0c6be23f9a25bbfbc9b6b1a170d32e89f7",
+      "bytes": 25286
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/hint/sign/datahintsignset.py",
+      "sha256": "5f6a011bca8da8224e86f9390ab2e3bb2602e822267c091a97f6dbe7d3ab3ad9",
+      "bytes": 29132
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/hint/sign/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/datacodepep342.py",
+      "sha256": "eb50e6076b437221044341603ad4d1ad169c7226a746bec6bc1fdd3cc40ca204",
+      "bytes": 2675
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/datacodepep484.py",
+      "sha256": "70031dd8ad5d666cac80303adc9ddfbebe6d30fdba73ab60ba65ac5457110d7c",
+      "bytes": 2975
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/datacodepep484585.py",
+      "sha256": "9cafd9de3cd16c0de0d3f7a03eaf95ed47a767ee9aaf4a893309a40ad6c0671c",
+      "bytes": 19649
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/datacodepep484604.py",
+      "sha256": "51573cb7884d1027384056c8d0ca15ecf8f29dafada5fb9f052c7f07bdcd2ea2",
+      "bytes": 2924
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/datacodepep525.py",
+      "sha256": "8241189281079f5ea939d05a0c246b4ddc4628ec1f552c88cda4de57c354abc9",
+      "bytes": 14030
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/datacodepep586.py",
+      "sha256": "b55faa66d6d7b32c8bf4821d99dcb1aa8366f9bbdf1ae5e4d54b67004eba2beb",
+      "bytes": 2722
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/datacodepep593.py",
+      "sha256": "8954640b9d7948cf9a27ed3c34446e689031f085d1a22d4981ce4c725296c304",
+      "bytes": 3023
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/code/pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/external/dataapinumpy.py",
+      "sha256": "8e493d4f1fc6c979dc44025938a737ced343a5f2b7048220dd61bdbe22a0967a",
+      "bytes": 1341
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/external/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/standard/dataast.py",
+      "sha256": "a5476d41ab5d24d3577f386434542f6a801bf12fb486ecba10251d2f182a16b2",
+      "bytes": 1507
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/standard/datacontextlib.py",
+      "sha256": "dd22b825900ed917524bc2588a1ce3a24c613a835ad7a6b662ea77cc20cffad1",
+      "bytes": 4366
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/standard/datapy.py",
+      "sha256": "8af527f1a36243032905f4b18589ad6cc8ac62c3598ba2995002e1c7173dbd05",
+      "bytes": 909
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/standard/datatyping.py",
+      "sha256": "e27e08f738e4d803783971697abd690124678b96c1bba677fa5afad007d95a40",
+      "bytes": 2566
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_data/api/standard/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/decorplace/confplaceenum.py",
+      "sha256": "55486e7d38a663a8ff6a6c20c855c2eabfced36ba71c269f4356c381c5b6c2e2",
+      "bytes": 11445
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/decorplace/confplacetrie.py",
+      "sha256": "b40755301e685cd773f9d2788044381ca3bf9a083e1f749654c94b85f6786978",
+      "bytes": 4729
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_conf/decorplace/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/codemagic.py",
+      "sha256": "e15bc9499d51a6f67cb9169bdc043c82b76ace52a289dfa53050da3c058b0834",
+      "bytes": 1217
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/codemain.py",
+      "sha256": "700c840abc12203033bbf3a184754d6249f0d4c361107af5f6879ddcb682fda8",
+      "bytes": 88077
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/codescope.py",
+      "sha256": "0bb3ccb31f058d78f084f1b5161aaecd70ac3d2a67e04377ece040272a83b5e7",
+      "bytes": 29199
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/__init__.py",
+      "sha256": "faa4e4a4e38359e4b8657988c9ca5e69d76e21b3c5c470a04868ffdc6ca79101",
+      "bytes": 146297
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/convmain.py",
+      "sha256": "36e573bf04fb09a3e5ab6f906df898177a585e60fc29e4fc5608260bdd93bc9f",
+      "bytes": 21887
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_convcoerce.py",
+      "sha256": "9aebb296bd7e986ec3c7a75f85d4c40245bf40298dea6c489745e224d7e406a6",
+      "bytes": 23143
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/errcause.py",
+      "sha256": "f6c3b70363a0a4d59c74477e4e20ec5f4f0119d8079d5b9af68aa29bf0b6376a",
+      "bytes": 33272
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/errmain.py",
+      "sha256": "96c94fbfb6dd3a132014347e7878dac009f01a5f8c99f51499a69f04d27b82b8",
+      "bytes": 29213
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_errmap.py",
+      "sha256": "8294660c485e373dba1bf282a1b0681ae09c848c59a7a6de185c2ee325b4ec84",
+      "bytes": 5500
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_errtype.py",
+      "sha256": "096a363edd494b0b53ef0c971ad9dfe9e8ff8b58d80ba6d5102ccfc8f1dbc49e",
+      "bytes": 11801
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/fwdresolve.py",
+      "sha256": "fba509f7dbc494945d22d30eb2f517f7cf3828ce0d6b90e8ee444c1b945391c4",
+      "bytes": 39422
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/fwdscope.py",
+      "sha256": "9e246c2d7f5ce23e76e91afae4b5f3978fd7527c58676b2871eb885140371422",
+      "bytes": 18321
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/logic/logcls.py",
+      "sha256": "1d28d48ce7fc16d26c6605f149242d4f6a1ed2ef8cfbf83608e0d7508935d700",
+      "bytes": 23062
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/logic/logmap.py",
+      "sha256": "bde7b6e6e8aeaae8ac5b6ada113ea21fc259670c805983d720e0535bf04054dc",
+      "bytes": 3281
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/logic/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/metadata/metacheck.py",
+      "sha256": "029a5dab742c77b1a3cc44fd75751a35cb5664913bc5499374de6abc1e74e558",
+      "bytes": 9018
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/metadata/metadecor.py",
+      "sha256": "ca60aa0342cd32bd03118ac90f155590806667365362f980857a5c0082fbe23f",
+      "bytes": 49511
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/metadata/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/pep/checkpep484585generic.py",
+      "sha256": "dd69b18947fd25ab6495f6e38075be395c315f33af3749c9e38991cf4906eeca",
+      "bytes": 28530
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/pep/checkpep484typevar.py",
+      "sha256": "3fc7ec6bd6556e7c1d77b9749a816ae2599afc95899fe09101d0a51a27bfd703",
+      "bytes": 8742
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/signature/sigmake.py",
+      "sha256": "8cfa278e137d400624dd571247ced7a527ea409a9e5183d4c594ead2497abac1",
+      "bytes": 6388
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/signature/_sigsnip.py",
+      "sha256": "615281280f9e90d18bd8174520eba4c41763103085434dea94446bb10c489e61",
+      "bytes": 7459
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/signature/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/metadata/hint/hintmeta.py",
+      "sha256": "319470a76fb95c9954226e524eddcf34a233a6f6c7badee7e5912a3e31d95923",
+      "bytes": 9006
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/metadata/hint/hintsane.py",
+      "sha256": "2275eeca80005c70a0d4e07d4d5d7d6a2f8a118b50c17913a86be43c602206d8",
+      "bytes": 18356
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/metadata/hint/hintsmeta.py",
+      "sha256": "b4bd27a7f8dca887eb3e752fc03dd5683d5621ce8f472daa1a4c665c93637e3a",
+      "bytes": 33031
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/metadata/hint/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/reference/fwdrefabc.py",
+      "sha256": "a5d342ba3ae10a1a9f0d5e97855f22e8c6eaac274e5a8c2ff9c8b8214ece150d",
+      "bytes": 10387
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/reference/fwdrefmake.py",
+      "sha256": "a07aa816fa026f1f7fa77d4cce9f2e20b224ab0662488b6103330d993533e6bc",
+      "bytes": 9100
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/reference/fwdrefmeta.py",
+      "sha256": "a46076912bfb797dcfe56e9f3d0b8b1ced3af74aaede81960f7833164a856490",
+      "bytes": 30845
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/reference/fwdreftest.py",
+      "sha256": "896df96e3c4141dc532e571e709f8fd2fa9d41298ade43e01e6fadb9cb77072a",
+      "bytes": 1884
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/forward/reference/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_nonpep/errnonpeptype.py",
+      "sha256": "05d384c405832caae195cff7192afeabde4923ec5c525232438574561039adcc",
+      "bytes": 13185
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_nonpep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/errpep484604.py",
+      "sha256": "7c394a83f86c106a38deca78f6542855127a7a522dd7c627c4d88241d965345f",
+      "bytes": 11779
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/errpep586.py",
+      "sha256": "bd1c4a5f40ed62ac4a9e87976a79d7b60151f582213b0f2e2fa3353f8113ffe3",
+      "bytes": 4778
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/errpep593.py",
+      "sha256": "e676f21be369492a44065529fa986d182e2af0a285078e003280da65990d78ba",
+      "bytes": 4627
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484/errpep484noreturn.py",
+      "sha256": "132a875cd3ea1c7c506e43523a291586b45a8b6c22b5187d55a371d005d03473",
+      "bytes": 2117
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484/errpep484typevar.py",
+      "sha256": "ee2e2f2766c5a4bb0f044080a932c5f4b6c208cf8c336267fa4341daef61df02",
+      "bytes": 4639
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484585/errpep484585container.py",
+      "sha256": "693d546e978bf87acb89538f9f7f0fc9e3284885e88de7450b577629e82528fa",
+      "bytes": 12921
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484585/errpep484585generic.py",
+      "sha256": "e04b8e5263ca8d310f3defdf2cf47dfaf46c9a644fc7581ea1d4f57cf8ae22e5",
+      "bytes": 4906
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484585/errpep484585mapping.py",
+      "sha256": "c5650f0ffb7691af3d8c4264ce63e30b16bb8c9c4ef982171198dcd1d5e08cff",
+      "bytes": 9075
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484585/errpep484585subclass.py",
+      "sha256": "42a673dd742d7effd70cf53bffd1dfdf0f1acbdc573790adf02cc00eec66e5f3",
+      "bytes": 6750
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/error/_pep/pep484585/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/redmain.py",
+      "sha256": "c7256e77b493fbe74721f5500376a895ee381cbd5dba53aaf643b01ea69f165b",
+      "bytes": 39570
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_redmap.py",
+      "sha256": "c257f67b4d0551b32fe0005e7c73d7510f3b49fa7fe3d5714ad7c0149c6426b5",
+      "bytes": 28947
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_redrecurse.py",
+      "sha256": "c3cd13503146af3cbde64e56273fd34ed3f0529f9f14e93ef331478f11efec6e",
+      "bytes": 10870
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_nonpep/rednonpeptype.py",
+      "sha256": "0fc9c75b2285b21988ae4e2169f0e865a6eb3681a508458cdb8517c727164445",
+      "bytes": 3766
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_nonpep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep484604.py",
+      "sha256": "e362f45e618aecb15e5b496d222ffc27bc2077dda10d222f7fd78e25be14aaa0",
+      "bytes": 15073
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep484612646.py",
+      "sha256": "b012032f722cef779ca5a997cb83510d730289b71017239dd235c657ec1a5ddf",
+      "bytes": 66020
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep544.py",
+      "sha256": "ddbd5b95643a275bec0dc0a610aca45e4cc58ff9c74c243ab718261cac3f3d07",
+      "bytes": 9843
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep557.py",
+      "sha256": "1a23089d9265f958fd34fa138e90a63667392ebed54b7de59e95d7b99d14e90b",
+      "bytes": 1920
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep585.py",
+      "sha256": "09f00e438dec6bc4a31795cb72bce4420579237677d293ecb75f8c7d75d8b5b9",
+      "bytes": 2395
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep589.py",
+      "sha256": "67a91bdddd3a971c80e4c38bba04978b1cd5f9abb36fe014db599267bbb745a1",
+      "bytes": 1964
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep591.py",
+      "sha256": "f105fd707bfd11900e871f1c5586364e9e587c7a25ab8b997f97655c40ae1b8d",
+      "bytes": 4056
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep593.py",
+      "sha256": "3631cd5f862ba6b6970bf7fc430534af4f434474a7d9bd282e527c3742ecaf64",
+      "bytes": 2258
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep646.py",
+      "sha256": "326cd2047ced1cbc6b77b54b1f03741c30eb2f69fc55c18658d2946817bc2a92",
+      "bytes": 23689
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep647742.py",
+      "sha256": "2f3bdfb10552acdf2f988177e97abbc11c21b08e9f2a2486012805f247d5f46b",
+      "bytes": 4276
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep673.py",
+      "sha256": "fb4c57a0a73aa78b580c23296959a667591704a697fdf48b8037f82986b4ebbb",
+      "bytes": 4840
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep675.py",
+      "sha256": "c918b2af9122d4d0080feb77dec73d6bfa5782072a21e747be2a6a5506c5caf2",
+      "bytes": 1645
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep692.py",
+      "sha256": "6a9686ee440910c9db8412864331ac8fb615def8b5aff285714e4c7c27bf33bb",
+      "bytes": 4634
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/redpep695.py",
+      "sha256": "e92f690b9a6a23e5959945769f86828016cdf80e770a04a0722d4a54671bcef1",
+      "bytes": 17654
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/pep484/redpep484.py",
+      "sha256": "55923ace2366d34bfa43a54c23ad733ad36a8211b8093f62e6c52247c111d844",
+      "bytes": 6358
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/pep484/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/pep484585/redpep484585generic.py",
+      "sha256": "b085c7d365a46dcaac8b0108d1f883a9932dfc222113b0fdd3c9a1087a7f6332",
+      "bytes": 10905
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/pep484585/redpep484585itemsview.py",
+      "sha256": "acef908d144a409f3fb8fc74262e30d54e729ff89cd4ed8f6cd06c97852a1c4f",
+      "bytes": 3638
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/pep484585/redpep484585type.py",
+      "sha256": "a273a4047898bb99451ece0e58ebb194842fa49e9d2a9f85e29e82b14ac9633e",
+      "bytes": 5310
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_pep/pep484585/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_nonpep/api/redapinumpy.py",
+      "sha256": "fd77707240fe1f9a6593603554c31bca6178c47f667bb2006fee57f257744e20",
+      "bytes": 11583
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_nonpep/api/redapipandera.py",
+      "sha256": "c92d5eba0acde0a6fbc2a39bc9b7e55f3788a0ffb15fd98c0839a9819f14fe87",
+      "bytes": 9275
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/convert/_reduce/_nonpep/api/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/snip/codesnipcls.py",
+      "sha256": "91f9a2a42b19112d68745ab6ea6d689fa4327107eaba4ed72d2c3d8a624cec3e",
+      "bytes": 9735
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/snip/codesnipstr.py",
+      "sha256": "88f1bdaeb8d61519dd01b117d0ceb1e0b6482ecdcf046da0ad1cf9d13f798ab6",
+      "bytes": 5035
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/snip/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/_pep/codepep484604.py",
+      "sha256": "9be1afe645230c9ddd7e03732ff32d4f8e4fc0bd801c0ac9954154066b38d21d",
+      "bytes": 33907
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/_pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/_pep/pep484/codepep484typevar.py",
+      "sha256": "1e74fa4bec78c49d36c2dcbc0c8a455a75915e05f68da84b46a9ab6191f34f22",
+      "bytes": 7337
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/_pep/pep484/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/_pep/pep484585/codepep484585container.py",
+      "sha256": "f0faf10a8cd63e31fb113eda5ed7259a22e2f22f83aa5a0f0ae4e2320965e461",
+      "bytes": 5928
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/_pep/pep484585/codepep484585generic.py",
+      "sha256": "6fc84d600a0ccdcc836b8dbd33c422899e120a71437a1388542e819f464b71d1",
+      "bytes": 5764
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/_check/code/_pep/pep484585/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_core/_valecore.py",
+      "sha256": "1c28f9b3199c3dab828ec93fda60bfd54ff59146555ff6e731eff726489059de",
+      "bytes": 23955
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_core/_valecorebinary.py",
+      "sha256": "118bff8268cd4bb7cdc4f1cc09e45e8c6c43d1e9c5e141e3088601e91d853a83",
+      "bytes": 15909
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_core/_valecoreunary.py",
+      "sha256": "3713197260716fe986b0921959c979bcab1941a22dac9856bda1e6e4043dba78",
+      "bytes": 7935
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_core/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_is/_valeis.py",
+      "sha256": "3e6b1445f06626f1ab8abcacb57f4757a48c4bb55dbb6dfe87a200964b1c44e1",
+      "bytes": 27140
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_is/_valeisabc.py",
+      "sha256": "b4764017399f128519e18c410fa850ca1f83fe403f5ef84ccb87b3ff3e649f5f",
+      "bytes": 6562
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_is/_valeisobj.py",
+      "sha256": "d7be3121bc3a9a49444518ba18de3190345505d47fac7dbf37f27e30708b299e",
+      "bytes": 18607
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_is/_valeisoper.py",
+      "sha256": "71474e9ac9badcafe07b58b03f578934764ffd6a68a0c9695934e1a38c5a36c5",
+      "bytes": 12041
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_is/_valeistype.py",
+      "sha256": "8eea0909657885b88d013002bed5579ddd2dd4401579c0c1ca697e1d54312abc",
+      "bytes": 18949
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_is/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_util/_valeutilfunc.py",
+      "sha256": "13ae2b8b269f027f22fb137d7391a9bf1656a4d6bbf431380ad29fcfcb9488aa",
+      "bytes": 2378
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_util/_valeutilsnip.py",
+      "sha256": "4571e26973a808769c94ef10ebe8aefdf35e743be5884e02278ab8b911b79838",
+      "bytes": 3840
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_util/_valeutiltext.py",
+      "sha256": "3c8f3be75ced06894e1c15800f378dccfcb40b7ac9a95a1397ce47c3aa04c509",
+      "bytes": 4550
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_util/_valeutiltyping.py",
+      "sha256": "52114f7cdaf35868fdd5e686164ebc39db3bc3b5620e2671f1c8a588f396fae4",
+      "bytes": 3186
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/vale/_util/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/doorhint.py",
+      "sha256": "32e672ac73f49b989668d38913ee0301a87f88b0befc558281cd561bbf17a58e",
+      "bytes": 884
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/doormeta.py",
+      "sha256": "1c8b74114d25b90c6346da5db7c77b58c34a85eca9e82213d13c9ae99c2692c8",
+      "bytes": 15596
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/doorsuper.py",
+      "sha256": "8bb47a50d2a2d0f06bd150bf496b8747ca2144b4d34c0c206dcb0643f9b9ef6d",
+      "bytes": 45899
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_func/doorcheck.py",
+      "sha256": "071291c60acee5953101d1c38fd068913ab410bcdcdd4c9cce5654ea0745aa63",
+      "bytes": 12557
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_func/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/doorpep484604.py",
+      "sha256": "27bb3b9f0304826d976f70be52032aaeacc3e71205993e47c003306462a7ed74",
+      "bytes": 3758
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/doorpep586.py",
+      "sha256": "7feb152dd78fabdd32a6c3278b66e84661115f94aa8be9a511d42aff8918b506",
+      "bytes": 3954
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/doorpep593.py",
+      "sha256": "8a52fce8983918cb5dc4ddcd27dc8379cad756753a2af247e4325f4b0d48f5b8",
+      "bytes": 4712
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/util/doorclsmap.py",
+      "sha256": "54a8bc34c853a6e68f77eb227068f3f96130fdcaf432d548a218f441d88ed2f7",
+      "bytes": 10108
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/util/doorclstest.py",
+      "sha256": "313f4f2fc9fbed87b1b001e01a42d4bb56f24afe5522ecec57419ae7ab08893c",
+      "bytes": 1455
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/util/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484/doorpep484any.py",
+      "sha256": "7d53ea34ee5a6473e692517b5a71b22f276d9dfa2c4b426370fb8c1d13f1fee9",
+      "bytes": 2221
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484/doorpep484class.py",
+      "sha256": "e11199495990de51435d2a4e0220c1ef7f2f87b2c743865200c7e87774299b3f",
+      "bytes": 4223
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484/doorpep484newtype.py",
+      "sha256": "a0c0ce6d6f87c983484b4559fd3ffd097702d3a6b2a807b513e1c683cbd32dee",
+      "bytes": 3493
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484/doorpep484typevar.py",
+      "sha256": "71e1df9341293e3aa46df76398169aea078a1ea114696a39772f19122a7008c3",
+      "bytes": 5230
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484585/doorpep484585callable.py",
+      "sha256": "f4c34247942b97b6072e5d46d1d73f682d283a5aceff9dc6258652b3a309b86e",
+      "bytes": 12873
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484585/doorpep484585generic.py",
+      "sha256": "95c72ab1953d21b648a8f21b9191b91acd327bf80dbfd1efc1d8c211c4817a75",
+      "bytes": 15342
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484585/doorpep484585subscripted.py",
+      "sha256": "5bb811598ecc81b81bd6f4c0aa62e0122f424c20038bc03cec713f31a8dd4967",
+      "bytes": 7812
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484585/doorpep484585tuple.py",
+      "sha256": "4932834aa854e2a99ef46dbf31bed4490e1dab89468e629eca0b757af4bab5f8",
+      "bytes": 6784
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/door/_cls/pep/pep484585/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/clawastmain.py",
+      "sha256": "d369dababf020f1496027b41483b92674b552e5c841d9646a27f32c565644381",
+      "bytes": 17521
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_clawaststar.py",
+      "sha256": "f6eb39e85d309a5b76dfc5a2ed008a1167713aeb043b0db2132cb2798739092e",
+      "bytes": 4686
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_clawastutil.py",
+      "sha256": "b734958a2c282362c6a7994222a9ceae980db2cdfdb59f2173af6166aea87be2",
+      "bytes": 4699
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/__init__.py",
+      "sha256": "96b3593abdf510e4dfb0ca8b9b324f808fac3641d9c3df1147e19c94f12212d7",
+      "bytes": 6674
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_importlib/clawimpcache.py",
+      "sha256": "77ea6518ebfd478a755bafd79dc7fb873afe7204cf30bf3bb9ca38e6c2cf0f8c",
+      "bytes": 12209
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_importlib/clawimpmain.py",
+      "sha256": "6d62de8d30f84cc6beb8e5408d1efcbb6aa16e06d0ef5269d54d1bbc6daaac16",
+      "bytes": 9298
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_importlib/_clawimpload.py",
+      "sha256": "c90d6e278996adb0f845946b2e5419f8e34d0053097b67b1d1cce6dba2e85452",
+      "bytes": 26623
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_importlib/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_package/clawpkgcontext.py",
+      "sha256": "2542fe2bbefaf6d4af14311a95364db3d0a0dbe8cf87b49de0bfb023d8c4d75d",
+      "bytes": 9100
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_package/clawpkgenum.py",
+      "sha256": "eb116e7f9c082c663323d30c242cbf6bbb6bbeafbc0a9cab9aceb77c9c03d1b1",
+      "bytes": 2213
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_package/clawpkgmain.py",
+      "sha256": "33f1f52b40ddf5a37823b35fbe5b679d4149d2374d238a7e4a0439a7c6a53eb8",
+      "bytes": 29676
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_package/clawpkgtrie.py",
+      "sha256": "cef2a5e9273d5e4760af38af27b476709807242c031b0f8e06577673ffceb50e",
+      "bytes": 35679
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_package/_clawpkgmake.py",
+      "sha256": "77204a51d55b0898e49472598ce6dad5bbda8c416cfe8bafaa621c66a4d3fb2e",
+      "bytes": 9258
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_package/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_kind/clawastassign.py",
+      "sha256": "fe248792c541a00acd20357b86adb40d229e7536e8aec01ed3e7ec48cb369337",
+      "bytes": 22923
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_kind/clawastimport.py",
+      "sha256": "3f33e71ed0444c148d4105d6dd3f009e7c263f8598a42cc568a163c05f4f2893",
+      "bytes": 75491
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_kind/clawastmodule.py",
+      "sha256": "d7ac491c18a3dd3a793a4ec46f18bf6d26bc962b98251344451bca7a7f53948f",
+      "bytes": 11498
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_kind/__init__.py",
+      "sha256": "667c7f8ef988b8fa605540e85dfe58274de25aa4f0669168f3c8f323869a7cfa",
+      "bytes": 267
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_pep/clawastpep695.py",
+      "sha256": "d59012eb0737bf2776594fb6529998a2b8b921479673406ab42af247afb00c1c",
+      "bytes": 17567
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_pep/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_scope/clawastscope.py",
+      "sha256": "df6ad96b23fa652e26c89f67498e2eba5845fab2582ce8e20844a823d932664e",
+      "bytes": 7285
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_scope/clawastscopebefore.py",
+      "sha256": "ab8f71f94f8ce39999372e9de8cc98ed04eb60ababf23d3b9c1037201005e70e",
+      "bytes": 19994
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_scope/clawastscopes.py",
+      "sha256": "66bf8a8633dba007ba2e686a3447522fed98d46bc029224f29b8de0d2510c59d",
+      "bytes": 8363
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/claw/_ast/_scope/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/collection/infercollectionbuiltin.py",
+      "sha256": "4b1a75b7a6ba009dabf734ce75ef74c6271ebd1201ff6225ae58a03f301fbc7f",
+      "bytes": 9959
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/collection/infercollectionitems.py",
+      "sha256": "a0edb1d87ee0b8b32450087b1d0282a45bf6e74da168b68cf07dc78188333aa6",
+      "bytes": 22867
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/collection/infercollectionsabc.py",
+      "sha256": "95a2266f1d37b270560d617ba1bf493ebe1c03cffc74663723b623450ead33a3",
+      "bytes": 40180
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/collection/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/kind/infercallable.py",
+      "sha256": "017153fa532645d671df9622ba3009127d86bf7c110836fa2c22146853ad1e1f",
+      "bytes": 28674
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/kind/inferthirdparty.py",
+      "sha256": "22dc2f6256f834924a5027a3135e61b529aaeb392b9ea3414e16ad2cff856f43",
+      "bytes": 7371
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/runtime_deps/beartype/bite/kind/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "assets38005/external/tf-locoformer/egs2/dns_ins20/enh1/exp/enh_train_enh_tflocoformer_raw/valid.loss.ave_5best.pth",
+      "sha256": "6ffa518f2b73bed289e38349366eb777c94b9130acc32bf4c085cb049d9d1666",
+      "bytes": 59972116
+    },
+    {
+      "path": "assets38005/external/MP-SENet/best_ckpt/config.json",
+      "sha256": "8239b956d477781cc30123088b07dfdafec14c5e4def5b076d18e208045842a1",
+      "bytes": 520
+    },
+    {
+      "path": "assets38005/external/MP-SENet/best_ckpt/g_best_dns",
+      "sha256": "97a77ba67c5c484c65363bb703ea85962f773ca0819e22ce81b4ec33db5e7206",
+      "bytes": 9138054
+    },
+    {
+      "path": "assets38005/external/checkpoints/CleanMel/offline_CleanMel_L_map.ckpt",
+      "sha256": "dd0a5118f0c57c91c521564f8275f3a731e10a5afdba9859a3b997067e1eefdd",
+      "bytes": 29065251
+    },
+    {
+      "path": "assets38005/external/checkpoints/CleanMel/vocos_offline.pt",
+      "sha256": "f55c3f8cd69ab92e97578d5a99f7207ece6e2c08ccde801a8402e9fa77b72d14",
+      "bytes": 223334266
+    },
+    {
+      "path": "assets38005/external/checkpoints/MossFormerGAN_SE_16K/last_best_checkpoint.pt",
+      "sha256": "bc12cab3a10129ce197f5d41fe462a3c579d6c689b1f290abb7105b00715c800",
+      "bytes": 12943121
+    },
+    {
+      "path": "assets38005/external/checkpoints/ZipEnhancer_16K/configuration.json",
+      "sha256": "49b587ece899a054e0a5d6575019526ed978202c246da4ae9e3bcb452f0c49c4",
+      "bytes": 971
+    },
+    {
+      "path": "assets38005/external/checkpoints/ZipEnhancer_16K/pytorch_model.bin",
+      "sha256": "b18896915e27a821585584221d0c0820f35e12145315ae3f1e73ccd5a68d195f",
+      "bytes": 8424575
+    },
+    {
+      "path": "assets38005/external/checkpoints/DPDFNet/onnx/dpdfnet8.onnx",
+      "sha256": "899d4f23f3ff86edbffa8c537e4bcbdc49da1b4e84e0ef390611e0604a3b26cb",
+      "bytes": 14542517
+    },
+    {
+      "path": "research_20261201/noisy_adaptation_r11/checkpoints/ema_step0192.pt",
+      "sha256": "fd6880b5e3b4827d205915c0507a05c7b72b9595ee04d6f383508d1109489cca",
+      "bytes": 88488343
+    },
+    {
+      "path": "research_20261201/noisy_adaptation_r65/checkpoints/step0096.pt",
+      "sha256": "3c87e5b08e38e3b61bb8d75270ed3992c2be3e4475d643393a40d34ee2762136",
+      "bytes": 28705
+    },
+    {
+      "path": "research_20261201/external/checkpoints/gap-urgenet/Predictor.pt",
+      "sha256": "1e58c270c12ab953e4df32a34e4b580f780d016bee9bf5580684d6c982f77866",
+      "bytes": 88469158
+    },
+    {
+      "path": "research_20261201/external/checkpoints/gap-urgenet/PostNet.pt",
+      "sha256": "d401c7572451341d1482bf35a1bc2c590b9fe8c21d17f0b4b1268e0d88d1c066",
+      "bytes": 19170170
+    },
+    {
+      "path": "research_20261201/external/checkpoints/TFGridNetUrgent25/valid.loss.ave_5best.pth",
+      "sha256": "8350b6f84bb5de01646b7cebe9d19d5b1fc4318cd85c31d242caccc2442d276e",
+      "bytes": 34192512
+    }
+  ],
+  "provided_clean_included": false,
+  "downloads_during_inference": false
+}

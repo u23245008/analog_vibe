@@ -22,3 +22,14 @@ Apache-2.0 전문은 `external/licenses/Apache-2.0.txt`, MP-SENet의 MIT 고지�
 - Siuzdak, 2023, [Vocos](https://github.com/gemelo-ai/vocos), [mel-24khz 가중치](https://huggingface.co/charactr/vocos-mel-24khz): MIT. 재합성은 PESQ가 하락해 선택하지 않았습니다.
 
 각 연구 방법의 정확한 다운로드 버전과 해시는 `research/provenance/`의 기록을 함께 확인합니다. 공개된 연구 구현과 과제에서 제공한 모범답안 코드는 별개입니다.
+
+## 3.8005 새 입력 실행기에 추가로 포함한 구성
+
+- **CleanMel L map 및 Vocos**: [공개 가중치](https://huggingface.co/WestlakeAudioLab/CleanMel/tree/131972f1ed1ba705a24c402fd054862b6a17e348), 고정 revision `131972f1ed1ba705a24c402fd054862b6a17e348`. 추론에 map 체크포인트와 offline Vocos만 사용합니다. 구현 사본과 원 저작권 고지는 `research_20261201/external/CleanMel/`에 보존했습니다. 모델 이름의 CleanMel은 공개 모델 이름이며 과제 정답 Clean 파일을 뜻하지 않습니다.
+- **GAP Predictor / PostNet**: [원 저자 구현](https://github.com/Xiaobin-Rong/gap-urgenet), [공개 가중치](https://huggingface.co/Xiaobin-Rong/gap-urgenet). 두 공개 가중치의 SHA-256과 실제 경로는 `assets38005/manifest.json`에 기록했습니다. 네트워크 정의를 유지하고 ESPnet 기반 클래스·PReLU 조회와 내부 iSTFT 길이 처리만 독립 실행용으로 연결합니다.
+- **TF-LoCoformer DNS**: [공식 구현](https://github.com/merlresearch/tf-locoformer/tree/7a615460d347ff7334a13dbb831d16280da72cdc). 고정 DNS 체크포인트와 설정으로 추론합니다. RoPE 호환성을 위해 별도로 묶은 `rotary-embedding-torch 0.6.1`, `beartype 0.22.8`의 고지는 `licenses38005/`에 포함했습니다.
+- **URGENT25 TFGridNetV3**: [공개 가중치](https://huggingface.co/kohei0209/tfgridnet_urgent25/tree/daad000927daa131e7692376a71c8144bcbfa6f8), revision `daad000927daa131e7692376a71c8144bcbfa6f8`. 네트워크는 보존하고 native torch complex와 기반 클래스·활성함수 조회를 연결합니다. 구현 출처는 `research_20261201/external/TFGridNetUrgent25/source.json`에 기록했습니다.
+- **자체 Noisy 추가학습 가중치**: R11 학생 모델과 R65 제한 이득 모델. 제공 Train Noisy 및 그 신경망 추정치로 학습한 가중치를 사용합니다. 원래 학습 설정·데이터 제한·출처는 각각 `research_20261201/noisy_adaptation_r11/`, `research_20261201/noisy_adaptation_r65/`의 manifest에 보존했습니다. 제공 Clean은 사용하지 않았습니다.
+- **고정 참조 자료**: 수업에서 배포한 Train Noisy 1,296개, 그 모델 추정 잡음·음성, Train 잡음 검색용 메타데이터 세 필드만 묶었습니다. 제공 Clean 및 Validation 원본·처리본은 참조 ZIP에 포함하지 않았습니다.
+
+실행 자산과 참조 ZIP은 버전별 SHA-256으로 확인합니다. 새 입력 처리에는 과거 Validation 처리 WAV나 파일별 점수표를 읽지 않습니다. 저장된 연구 음성과 점수는 개발 후 수치 검증 및 연구 기록으로만 보존합니다.

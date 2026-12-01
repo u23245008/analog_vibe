@@ -1,0 +1,822 @@
+[
+  {
+    "file": "speaker015_utt01_seg0001_noisy.wav",
+    "sha256": "011e7fe441fcb991971f6c847f9f0b263b74a55c715091cccf8f851bfbe5f887",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0002_noisy.wav",
+    "sha256": "7fdc72673e78716cf1ccb21a7fe26228fdf9febe4da3927790bbf36ae9e20a57",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0003_noisy.wav",
+    "sha256": "ba41467599de96c0bba443eb226cd4d249d6027b8898195ed277c3910e09635f",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt01_seg0004_noisy.wav",
+    "sha256": "71d7a35babdb731eef0d672a57548aa7d8a2f8e2407709b0095bf19e5918961c",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0005_noisy.wav",
+    "sha256": "5da2f0b83606210330f97383f7244458250a92c76dce52d56b93075865353d1b",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0006_noisy.wav",
+    "sha256": "86438a6d8e6164ae520a199c6bbb6f3abcf345678376f4388a5e0654f6add518",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0007_noisy.wav",
+    "sha256": "54659689a82e1c3a6b66d4dbc0eb7c37ea0d934cef03371b3505f9adbadd5445",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt01_seg0008_noisy.wav",
+    "sha256": "d6205e36266f018a784ee99601f049399fa8f8327e38084a9c76f9710899d3e6",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0009_noisy.wav",
+    "sha256": "9d87ca739a2421085bd570f8fdda4206dd5f35f5d7091dd2335868ae64b626da",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt01_seg0010_noisy.wav",
+    "sha256": "7a2e1e0affaadbee2061bbe452673a968ca69c4fcd372474308068ad0ea373a7",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0011_noisy.wav",
+    "sha256": "7ef00e4557667fcd62b00f12d89e3abb6d54bf680442af1f32751e6773fdde0b",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0012_noisy.wav",
+    "sha256": "64fe7fe51f500d2388fb671a25f2ca1e687e0771655f5a7563b558373b22d696",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt01_seg0013_noisy.wav",
+    "sha256": "7c0bb4c7895d1c0a7e10e81bb8654b59f31ada652895f066f7e0c0a2d41d1325",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt01_seg0014_noisy.wav",
+    "sha256": "a15552bc2f064440694b9797cac3473b917b700aee2e69f625111224e3b3034d",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0015_noisy.wav",
+    "sha256": "7fdc320430b7c476573c8a0f408f6d09445669e0ad00679b23c6561f081852f0",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt01_seg0016_noisy.wav",
+    "sha256": "3ea11f8c666d7dc0780d1d791b1e385d023ebb494d5b045688f1845a26ff4488",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt01_seg0017_noisy.wav",
+    "sha256": "b79e1b3bd6dfbb050bb3c6e2590663813666e5ef2dc8616a990f0a2942521865",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt01_seg0018_noisy.wav",
+    "sha256": "2c601fda38f31e6d0bd884e42c32a3af6f368578a10b26dc0e2a95058dc64c31",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0001_noisy.wav",
+    "sha256": "673d42dd8b1a5077492a8a901da74efa9a4d648bbf753aee2efd491a9ace4158",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0002_noisy.wav",
+    "sha256": "80e989ea7acebb00ffb1e388f81e98c8799d8d4b0adcf252a27cd08d6e9c5f7f",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt02_seg0003_noisy.wav",
+    "sha256": "bb4331b722dd7fa9ae4c4f199df5ccfe86882a85bfc0be48a9e1c4168a35090f",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0004_noisy.wav",
+    "sha256": "ba6073faccfcd5888af0dad02730c3040bb21d191ecec339d2fc22811cfeb289",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0005_noisy.wav",
+    "sha256": "5ffac28f54a32d31ed01367478e92975522bc49b46aa0e5cdd61406efb977e25",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0006_noisy.wav",
+    "sha256": "4792991c79b55f752bf42dab5eaad6abe2c45455381d6d4a0c8b1f78deef235d",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt02_seg0007_noisy.wav",
+    "sha256": "904158ed063dc445093f74eb8983b3606976545c5718850111bcb259def9f565",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0008_noisy.wav",
+    "sha256": "4cbcb9979ba48ca9e1cf406f1371adc4973bacb17ff0914d2bb0d4e17684b392",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt02_seg0009_noisy.wav",
+    "sha256": "2cfbf019ab8b693213434a5cba3d7af3ae4cc2e0f9a301110176d6b3f27802e1",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt02_seg0010_noisy.wav",
+    "sha256": "8ae5f2d9886255d7736e7023e0190843942664a203370d63a4c06e83c202420c",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0011_noisy.wav",
+    "sha256": "8dc6ea21a1501c1b76b3bf2d120738b9e50d659d8f3a8b1accf6eb3c9312e9be",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt02_seg0012_noisy.wav",
+    "sha256": "7df6375c60f9abcbf5fbb2865a16aec06af1c63aa7a00c2cf1ffc3fd60a86262",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt02_seg0013_noisy.wav",
+    "sha256": "02ae524042ee9eb8a48fbe7d617c820c8ea6400c6b84b4f4fc1582b9ec9905c8",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0014_noisy.wav",
+    "sha256": "6c62e5ae4f6c6841eb5c0caff8748c39d10be70029da3efda09a0513d665c7af",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker015_utt02_seg0015_noisy.wav",
+    "sha256": "0fecb753b01a99de6ac90fffea63ce5f163abdb931fef0478b3ffd57e89ca9ea",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker015_utt02_seg0016_noisy.wav",
+    "sha256": "63ea22b27338e19effeb7725a0524965d2fcd79455c8016bd424ed521b24f215",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0001_noisy.wav",
+    "sha256": "5e7453e454310203ab17cec52f90ee7f28154eccfb303f7393c4b26663cf5186",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0002_noisy.wav",
+    "sha256": "4636feab25ebaa02ac9414da4d1b452ebc7163805fa8b65bb7a83cb24f6d14ad",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0003_noisy.wav",
+    "sha256": "4c293317f3b9192ef75923887e3f3c4335066185eb72c204fdc69a9f129ff215",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0004_noisy.wav",
+    "sha256": "bbf0977daa4ab833dbc2a4471562cdc6306482299d100dc578bc0e950f0b6c90",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0005_noisy.wav",
+    "sha256": "90f330d06b617199960ebcbea7a5de3388ad92ced20913792c851cfdce4c1de3",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0006_noisy.wav",
+    "sha256": "72d08e0e9bb9c8364868f7a6f18d32e96c1516e79c242bff17c5610a0f17a3b4",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0007_noisy.wav",
+    "sha256": "e4e6c1539b84f3ee9fd9cecdfca2515ea2eed7c5c5220c92c19a814b7f4db3b8",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0008_noisy.wav",
+    "sha256": "84018441872b589e7f055c6270f2ae238844c3d8cd82603b3103c9badf1b398d",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0009_noisy.wav",
+    "sha256": "91777e7bc03c058e6c5ef47cccfe75a6dbe047489549c92eec087d96cc660ba9",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0010_noisy.wav",
+    "sha256": "57865afb474e9e86ea19ef6c86ddb220e9e24967dda32a9bc81f70ab0c475253",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0011_noisy.wav",
+    "sha256": "81938aebb519a2c643084032a648feae1141430d4daa245c1c1cda49b99850a0",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0012_noisy.wav",
+    "sha256": "6ee2cd7151559f84ce2582c61f3bc021bcf9a2995c2c15c9fed6c05221b840ba",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0013_noisy.wav",
+    "sha256": "746130393127791184a3df915c7f7803d5801d6059cfefc92d4d13d0a563484b",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0014_noisy.wav",
+    "sha256": "e4acb5e3ae89759209e926b7989e492f491676c179b5db890bf9986745477bc0",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt01_seg0015_noisy.wav",
+    "sha256": "7339bb4cba58cbbce177331567247f663a6399995cd2368a4799e52d83b7cec7",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0016_noisy.wav",
+    "sha256": "69b800ffda389208c00b0327ea828976d76560eb1c5072d7d0d178d2e1097d55",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0017_noisy.wav",
+    "sha256": "77c57bced1c8ca55738355aeb450b3f1a5133a90029a18932d7dc177180c515e",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt01_seg0018_noisy.wav",
+    "sha256": "83ef7417ff5b20133da4035411be680d1fec1235d74f1ea749bbdd440ced10c2",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt02_seg0001_noisy.wav",
+    "sha256": "858733bdb660c8c5d5e98e570d3b63fdde5e26f6ee3583a51aa60ef8d48489c3",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt02_seg0002_noisy.wav",
+    "sha256": "47b2085ff12588d502757867cf138ed608554e3e7bcd3f57db2be9145a6777a5",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt02_seg0003_noisy.wav",
+    "sha256": "3c8bbc4444106ea16fd9379b8e1620c282b1c0a6c3c3042bd2a1da6d30e64767",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt02_seg0004_noisy.wav",
+    "sha256": "684c0c795b7015d7b5c41b1d47f33f54c04a6b1bfb34687a9e39d48d9f32f7f4",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt02_seg0005_noisy.wav",
+    "sha256": "c3fad7794165f5376acbb77306a0415b0082a381365700a3cc7d15d956534f1d",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt02_seg0006_noisy.wav",
+    "sha256": "a0b1fecd4edf7bed90e12901f20f8dd5445128b913e2a410ae8c92323f2da4ce",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt02_seg0007_noisy.wav",
+    "sha256": "480ee2a5d66f43b7840ad9ca1eb5124ff4285e0e8d2da1b348c6be590b32c434",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt02_seg0008_noisy.wav",
+    "sha256": "481de8a3bb4af81a57706f0d58542e7e7404fe980324f7fbe3fea39153fc04c7",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker016_utt02_seg0009_noisy.wav",
+    "sha256": "921706f26221168a1448ad622c5c1bed436db2ce218535fdd32bc5431a43ea17",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt02_seg0010_noisy.wav",
+    "sha256": "2a26eeb1ec02aebe1164dff8256eca07f31509a9cf49cfdae5f41abeb3163c9b",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt02_seg0011_noisy.wav",
+    "sha256": "8b4766eca971d9957bb3dc0e7575a02522874a93d60b9ee29db5e3663ed9f3a5",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker016_utt02_seg0012_noisy.wav",
+    "sha256": "c5184e47f982a890cc3a03e22db86a5c262aad6d857df18b72d8359924797085",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0001_noisy.wav",
+    "sha256": "d09508625c5eb773b8417d67b0a17c516578fe73e1e6bd7e6d03af082adb376a",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0002_noisy.wav",
+    "sha256": "3f367e7f30ca581b16735dbac2b4c0d9324c150b68b03043ce8d3a2b32220596",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0003_noisy.wav",
+    "sha256": "ea5f42626230cdb5aa8a9bc5a59088e6ed20dc51bfe8d41871b56c2c6dbed2b4",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0004_noisy.wav",
+    "sha256": "e7496ed5e5d19aaf17b664441b05c111c16f4543fee4484cb053deab93922b25",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0005_noisy.wav",
+    "sha256": "1e3756dcdee34134cc2ae350286ca936d1a4b77fe1a1178335f1b834ee073f8e",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0006_noisy.wav",
+    "sha256": "c1da981f4273f33d391ba094ba6124025dc52faaa3cfe01de7c20176f6395913",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0007_noisy.wav",
+    "sha256": "09190cc3975ccdfcb8b1db43cb9e42ece8a8e1166ee8d704bf758c8d79160978",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0008_noisy.wav",
+    "sha256": "5a6d879a7e92eb45d7e3b8290732f98742fe26208727c447e63bf8110b8bde35",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0009_noisy.wav",
+    "sha256": "b5f5169003d56d4f84d8027488ae1d30dc5caed858fcb9400f5c170b35315cfd",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0010_noisy.wav",
+    "sha256": "fbfc67d1d96fb67633a4cf68d2cbe3e42ddcc237fea0c8b90505710b4fd529b0",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0011_noisy.wav",
+    "sha256": "6e821bf0378cf60456cbaaf68fcacd8232f393db61eedce45c6b58fc7c37d742",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0012_noisy.wav",
+    "sha256": "9161b6e49015c5d935a7b7de0a2e5da10b91d22f89fcbc1b537bfb7c45398b2c",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0013_noisy.wav",
+    "sha256": "f0f77ba5dc4069f05cf1d8917b396e29fce3e5c8f938b0c286b49e7d0592d8d1",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0014_noisy.wav",
+    "sha256": "6b736287f6fc5440bab77174b964ac57c6a020cbbce1c970a4f38b7279f3765d",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0015_noisy.wav",
+    "sha256": "24114043608f063ca971b12e845f5d850c557f24ac59b70f65817fd02c8e0ca1",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt01_seg0016_noisy.wav",
+    "sha256": "83638e149c9aeace14bb65ecebe8a4d5d9505d70ea09635421417edbff791be2",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt01_seg0017_noisy.wav",
+    "sha256": "80aebfd73183e85191db115e64a058c7745384f82503fbadad5774df5fe1c97d",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0001_noisy.wav",
+    "sha256": "c62202061eef57e61274e721cd7ee8d7b13640e0cf061e1f026f0191aef77e9c",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0002_noisy.wav",
+    "sha256": "90bca13643a075ea4af5b8bb1e0b8591a46979853a8b3173ff14a2cb2f4019a7",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0003_noisy.wav",
+    "sha256": "60dbcdc1f4cfb95c945b5102f6096936e3ace4f2fed37582ce4aa4f738d62365",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0004_noisy.wav",
+    "sha256": "0243fb194d02df9ceec5a876075b469a03ab91867c8049835c7ad17c6765dba5",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0005_noisy.wav",
+    "sha256": "be9c36bc8f1f616224fa3768df369154807fde746f5f513084dec3e857e8a454",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0006_noisy.wav",
+    "sha256": "4d75f7049d37752ddb9ce2767b161a15fa149450b46989cff9160228c8ad54a0",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0007_noisy.wav",
+    "sha256": "6b45931ab6da4f601d79d13965d8a237c9c3b0dacb8e4d14d8048d557629a47a",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0008_noisy.wav",
+    "sha256": "996b9d9f169c364a01ec85797134820c55e299c477cc5eb516c1edf7f216b289",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0009_noisy.wav",
+    "sha256": "fa8b875f8cd5662f4077831bfa5d5f14af6cc857a2c6dcad31db580f5d8a3741",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0010_noisy.wav",
+    "sha256": "ab961b3f7eefd50a738ac188a89c6edfc62c9f424e4327cd97bcf05d11dc8700",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0011_noisy.wav",
+    "sha256": "2f51699f82e0d11219a8ccc7d7799ccd0f9e2b3540940e34fa7b402bc17eab11",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0012_noisy.wav",
+    "sha256": "bc61baaf8107ca779a181a9e9d5b4d70a7a293b89353caa6e65767695ce6abc2",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0013_noisy.wav",
+    "sha256": "aaeff227d86c41eb6f52912c7e8d23d6b6bcd33ed06b0af6dff2e1ff12699b91",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0014_noisy.wav",
+    "sha256": "4eb2cec7b8540976063646e0ef1507156b9ffb097c611077dfc1af3c135661d4",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0015_noisy.wav",
+    "sha256": "0ed0f62ef8e28b7bf7df72a5bc93d2b270deafb42df8eaffc458c9fb0f286c52",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0016_noisy.wav",
+    "sha256": "d7eaa8a5d7502f8aece543f91e79777685a312527468c95b9aaa4fdbe0859fed",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker037_utt02_seg0017_noisy.wav",
+    "sha256": "f1bf0e34b9576deb0ce10f7c2b78b07ee3449cb020f4af35fa1e55f5ae0714ff",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker037_utt02_seg0018_noisy.wav",
+    "sha256": "79c20fe43e11a9d19f09c27adafe0249f828766a7630b53ae8cfb0b62fabb341",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt01_seg0001_noisy.wav",
+    "sha256": "3c46c015999a6bdcb465fe8303b147188136a762fcf89c05aa54c68a8a774989",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt01_seg0002_noisy.wav",
+    "sha256": "54f2efbc7159b59ed8823c5e211dae27ccbf9db31eaa68b79f7073dfc012eadd",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0003_noisy.wav",
+    "sha256": "978553796f56550f3d93b99ee32abca04b8ab3a96e32c336a148936a4bbe9b32",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt01_seg0004_noisy.wav",
+    "sha256": "f03b7849265bb8900c14afc37077e440cb5a6487d9340a8d933929e4d94c5919",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0005_noisy.wav",
+    "sha256": "f0d596d24ab6b11251b96fb810e5ab8e8e39b8e34351cdaa1466af8b7fc24c1b",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0006_noisy.wav",
+    "sha256": "c3fb83a5d3dcbfecccf2c10023f8619e75bf340e80c7dd3a188fa577dd524d5d",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt01_seg0007_noisy.wav",
+    "sha256": "f47a8621ccc741b8a18b67b3ca06050007af216f84db6b8f18b33985fb4fa163",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0008_noisy.wav",
+    "sha256": "c853b790e4a1c5da61553db3b61a95f28298602b17caf973d0b0950fefcda728",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0009_noisy.wav",
+    "sha256": "a2e76d74c2f3785fbd3c6b6c92e6842f8bbd61a38e39145dc4b9894b9e96a218",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt01_seg0010_noisy.wav",
+    "sha256": "592c7f35fa30a858c8b9a1dd2f3b8c4c89726436e275ed43fe45351267accb94",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt01_seg0011_noisy.wav",
+    "sha256": "0f6954bd509a9e0a69d9640c3ad7a6704c4fd13670c1b5779fc172573e85f887",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0012_noisy.wav",
+    "sha256": "a2522efc72de1d9f40ad883b107cff585f7e0d8df32b4f52e93c1ce453486b32",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0013_noisy.wav",
+    "sha256": "af6a0aa28f038147b5c4e80ec60e6dd75ac04afbb0e08192d872fec06900e4e5",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0014_noisy.wav",
+    "sha256": "81d78e0630f659a1d9682fd28cbf80cdca03eea4e43ce002e00ffeba659bc1f7",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0015_noisy.wav",
+    "sha256": "de5a2b12fccd89d9f2c4d884eedeafd6f9d9557685648d2b0c0015112992417b",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt01_seg0016_noisy.wav",
+    "sha256": "a3146c1be98f4691069f05b2d7ec9dba1a6dd9f7ba0b943a84cb1a976505bce9",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt01_seg0017_noisy.wav",
+    "sha256": "88bfd8822ffe143f6c326136a988710fddbfc3ff1df216d07c073b6f8519508d",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0001_noisy.wav",
+    "sha256": "032369fcfd53dca92fd84df506472369a3161a7afe4101dc9f24a99e3a044aef",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt02_seg0002_noisy.wav",
+    "sha256": "73b8f3c73e4610bc56f6f621604d82f906fad0189cbd1b5845496f040a42399e",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0003_noisy.wav",
+    "sha256": "3a6be751f305f4b905af2078a0b4da011924023c06d0996e80cd6dfa572b4d63",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0004_noisy.wav",
+    "sha256": "1e58ff64ab0e3abd55bfbbdd4744bd24037ce9a90effbbb9cebb935446edb801",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt02_seg0005_noisy.wav",
+    "sha256": "c3a740b7387e7919ea525408bddf7e88c4ca2519b6f1e55827d41d9f2f1bc27a",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0006_noisy.wav",
+    "sha256": "6e3076143fec0a8faec18e75e8899f3dcc2ffd1aa5c54c3723dad5be8903b5be",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0007_noisy.wav",
+    "sha256": "b7b5ed253feeeac16b528bc7e3465668566b007b844ba6098c8a04e984278c15",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0008_noisy.wav",
+    "sha256": "151880641a54c2558d519c8d59c09c23410ef9b1d94e769008adf15cc47e2522",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt02_seg0009_noisy.wav",
+    "sha256": "0ab99978e22da5d561fa5f62eb2f970e6fc187997f9759541c705be89625490c",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0010_noisy.wav",
+    "sha256": "c6f9dfc570b947e3d423e2547ea3776f123b1b8b8bec1684e87c6b08ec8f574a",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0011_noisy.wav",
+    "sha256": "450bf3e456bf93516b93d4f385f70ce8b2b893f7fe335850d4ddfacebe4d1250",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0012_noisy.wav",
+    "sha256": "39471ca96b5e990cb605fc1a9d9704c4524b71fbd4bb88495dd35f0f72189943",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker007_utt02_seg0013_noisy.wav",
+    "sha256": "06500a3c8c26c35996998185f9257e6f8de715b7b3cebebc409938d92bcc7dae",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker007_utt02_seg0014_noisy.wav",
+    "sha256": "02bb7b2c9096fa29f30b0898f546bf4b3023a1a59cb8c3249d2e650b44cb2863",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt01_seg0001_noisy.wav",
+    "sha256": "eb266f75b6a07bce778935cf9df8d6e212095f4d2d42c99f9612f334e4ed0554",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt01_seg0002_noisy.wav",
+    "sha256": "282fabaf63fa1df5eb0611d38afa9bf6bb47bf5b8282803e0e2779ea28744b50",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0003_noisy.wav",
+    "sha256": "7295430980d18735d2d13417542981fd9d7105ddf7db7f9ce237a57fed234a2f",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt01_seg0004_noisy.wav",
+    "sha256": "eb9ad3f062225368c45438d46e23251db97f674389f616cb11bfa2c14ff13af3",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0005_noisy.wav",
+    "sha256": "dc26ae236878cb0eb2f4678f689ea32b63436094eeec303bb6afeed38bcc1e00",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt01_seg0006_noisy.wav",
+    "sha256": "c0128568c889a1f853c21e7d66a6a9f3e23470a7f7a0dc3ca702cce7fc3a957e",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0007_noisy.wav",
+    "sha256": "6c78c2e23c7646a37751f08d9985fd0842137f2a7208b8852065b720c684c7f8",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0008_noisy.wav",
+    "sha256": "2976dfb3c6541a370a8b8f69e0c19bbbf21dd497bc51170b5c788e2fee00e992",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0009_noisy.wav",
+    "sha256": "3bb60f52a2c07179eddc7cabc58aa94e7d633b41cc961aeca48f6dce049318e4",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt01_seg0010_noisy.wav",
+    "sha256": "dd535a92595e597813ac888533d2674cb879c4530cf3b172000c6de45155d591",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0011_noisy.wav",
+    "sha256": "4e84bf820981a321d7e42b700083405cffc7edeba0b20b6f2190bb818a4eb75e",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0012_noisy.wav",
+    "sha256": "c2a2777dc02eb35d20b87d9bcc0a80cb0b9115a205d42f31034d93c4762e3e1e",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0013_noisy.wav",
+    "sha256": "2e05da9fd2699203bc2fcecb840bbbd774cd4dd2c430a9380bc6b3852ade92c5",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0014_noisy.wav",
+    "sha256": "57d0abf8fe8b2ac81bc140fa0bcb44f7db2535f72a9e0f9833a190563bf26c3c",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0015_noisy.wav",
+    "sha256": "188ed82e9eb724168e6512fbfc48fd7970b934016299fbffd4f179869c21a421",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0016_noisy.wav",
+    "sha256": "10b8f4423f93f869ba7d7837e20870d8ddb48fcc2f6995bd0d89ec9af549bc7f",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0017_noisy.wav",
+    "sha256": "591ec2dce00f79520bc62720f3d3e3abfaa2601a81f26ecb94813328637a03cf",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt01_seg0018_noisy.wav",
+    "sha256": "0a4e1d3527ee0f68941c1089041974131183b2be6c809023ae89521834e86ee0",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt01_seg0019_noisy.wav",
+    "sha256": "7dbc6f74d08344c8ac1443311eb842e7f397f8ca9ad9bda7b4c2f600a00590d0",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0001_noisy.wav",
+    "sha256": "2135abd7703a8e24b4ead82badedad17de86892d19d60a45ac2cfe1680b59266",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0002_noisy.wav",
+    "sha256": "4b374ac342663af981091d946ac6afe70a807eb51da2948e0213bafdf1737e51",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0003_noisy.wav",
+    "sha256": "1fd558ea7a35e7a23d33264878c76b61e8d53eff8791dd404990999b0c12ff73",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0004_noisy.wav",
+    "sha256": "8f3b5ccb76e11ca7373db97d5f9e1c19282273c72659e63671ebe486ff33ace1",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0005_noisy.wav",
+    "sha256": "ffa2b0f41f07af61a8e8cbccde400a15bcaf5202f34158a54899a925f1d57058",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt02_seg0006_noisy.wav",
+    "sha256": "9c8230bbc1313a5614c49ce91b0858a7f2372a2a62c814e66550aa87089b8a70",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0007_noisy.wav",
+    "sha256": "c2a692237d7d741af61a52f53ca84c82b844054f7862f636adb72c1af811618e",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt02_seg0008_noisy.wav",
+    "sha256": "1267a6a78fce51ccfb9b764dd2c6c5b37e534388c0a15d7d18a64c6151bbdd6f",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt02_seg0009_noisy.wav",
+    "sha256": "3d2c8b580c87dd541789019267aa94ef276bd6a14c34117126e769bd79f843d8",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0010_noisy.wav",
+    "sha256": "3d821d815422877def83995106079e770849ca769d6f5da6620d038b774cc9db",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0011_noisy.wav",
+    "sha256": "37292afe6f33edb9166718abc187da83d97217b0812d2b03325b6a744a80f03e",
+    "matches_original_research": false
+  },
+  {
+    "file": "speaker040_utt02_seg0012_noisy.wav",
+    "sha256": "b522121e71dfb2ffa37d3ff38eccc46c37bc99ba68322e0788c003f462395668",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0013_noisy.wav",
+    "sha256": "cdabe682d52345a17634f0a5ce23caa90be47e03c688eeb83ea283b5635d53b0",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0014_noisy.wav",
+    "sha256": "2fd5afe6c7124b9e4fbaf457aebac2c9123e793df18148a2693fb433b32289a5",
+    "matches_original_research": true
+  },
+  {
+    "file": "speaker040_utt02_seg0015_noisy.wav",
+    "sha256": "91515f33dac95f4ddcbbee059300ae58a46169a8815950c1c15550b71d7158ce",
+    "matches_original_research": true
+  }
+]

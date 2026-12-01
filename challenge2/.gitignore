@@ -7,6 +7,7 @@ noisy_selftrain/pseudo_sources/
 __pycache__/
 *.pyc
 model_env/
+.runtime38005/
 external/checkpoints/FRCRN_SE_16K/
 external/checkpoints/MossFormer2_SE_48K/
 external/checkpoints/Vocos24k/

@@ -1,0 +1,42 @@
+{
+  "reference_kind": "Previous Noisy-derived intermediate estimates; not provided Clean",
+  "production_reads_these_references": false,
+  "rows": [
+    {
+      "stage": "r6_band_50_25_10",
+      "files": 164,
+      "byte_exact_files": 164
+    },
+    {
+      "stage": "r9_gap_exact",
+      "files": 164,
+      "byte_exact_files": 164
+    },
+    {
+      "stage": "r9_consensus_decoupled_a25_p100",
+      "files": 164,
+      "byte_exact_files": 164
+    },
+    {
+      "stage": "r11_student_consensus",
+      "files": 164,
+      "byte_exact_files": 45,
+      "mean_relative_waveform_error": 1.6255856177700247e-06,
+      "maximum_relative_waveform_error": 5.529610614127973e-06,
+      "maximum_absolute_sample_difference": 3.0517578125e-05
+    },
+    {
+      "stage": "r11_common_u1_public",
+      "files": 164,
+      "byte_exact_files": 164
+    },
+    {
+      "stage": "r11_joint_r11",
+      "files": 164,
+      "byte_exact_files": 82,
+      "mean_relative_waveform_error": 2.706665287426611e-06,
+      "maximum_relative_waveform_error": 1.4038336348610312e-05,
+      "maximum_absolute_sample_difference": 3.0517578125e-05
+    }
+  ]
+}

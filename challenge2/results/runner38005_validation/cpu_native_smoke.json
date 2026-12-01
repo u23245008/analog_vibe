@@ -1,0 +1,9 @@
+{
+  "scope": "Single Noisy-only student model FP32 CPU forward; not full Validation scoring",
+  "input_was_renamed": true,
+  "provided_clean_used": false,
+  "finite_nonzero_output": true,
+  "input_output_format_match": true,
+  "changed_from_noisy": true,
+  "model_strict_state_load": true
+}

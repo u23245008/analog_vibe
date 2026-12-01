@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "files": 1,
+  "device": "cpu",
+  "environment": "New isolated venv with system_site_packages=false and pip install -r requirements.txt",
+  "input": "Existing supplied Validation Noisy copied under unrelated filename cpu_check.wav",
+  "input_sha256": "1aa21cb9438f56eefa596a9621800c4fc7cf6a0319d2e0ea382c47844f7e23bb",
+  "output_sha256": "4a3d505ca8c5ea034cafd64ba9007e133390d166163f8cfa3d26408f590330dd",
+  "sample_rate": 16000,
+  "channels": 1,
+  "samples": 48000,
+  "finite": true,
+  "nonzero": true,
+  "different_from_noisy": true,
+  "full_recipe_completed": "r99_native_ceiling150",
+  "inference_seconds": 896.0288059711456,
+  "configuration_fingerprint": "265763c2bca47aa11436f8a764049a25cc51bcb0ae6430da1406bf55999b166f",
+  "provided_clean_used": false,
+  "historic_validation_output_used": false,
+  "metric_evaluation_performed": false
+}

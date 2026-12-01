@@ -12,6 +12,7 @@ LICENSE text eol=lf
 *.bin binary
 *.onnx binary
 *.zip binary
+artifacts/runner38005_bank.zip filter=lfs diff=lfs merge=lfs -text
 g_best_dns binary
 .gitattributes text eol=lf
 .gitignore text eol=lf

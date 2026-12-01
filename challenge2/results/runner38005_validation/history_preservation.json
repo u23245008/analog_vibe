@@ -1,0 +1,9 @@
+{
+  "base_commit": "6d9992814951c558a76ffaa6b7b44099c71fe79d",
+  "historical_non_readme_files_checked": 14932,
+  "all_historical_blobs_preserved": true,
+  "legacy_369_files_checked": 10,
+  "all_legacy_369_blobs_preserved": true,
+  "backup_tag": "archive/main-with-runner-3.69-20261202",
+  "legacy_launcher_change": "run_369.cmd now invokes challenge2/denoise_369.py directly so it retains the old behavior when main.py changes."
+}
