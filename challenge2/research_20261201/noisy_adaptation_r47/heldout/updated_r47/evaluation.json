@@ -1,0 +1,20 @@
+{
+  "files": 48,
+  "mean_pesq_wb": 3.1571358467141786,
+  "mean_snr_db": 20.622803862174173,
+  "groups": {
+    "withheld_noise_category": {
+      "files": 24,
+      "mean_pesq_wb": 3.594998314976692,
+      "mean_snr_db": 23.816553647145906
+    },
+    "withheld_speaker": {
+      "files": 24,
+      "mean_pesq_wb": 2.7192733784516654,
+      "mean_snr_db": 17.42905407720244
+    }
+  },
+  "provided_clean_use": "Numerical scoring only after both complete output sets",
+  "reference_gain_or_time_fitted": false,
+  "excluded_files": 0
+}

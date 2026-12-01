@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "provided_clean_used": false,
+  "validation_audio_used": false,
+  "checkpoint_sha256": "fd6880b5e3b4827d205915c0507a05c7b72b9595ee04d6f383508d1109489cca",
+  "checks": [
+    {
+      "file": "speaker031_utt01_seg0014_noisy.wav",
+      "relative_output_difference_vs_FP32": 0.002401915844529867
+    },
+    {
+      "file": "speaker001_utt01_seg0009_noisy.wav",
+      "relative_output_difference_vs_FP32": 0.0033394722267985344
+    }
+  ]
+}

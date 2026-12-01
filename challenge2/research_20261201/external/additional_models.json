@@ -1,0 +1,12 @@
+[
+  {
+    "repo": "alibabasglab/FRCRN_SE_16K",
+    "revision": "3766e6a64b0d8cb58f08d913d617bf129f11ed53",
+    "local": "${RESEARCH_ROOT}\\external\\checkpoints\\FRCRN_SE_16K"
+  },
+  {
+    "repo": "alibabasglab/MossFormer2_SE_48K",
+    "revision": "eff8c97925c8bec812af707814b3e5d777fd4503",
+    "local": "${RESEARCH_ROOT}\\external\\checkpoints\\MossFormer2_SE_48K"
+  }
+]

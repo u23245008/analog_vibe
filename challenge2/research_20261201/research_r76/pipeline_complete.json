@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "provided_clean_use": "Isolated post-output numerical scoring only",
+  "candidates": [
+    "r76_model_rate32k",
+    "r76_view_delta_wave25",
+    "r76_view_delta_wave50",
+    "r76_view_delta_wave100",
+    "r76_view_delta_envelope25",
+    "r76_view_delta_envelope50",
+    "r76_view_delta_envelope100",
+    "r76_fusion_a10_p25",
+    "r76_fusion_a10_p50",
+    "r76_fusion_a25_p25",
+    "r76_fusion_a25_p50"
+  ],
+  "github_modified": false
+}

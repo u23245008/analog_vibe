@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "candidates": [
+    "r9_noiseguided_complex25",
+    "r9_noiseguided_complex50",
+    "r9_noiseguided_complex100",
+    "r9_noiseguided_power25",
+    "r9_noiseguided_power50",
+    "r9_noiseguided_power100"
+  ],
+  "provided_clean_use": "Post-output scoring only"
+}

@@ -1,0 +1,208 @@
+{
+  "candidate": "r14_student_direct",
+  "provided_clean_audio_read": false,
+  "metadata_use": "Post-output score analysis only, never inference routing",
+  "overall": {
+    "files": 164,
+    "mean_pesq_wb": 3.5206546100174507,
+    "mean_snr_db": 20.55889281087242,
+    "mean_pesq_delta": -0.16150955674124928,
+    "min_pesq_wb": 1.6451036930084229,
+    "declined_over_0_05": 119
+  },
+  "category_holdout_for_r11_only": {
+    "files": 51,
+    "mean_pesq_wb": 3.833581354103836,
+    "mean_snr_db": 22.008780294271194,
+    "mean_pesq_delta": -0.14968369053859337,
+    "min_pesq_wb": 2.0717010498046875,
+    "declined_over_0_05": 29
+  },
+  "by_noise_category": {
+    "aircraft_cockpit": {
+      "files": 14,
+      "mean_pesq_wb": 2.984702331679208,
+      "mean_snr_db": 17.07862829438894,
+      "mean_pesq_delta": -0.22368819372994558,
+      "min_pesq_wb": 1.999727487564087,
+      "declined_over_0_05": 13
+    },
+    "alarm_siren": {
+      "files": 23,
+      "mean_pesq_wb": 4.257540785748025,
+      "mean_snr_db": 26.726907374436152,
+      "mean_pesq_delta": -0.020035308340321415,
+      "min_pesq_wb": 3.172469139099121,
+      "declined_over_0_05": 9
+    },
+    "animal": {
+      "files": 2,
+      "mean_pesq_wb": 4.236838698387146,
+      "mean_snr_db": 28.50736052698603,
+      "mean_pesq_delta": -0.10927879810333252,
+      "min_pesq_wb": 3.908376455307007,
+      "declined_over_0_05": 1
+    },
+    "bell": {
+      "files": 3,
+      "mean_pesq_wb": 4.358709812164307,
+      "mean_snr_db": 28.533723543783,
+      "mean_pesq_delta": -0.017387866973876953,
+      "min_pesq_wb": 4.20352029800415,
+      "declined_over_0_05": 0
+    },
+    "broadband_noise": {
+      "files": 10,
+      "mean_pesq_wb": 2.701784348487854,
+      "mean_snr_db": 16.639914376995456,
+      "mean_pesq_delta": -0.21733100414276124,
+      "min_pesq_wb": 1.7617435455322266,
+      "declined_over_0_05": 10
+    },
+    "clap": {
+      "files": 1,
+      "mean_pesq_wb": 4.090531349182129,
+      "mean_snr_db": 21.805820191961132,
+      "mean_pesq_delta": -0.09476423263549805,
+      "min_pesq_wb": 4.090531349182129,
+      "declined_over_0_05": 1
+    },
+    "click": {
+      "files": 1,
+      "mean_pesq_wb": 4.367856979370117,
+      "mean_snr_db": 29.395872612934568,
+      "mean_pesq_delta": -0.005396366119384766,
+      "min_pesq_wb": 4.367856979370117,
+      "declined_over_0_05": 0
+    },
+    "destroyer_engine": {
+      "files": 5,
+      "mean_pesq_wb": 3.023041868209839,
+      "mean_snr_db": 18.75501692078156,
+      "mean_pesq_delta": -0.22231810092926024,
+      "min_pesq_wb": 1.6451036930084229,
+      "declined_over_0_05": 5
+    },
+    "destroyer_operations": {
+      "files": 5,
+      "mean_pesq_wb": 3.15950345993042,
+      "mean_snr_db": 16.85335203681418,
+      "mean_pesq_delta": -0.21829357147216796,
+      "min_pesq_wb": 2.48765230178833,
+      "declined_over_0_05": 5
+    },
+    "door_moving": {
+      "files": 1,
+      "mean_pesq_wb": 4.2201948165893555,
+      "mean_snr_db": 24.32153406771414,
+      "mean_pesq_delta": -0.027824878692626953,
+      "min_pesq_wb": 4.2201948165893555,
+      "declined_over_0_05": 0
+    },
+    "factory": {
+      "files": 5,
+      "mean_pesq_wb": 3.2628899097442625,
+      "mean_snr_db": 19.406719350871676,
+      "mean_pesq_delta": -0.09227662086486817,
+      "min_pesq_wb": 2.4366188049316406,
+      "declined_over_0_05": 4
+    },
+    "footsteps": {
+      "files": 1,
+      "mean_pesq_wb": 3.208523750305176,
+      "mean_snr_db": 18.10298027499532,
+      "mean_pesq_delta": -0.24273061752319336,
+      "min_pesq_wb": 3.208523750305176,
+      "declined_over_0_05": 1
+    },
+    "hf_channel": {
+      "files": 4,
+      "mean_pesq_wb": 2.7035146951675415,
+      "mean_snr_db": 17.421675604941996,
+      "mean_pesq_delta": -0.20152318477630615,
+      "min_pesq_wb": 2.1776788234710693,
+      "declined_over_0_05": 4
+    },
+    "machine": {
+      "files": 34,
+      "mean_pesq_wb": 3.478295129888198,
+      "mean_snr_db": 20.060337957500067,
+      "mean_pesq_delta": -0.23845361962037928,
+      "min_pesq_wb": 2.525425434112549,
+      "declined_over_0_05": 29
+    },
+    "machine_gun": {
+      "files": 1,
+      "mean_pesq_wb": 4.104654788970947,
+      "mean_snr_db": 23.699547827415394,
+      "mean_pesq_delta": 0.07732868194580078,
+      "min_pesq_wb": 4.104654788970947,
+      "declined_over_0_05": 0
+    },
+    "military_vehicle": {
+      "files": 5,
+      "mean_pesq_wb": 3.466943120956421,
+      "mean_snr_db": 16.956238821877044,
+      "mean_pesq_delta": -0.09812068939208984,
+      "min_pesq_wb": 3.23590350151062,
+      "declined_over_0_05": 4
+    },
+    "phone_dialing": {
+      "files": 4,
+      "mean_pesq_wb": 4.573778867721558,
+      "mean_snr_db": 34.03485521270347,
+      "mean_pesq_delta": 0.2609144449234009,
+      "min_pesq_wb": 4.532127380371094,
+      "declined_over_0_05": 0
+    },
+    "shower": {
+      "files": 1,
+      "mean_pesq_wb": 4.063924312591553,
+      "mean_snr_db": 24.91209527993812,
+      "mean_pesq_delta": -0.026044845581054688,
+      "min_pesq_wb": 4.063924312591553,
+      "declined_over_0_05": 0
+    },
+    "tooth_brushing": {
+      "files": 1,
+      "mean_pesq_wb": 3.9813523292541504,
+      "mean_snr_db": 22.590244513858842,
+      "mean_pesq_delta": -0.09870481491088867,
+      "min_pesq_wb": 3.9813523292541504,
+      "declined_over_0_05": 1
+    },
+    "traffic_vehicle": {
+      "files": 9,
+      "mean_pesq_wb": 3.5054473082224527,
+      "mean_snr_db": 20.31713041024977,
+      "mean_pesq_delta": -0.1510432561238607,
+      "min_pesq_wb": 1.7654986381530762,
+      "declined_over_0_05": 7
+    },
+    "vehicle_interior": {
+      "files": 3,
+      "mean_pesq_wb": 3.7878851890563965,
+      "mean_snr_db": 22.255280917828262,
+      "mean_pesq_delta": -0.04703330993652344,
+      "min_pesq_wb": 3.4328982830047607,
+      "declined_over_0_05": 2
+    },
+    "water": {
+      "files": 5,
+      "mean_pesq_wb": 3.422416257858276,
+      "mean_snr_db": 19.185430952128044,
+      "mean_pesq_delta": -0.11061229705810546,
+      "min_pesq_wb": 2.6708390712738037,
+      "declined_over_0_05": 4
+    },
+    "wind": {
+      "files": 26,
+      "mean_pesq_wb": 3.427520522704491,
+      "mean_snr_db": 17.3351617054549,
+      "mean_pesq_delta": -0.2674807126705463,
+      "min_pesq_wb": 2.0717010498046875,
+      "declined_over_0_05": 19
+    }
+  },
+  "limitation": "Categories excluded only from R11 weight updates; the full retrieval bank and public pretraining may contain them, so this is not end-to-end unseen-category proof"
+}

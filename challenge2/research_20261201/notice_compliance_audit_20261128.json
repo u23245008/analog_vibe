@@ -1,0 +1,60 @@
+{
+  "date_kst": "2026-11-28",
+  "notice_source": "Full course notice supplied by user in chat",
+  "official_hidden_test_files": 483,
+  "validation_files": 164,
+  "official_report_due": "2026-12-14",
+  "report_format": "About 10 A4 pages; body 11pt",
+  "highest_completed_r9": {
+    "candidate": "r9_consensus_decoupled_a25_p100",
+    "files": 164,
+    "mean_pesq_wb": 3.6821641667587,
+    "mean_snr_db": 19.684139109297455,
+    "all_io_checks_passed": true,
+    "excluded_files": 0,
+    "reference_gain_or_time_fitted": false,
+    "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+  },
+  "preferred": {
+    "date_kst": "2026-11-28",
+    "preferred_candidate": "r9_gap_trainbank_tf85_wave25",
+    "mean_pesq_wb": 3.6508524992117066,
+    "mean_snr_db": 18.930116095302303,
+    "user_feedback": "B new 3.6509 is better",
+    "scope": "Two Noisy/A/B clips: lowest candidate PESQ and largest decline against 3.6218; not all 164 files",
+    "comparison_baseline": "r6_band_50_25_10",
+    "listening_folder": "listening_20261128i_36509"
+  },
+  "completed_r9_configurations": 114,
+  "submission_ready": false,
+  "findings": {
+    "deep_learning_in_denoising": true,
+    "public_pretrained_models_permitted_by_notice": true,
+    "provided_clean_used_only_for_post_output_numerical_scoring": true,
+    "course_answer_code_inspected": false,
+    "new_speech_synthesized": false,
+    "all_scored_r9_outputs_pass_validation_io": true,
+    "supplied_train_noisy_self_training_completed": true,
+    "self_trained_weights_directly_used_in_current_top_recipe": false,
+    "current_top_uses_public_frozen_predictor_and_train_noisy_templates": true,
+    "new_noise_generalization_verified": false,
+    "research_runners_require_164_files_and_previous_cached_outputs": true,
+    "arbitrary_input_483_offline_fresh_environment_test_completed": false,
+    "github_modified": false
+  },
+  "needed_before_submission": [
+    "Make final model use/describe the provided-Train learning step consistently with the course learning requirement; current best does not directly use the R7/R8 self-trained checkpoint",
+    "Test noise patterns withheld from the matching dictionary and evaluate a no-template fallback",
+    "Build end-to-end arbitrary input WAV inference without Validation filename/output caches or absolute personal paths",
+    "Package all weights, noise templates and configurations with pinned dependency versions; validate a fresh offline checkout and Git LFS artifacts",
+    "Update final submission Validation results, AI usage form, source/version disclosures and report with the chosen model"
+  ],
+  "user_constraints_remain": [
+    "Existing Noisy audio and its derived estimates only for development",
+    "Provided Clean only for scoring; never as labels or waveform-fitting data",
+    "No new speech synthesis or added audio corpus",
+    "Do not inspect supplied course answer code",
+    "Do not modify GitHub yet"
+  ],
+  "repository_head": "0d9e49bc91ef6f5f8b217579667284ec56a4c49a"
+}

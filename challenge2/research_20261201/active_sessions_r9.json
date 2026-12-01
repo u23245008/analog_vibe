@@ -1,0 +1,17 @@
+{
+  "workdir": "${RESEARCH_ROOT}",
+  "coverage_pipeline": 58321,
+  "strong_pipeline": 12128,
+  "consensus_input_scoring": 38390,
+  "latest_listening": "listening_20261128i_36509",
+  "latest_listening_comparison": [
+    "r6_band_50_25_10",
+    "r9_gap_trainbank_tf85_wave25"
+  ],
+  "target": 3.8,
+  "github_modified": false,
+  "pending_scope_question": null,
+  "synthetic_speech_training": "Not authorized; user requested existing audio only; no synthetic speech generated or used",
+  "consensus_neural_pipeline": 54191,
+  "detail_extension_scoring": 65914
+}

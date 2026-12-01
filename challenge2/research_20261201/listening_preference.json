@@ -1,0 +1,10 @@
+{
+  "date_kst": "2026-11-28",
+  "preferred_candidate": "r9_gap_trainbank_tf85_wave25",
+  "mean_pesq_wb": 3.6508524992117066,
+  "mean_snr_db": 18.930116095302303,
+  "user_feedback": "B new 3.6509 is better",
+  "scope": "Two Noisy/A/B clips: lowest candidate PESQ and largest decline against 3.6218; not all 164 files",
+  "comparison_baseline": "r6_band_50_25_10",
+  "listening_folder": "listening_20261128i_36509"
+}

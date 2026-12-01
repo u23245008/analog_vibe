@@ -1,0 +1,19 @@
+{
+  "source_hashes": {
+    "conditioned_grid_r73.py": "47132a313456b5fdae7121162f65732119e5fcac2f3f33251a07b5a0ea8b3f69",
+    "quality_decomposition_r74.py": "9cca616d6ad2e19ab4409cf57e61cdf828c16e0ea50096c3b3da494d509b1583",
+    "crossfit_residual_r75.py": "e89de83532fe14087e05bdf8b78ed2bb0bae2faa0260f713a00a5b4552eadc9f",
+    "sample_rate_view_r76.py": "931b6bb1a0f3dba3fc7049143aa41d98f2a9eb3672efc08972955a3adf147585",
+    "quiet_postfilter_r77.py": "d7238a844e8285217e21d3a3601b9be52909c5e312438a9933954395c6f1d061",
+    "finish_views_r73_76.py": "54f7ec4313ea04481d3ac3480b02bbff9a0c0d4c0f7b0c11dd508141462fd39e"
+  },
+  "provided_clean_use": "Isolated post-output numerical scoring only",
+  "provided_answer_code_opened": false,
+  "new_speech_generated": false,
+  "per_file_reference_metric_selection": false,
+  "github_modified": false,
+  "baseline": "r59_conservative_75",
+  "starting_experiment": "r72_joint_wave_q50_level50",
+  "target_mean_pesq_wb": 3.8,
+  "SNR_floor_db": 20.986325476944224
+}

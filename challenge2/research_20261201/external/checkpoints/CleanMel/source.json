@@ -1,0 +1,21 @@
+{
+  "repo": "WestlakeAudioLab/CleanMel",
+  "revision": "131972f1ed1ba705a24c402fd054862b6a17e348",
+  "files": [
+    {
+      "file": "offline_CleanMel_L_map.ckpt",
+      "bytes": 29065251,
+      "sha256": "dd0a5118f0c57c91c521564f8275f3a731e10a5afdba9859a3b997067e1eefdd"
+    },
+    {
+      "file": "offline_CleanMel_L_mask.ckpt",
+      "bytes": 29065251,
+      "sha256": "42ecba65266fe11d1beb97138c1e83146a57da06daf075a367e902e151f73afa"
+    },
+    {
+      "file": "vocos_offline.pt",
+      "bytes": 223334266,
+      "sha256": "f55c3f8cd69ab92e97578d5a99f7207ece6e2c08ccde801a8402e9fa77b72d14"
+    }
+  ]
+}

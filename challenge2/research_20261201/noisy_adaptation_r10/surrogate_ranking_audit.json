@@ -1,0 +1,35 @@
+{
+  "provided_clean_waveforms_read": false,
+  "source": "Existing complete numerical scores and frozen SQUIM estimates only; never training labels",
+  "pool": [
+    "pcs_25_dpdf_mix10",
+    "tta_triple_mp50_p2",
+    "semamba_vd_fused",
+    "mp",
+    "moss",
+    "zip",
+    "dpdf8"
+  ],
+  "actual_means": [
+    3.3556065261363983,
+    3.3071226702957617,
+    3.083380202694637,
+    3.1763939813869757,
+    3.1354290355996386,
+    3.067187488079071,
+    2.3469392504633926
+  ],
+  "estimated_means": [
+    2.6515630003882618,
+    2.6661824489512096,
+    2.652399958633795,
+    2.6365250974166683,
+    2.4359449017338637,
+    2.781381795319115,
+    2.011271701353352
+  ],
+  "mean_within_file_rank_correlation": 0.3179442508710802,
+  "estimated_selection_actual_mean_pesq": 3.0652183694083517,
+  "best_fixed_actual_mean_pesq": 3.3556065261363983,
+  "warning": "A surrogate ranking audit, not permission to train on reference metric labels"
+}

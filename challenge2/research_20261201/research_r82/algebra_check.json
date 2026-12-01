@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "provided_clean_used": false,
+  "audio_or_speech_generated": false,
+  "test_data": "Independent dimensionless complex random matrices, not speech or waveform data",
+  "known_neural_common_leakage": 0.2,
+  "estimated_leakage": 0.2019433503050542,
+  "shared_component_gain_real": 1.0020505729378932,
+  "private_interference_RMS_ratio_after_to_before": 0.20196413958622825,
+  "scope": "Algebraic calibration under independent-group assumptions only; not evidence of speech enhancement performance"
+}

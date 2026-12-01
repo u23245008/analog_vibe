@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "provided_clean_use": "Isolated post-output numerical scoring only",
+  "candidates": [
+    "r80_whitened",
+    "r80_view_delta_wave25",
+    "r80_view_delta_wave50",
+    "r80_view_delta_wave100",
+    "r80_view_delta_envelope25",
+    "r80_view_delta_envelope50",
+    "r80_view_delta_envelope100",
+    "r80_fusion_a10_p25",
+    "r80_fusion_a10_p50",
+    "r80_fusion_a25_p25",
+    "r80_fusion_a25_p50"
+  ],
+  "github_modified": false
+}

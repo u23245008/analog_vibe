@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "provided_clean_used": false,
+  "validation_audio_used": false,
+  "input_source": "One existing Train-Noisy-derived teacher estimate",
+  "input_file": "speaker001_utt01_seg0009_noisy.wav",
+  "differentiable_waveform_input_verified": true,
+  "estimated_scores_not_actual_reference_scores": {
+    "STOI": 0.8903529644012451,
+    "PESQ": 3.6647024154663086,
+    "SI_SDR": 16.481525421142578
+  },
+  "waveform_gradient_rms": 3.266190767288208,
+  "checkpoint_sha256": "2c54586fea83fb5eb5394d710038ee89f55cab7011a5bf730bebed4c8777e828",
+  "sources": [
+    "https://docs.pytorch.org/audio/stable/tutorials/squim_tutorial.html",
+    "https://arxiv.org/abs/2111.03847"
+  ],
+  "full_PESQNet_training_replication": false,
+  "parameters_updated": false,
+  "seconds": 0.6915466785430908
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "r2_tta_equal_mp",
+    "parents": [
+      "mp",
+      "mp_polarity",
+      "r2_mp_reverse",
+      "r2_mp_shift50"
+    ],
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  {
+    "name": "r2_tta_equal_triple",
+    "parents": [
+      "tta_zip",
+      "tta_moss",
+      "r2_tta_equal_mp"
+    ],
+    "weights": [
+      0.25,
+      0.25,
+      0.5
+    ],
+    "spectral_power": 2
+  },
+  {
+    "name": "r2_tta_equal_mix",
+    "parents": [
+      "r2_tta_equal_triple",
+      "dpdf8"
+    ],
+    "weights": [
+      0.9,
+      0.1
+    ]
+  },
+  {
+    "name": "r2_tta_conservative_mp",
+    "parents": [
+      "mp",
+      "mp_polarity",
+      "r2_mp_reverse",
+      "r2_mp_shift50"
+    ],
+    "weights": [
+      0.375,
+      0.375,
+      0.125,
+      0.125
+    ]
+  },
+  {
+    "name": "r2_tta_conservative_triple",
+    "parents": [
+      "tta_zip",
+      "tta_moss",
+      "r2_tta_conservative_mp"
+    ],
+    "weights": [
+      0.25,
+      0.25,
+      0.5
+    ],
+    "spectral_power": 2
+  },
+  {
+    "name": "r2_tta_conservative_mix",
+    "parents": [
+      "r2_tta_conservative_triple",
+      "dpdf8"
+    ],
+    "weights": [
+      0.9,
+      0.1
+    ]
+  }
+]

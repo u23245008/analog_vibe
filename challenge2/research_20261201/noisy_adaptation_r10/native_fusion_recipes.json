@@ -1,0 +1,26 @@
+[
+  {
+    "name": "r10_native_wave10",
+    "parents": [
+      "r9_consensus_decoupled_a25_p100",
+      "r10_student_native"
+    ],
+    "weights": [
+      0.9,
+      0.1
+    ],
+    "description": "Fixed waveform combination at native model level, no reference-derived gain"
+  },
+  {
+    "name": "r10_native_wave25",
+    "parents": [
+      "r9_consensus_decoupled_a25_p100",
+      "r10_student_native"
+    ],
+    "weights": [
+      0.75,
+      0.25
+    ],
+    "description": "Fixed waveform combination at native model level, no reference-derived gain"
+  }
+]

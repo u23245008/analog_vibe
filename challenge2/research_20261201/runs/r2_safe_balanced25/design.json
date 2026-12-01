@@ -1,0 +1,11 @@
+{
+  "name": "r2_safe_balanced25",
+  "parents": [
+    "pcs_25_new_cleanmel_L_map_basephase25",
+    "pcs_25_r2_shared35_balanced_pre"
+  ],
+  "weights": [
+    0.75,
+    0.25
+  ]
+}

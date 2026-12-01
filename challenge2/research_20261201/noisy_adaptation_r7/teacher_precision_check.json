@@ -1,0 +1,89 @@
+{
+  "provided_clean_used": false,
+  "comparison": "FP32 batch two vs FP16 autocast batch one, Train-Noisy-derived estimates only",
+  "files": 16,
+  "max_relative_rms_error": 0.00034123242752264924,
+  "min_correlation": 0.9999999418935536,
+  "rows": [
+    {
+      "file": "speaker031_utt01_seg0014_noisy.wav",
+      "relative_rms_error": 0.0002525747870357307,
+      "correlation": 0.9999999681263765
+    },
+    {
+      "file": "speaker001_utt01_seg0009_noisy.wav",
+      "relative_rms_error": 0.0003403936486849909,
+      "correlation": 0.9999999420742641
+    },
+    {
+      "file": "speaker002_utt02_seg0013_noisy.wav",
+      "relative_rms_error": 0.00022826890639412323,
+      "correlation": 0.999999973960518
+    },
+    {
+      "file": "speaker026_utt02_seg0006_noisy.wav",
+      "relative_rms_error": 0.0002397567807553787,
+      "correlation": 0.9999999713339512
+    },
+    {
+      "file": "speaker009_utt02_seg0006_noisy.wav",
+      "relative_rms_error": 0.00022077652630470818,
+      "correlation": 0.9999999756331043
+    },
+    {
+      "file": "speaker005_utt02_seg0010_noisy.wav",
+      "relative_rms_error": 0.0002189984908928608,
+      "correlation": 0.9999999760364732
+    },
+    {
+      "file": "speaker002_utt02_seg0009_noisy.wav",
+      "relative_rms_error": 0.00021707578467850035,
+      "correlation": 0.9999999764552249
+    },
+    {
+      "file": "speaker035_utt02_seg0001_noisy.wav",
+      "relative_rms_error": 0.00022198790293955991,
+      "correlation": 0.9999999753857916
+    },
+    {
+      "file": "speaker012_utt02_seg0004_noisy.wav",
+      "relative_rms_error": 0.00034123242752264924,
+      "correlation": 0.9999999418935536
+    },
+    {
+      "file": "speaker023_utt02_seg0014_noisy.wav",
+      "relative_rms_error": 0.00027901171124638266,
+      "correlation": 0.9999999611709858
+    },
+    {
+      "file": "speaker013_utt01_seg0012_noisy.wav",
+      "relative_rms_error": 0.00029182081907751256,
+      "correlation": 0.9999999575237093
+    },
+    {
+      "file": "speaker003_utt02_seg0020_noisy.wav",
+      "relative_rms_error": 0.00024945163164886394,
+      "correlation": 0.9999999689069291
+    },
+    {
+      "file": "speaker035_utt02_seg0004_noisy.wav",
+      "relative_rms_error": 0.00029117241633014465,
+      "correlation": 0.9999999576328286
+    },
+    {
+      "file": "speaker024_utt01_seg0006_noisy.wav",
+      "relative_rms_error": 0.00021109965971120566,
+      "correlation": 0.999999977728228
+    },
+    {
+      "file": "speaker020_utt02_seg0011_noisy.wav",
+      "relative_rms_error": 0.00023509357084843826,
+      "correlation": 0.9999999723665284
+    },
+    {
+      "file": "speaker011_utt02_seg0022_noisy.wav",
+      "relative_rms_error": 0.0002865339044931523,
+      "correlation": 0.999999959012485
+    }
+  ]
+}

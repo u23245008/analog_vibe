@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "provided_clean_used": false,
+  "validation_audio_used": false,
+  "model": "Public MP-SENet DNS, original checkpoint-compatible layout",
+  "checkpoint_sha256": "97a77ba67c5c484c65363bb703ea85962f773ca0819e22ce81b4ec33db5e7206",
+  "checks": [
+    {
+      "file": "speaker001_utt01_seg0001_noisy.wav",
+      "seconds": 5.841291427612305,
+      "rms": 0.026547733694314957
+    },
+    {
+      "file": "speaker001_utt01_seg0002_noisy.wav",
+      "seconds": 4.074728965759277,
+      "rms": 0.036629095673561096
+    },
+    {
+      "file": "speaker001_utt01_seg0003_noisy.wav",
+      "seconds": 4.012259006500244,
+      "rms": 0.02899548038840294
+    },
+    {
+      "file": "speaker001_utt01_seg0004_noisy.wav",
+      "seconds": 3.9821479320526123,
+      "rms": 0.027157118543982506
+    }
+  ],
+  "seconds": 17.933045387268066
+}

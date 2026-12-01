@@ -1,0 +1,11 @@
+{
+  "name": "r8_join_wave50",
+  "parents": [
+    "r8_student_selected_wave10",
+    "r8_bank_tf100_bound50"
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ]
+}

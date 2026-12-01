@@ -1,0 +1,68 @@
+{
+  "candidate": "r10_learned_decoupled_a10_p100",
+  "provided_clean_waveforms_read_by_this_script": false,
+  "inputs": "Completed numerical scores and Noisy-derived group labels only",
+  "group_limitation": "Estimated texture clusters; not proof of unseen original noise sources or hidden-test performance",
+  "summary": {
+    "all": {
+      "files": 164,
+      "mean_pesq_wb": 3.6846631808978754,
+      "mean_snr_db": 19.943633911975642,
+      "min_pesq_wb": 1.9955711364746094,
+      "lowest_10pct_mean_pesq": 2.456321772407083,
+      "below_3_pesq": 24,
+      "vs_r9_consensus_decoupled_a25_p100": {
+        "mean_pesq_delta": 0.002499014139175415,
+        "mean_snr_delta": 0.2594948026781878,
+        "improved_at_least_005_pesq": 9,
+        "declined_at_least_005_pesq": 8
+      },
+      "vs_r9_gap_exact": {
+        "mean_pesq_delta": 0.15039763218019067,
+        "mean_snr_delta": -0.7080618893120316,
+        "improved_at_least_005_pesq": 116,
+        "declined_at_least_005_pesq": 16
+      }
+    },
+    "withheld_texture": {
+      "files": 26,
+      "mean_pesq_wb": 3.4973494639763465,
+      "mean_snr_db": 19.23175954268747,
+      "min_pesq_wb": 1.9955711364746094,
+      "lowest_10pct_mean_pesq": 2.354400316874186,
+      "below_3_pesq": 5,
+      "vs_r9_consensus_decoupled_a25_p100": {
+        "mean_pesq_delta": -0.0037434238653916577,
+        "mean_snr_delta": 0.1685373737981989,
+        "improved_at_least_005_pesq": 0,
+        "declined_at_least_005_pesq": 1
+      },
+      "vs_r9_gap_exact": {
+        "mean_pesq_delta": 0.16646152276259202,
+        "mean_snr_delta": -0.8652882053588565,
+        "improved_at_least_005_pesq": 25,
+        "declined_at_least_005_pesq": 1
+      }
+    },
+    "other_texture": {
+      "files": 138,
+      "mean_pesq_wb": 3.7199541710425112,
+      "mean_snr_db": 20.077755169957474,
+      "min_pesq_wb": 2.028303861618042,
+      "lowest_10pct_mean_pesq": 2.480165192059108,
+      "below_3_pesq": 19,
+      "vs_r9_consensus_decoupled_a25_p100": {
+        "mean_pesq_delta": 0.0036751256472822547,
+        "mean_snr_delta": 0.2766317095686205,
+        "improved_at_least_005_pesq": 9,
+        "declined_at_least_005_pesq": 7
+      },
+      "vs_r9_gap_exact": {
+        "mean_pesq_delta": 0.1473711020704629,
+        "mean_snr_delta": -0.6784395399119052,
+        "improved_at_least_005_pesq": 91,
+        "declined_at_least_005_pesq": 15
+      }
+    }
+  }
+}

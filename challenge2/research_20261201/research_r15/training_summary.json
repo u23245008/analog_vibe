@@ -1,0 +1,21 @@
+{
+  "additional_learning": [
+    {
+      "root": "noisy_adaptation_r13",
+      "complete": true,
+      "provided_clean_used": false,
+      "strict_parameter_audit_passed": true
+    },
+    {
+      "root": "noisy_adaptation_r14",
+      "complete": true,
+      "provided_clean_used": false,
+      "strict_parameter_audit_passed": true
+    }
+  ],
+  "validation_learning_prohibited": true,
+  "source_audio": "Existing Train Noisy only",
+  "reference_scoring_process": "evaluate.py after 164 complete WAVs and inference_complete.json",
+  "public_sb_frozen": true,
+  "claim": "Neither additional training method has yet shown a material PESQ gain"
+}

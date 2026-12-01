@@ -1,0 +1,24 @@
+{
+  "repo": "wyz/vctk_dns2020_bsrnn_large_double_noncausal",
+  "revision": "8d33c1f3ef8d72326724b162944526f06083be68",
+  "files": [
+    {
+      "file": "98epoch.pth",
+      "source_file": "exp_vctk_dns20/enh_train_enh_bsrnn_large_double_noncausal_raw/98epoch.pth",
+      "bytes": 416820369,
+      "sha256": "463853c26f0f2c8a13ea6a7fbd32d79e9e6b5c2c107d8eda05a1ab7a180fbc48"
+    },
+    {
+      "file": "config.yaml",
+      "source_file": "exp_vctk_dns20/enh_train_enh_bsrnn_large_double_noncausal_raw/config.yaml",
+      "bytes": 4986,
+      "sha256": "d675a8a1642700a82cf9d3f5f54588e60d3cc2168a909408c03522dc697ebe52"
+    },
+    {
+      "file": "meta.yaml",
+      "source_file": "meta.yaml",
+      "bytes": 327,
+      "sha256": "b71312258416b6d9a6e1f5cd4c7fb5a4e28fe5de125a8c1a12bad21440c96c2b"
+    }
+  ]
+}

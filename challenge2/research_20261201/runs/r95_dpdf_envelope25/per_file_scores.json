@@ -1,0 +1,822 @@
+[
+  {
+    "file": "speaker015_utt01_seg0001_noisy.wav",
+    "pesq_wb": 3.655109405517578,
+    "snr_db": 18.52247555686215
+  },
+  {
+    "file": "speaker015_utt01_seg0002_noisy.wav",
+    "pesq_wb": 4.196472644805908,
+    "snr_db": 26.48153485985794
+  },
+  {
+    "file": "speaker015_utt01_seg0003_noisy.wav",
+    "pesq_wb": 4.443119049072266,
+    "snr_db": 29.132821713365125
+  },
+  {
+    "file": "speaker015_utt01_seg0004_noisy.wav",
+    "pesq_wb": 4.0999555587768555,
+    "snr_db": 22.881227791539978
+  },
+  {
+    "file": "speaker015_utt01_seg0005_noisy.wav",
+    "pesq_wb": 4.057954788208008,
+    "snr_db": 26.08068968419914
+  },
+  {
+    "file": "speaker015_utt01_seg0006_noisy.wav",
+    "pesq_wb": 3.577138662338257,
+    "snr_db": 18.52788261876528
+  },
+  {
+    "file": "speaker015_utt01_seg0007_noisy.wav",
+    "pesq_wb": 4.426496982574463,
+    "snr_db": 27.60427982737349
+  },
+  {
+    "file": "speaker015_utt01_seg0008_noisy.wav",
+    "pesq_wb": 3.698366403579712,
+    "snr_db": 20.984832198985547
+  },
+  {
+    "file": "speaker015_utt01_seg0009_noisy.wav",
+    "pesq_wb": 4.0723490715026855,
+    "snr_db": 21.85304682787936
+  },
+  {
+    "file": "speaker015_utt01_seg0010_noisy.wav",
+    "pesq_wb": 3.841364622116089,
+    "snr_db": 19.255723073223304
+  },
+  {
+    "file": "speaker015_utt01_seg0011_noisy.wav",
+    "pesq_wb": 3.911292791366577,
+    "snr_db": 20.29078932163631
+  },
+  {
+    "file": "speaker015_utt01_seg0012_noisy.wav",
+    "pesq_wb": 4.322568893432617,
+    "snr_db": 27.95909093825383
+  },
+  {
+    "file": "speaker015_utt01_seg0013_noisy.wav",
+    "pesq_wb": 4.253873825073242,
+    "snr_db": 24.632264842928535
+  },
+  {
+    "file": "speaker015_utt01_seg0014_noisy.wav",
+    "pesq_wb": 3.8761348724365234,
+    "snr_db": 20.29726928056752
+  },
+  {
+    "file": "speaker015_utt01_seg0015_noisy.wav",
+    "pesq_wb": 3.2148613929748535,
+    "snr_db": 18.43081533448656
+  },
+  {
+    "file": "speaker015_utt01_seg0016_noisy.wav",
+    "pesq_wb": 3.6934139728546143,
+    "snr_db": 19.38029447514596
+  },
+  {
+    "file": "speaker015_utt01_seg0017_noisy.wav",
+    "pesq_wb": 4.5681915283203125,
+    "snr_db": 29.208144954781197
+  },
+  {
+    "file": "speaker015_utt01_seg0018_noisy.wav",
+    "pesq_wb": 4.208710670471191,
+    "snr_db": 29.283012619924147
+  },
+  {
+    "file": "speaker015_utt02_seg0001_noisy.wav",
+    "pesq_wb": 4.056447982788086,
+    "snr_db": 23.6815218314857
+  },
+  {
+    "file": "speaker015_utt02_seg0002_noisy.wav",
+    "pesq_wb": 3.001923084259033,
+    "snr_db": 16.58278550626495
+  },
+  {
+    "file": "speaker015_utt02_seg0003_noisy.wav",
+    "pesq_wb": 4.385809421539307,
+    "snr_db": 27.19727349291683
+  },
+  {
+    "file": "speaker015_utt02_seg0004_noisy.wav",
+    "pesq_wb": 3.970846652984619,
+    "snr_db": 23.95730039858796
+  },
+  {
+    "file": "speaker015_utt02_seg0005_noisy.wav",
+    "pesq_wb": 4.1087327003479,
+    "snr_db": 29.251965525264207
+  },
+  {
+    "file": "speaker015_utt02_seg0006_noisy.wav",
+    "pesq_wb": 4.057277202606201,
+    "snr_db": 23.750680658224642
+  },
+  {
+    "file": "speaker015_utt02_seg0007_noisy.wav",
+    "pesq_wb": 4.250596523284912,
+    "snr_db": 27.071318243948642
+  },
+  {
+    "file": "speaker015_utt02_seg0008_noisy.wav",
+    "pesq_wb": 4.2458624839782715,
+    "snr_db": 24.679613598634184
+  },
+  {
+    "file": "speaker015_utt02_seg0009_noisy.wav",
+    "pesq_wb": 3.563080072402954,
+    "snr_db": 20.417700292984655
+  },
+  {
+    "file": "speaker015_utt02_seg0010_noisy.wav",
+    "pesq_wb": 3.960265636444092,
+    "snr_db": 20.396917179425415
+  },
+  {
+    "file": "speaker015_utt02_seg0011_noisy.wav",
+    "pesq_wb": 3.8145909309387207,
+    "snr_db": 20.089364037002024
+  },
+  {
+    "file": "speaker015_utt02_seg0012_noisy.wav",
+    "pesq_wb": 3.6908366680145264,
+    "snr_db": 17.043937109989898
+  },
+  {
+    "file": "speaker015_utt02_seg0013_noisy.wav",
+    "pesq_wb": 3.9133503437042236,
+    "snr_db": 18.934008972239372
+  },
+  {
+    "file": "speaker015_utt02_seg0014_noisy.wav",
+    "pesq_wb": 3.267320156097412,
+    "snr_db": 18.69917841577469
+  },
+  {
+    "file": "speaker015_utt02_seg0015_noisy.wav",
+    "pesq_wb": 4.421250820159912,
+    "snr_db": 29.567908121062256
+  },
+  {
+    "file": "speaker015_utt02_seg0016_noisy.wav",
+    "pesq_wb": 4.145640850067139,
+    "snr_db": 26.67283893070376
+  },
+  {
+    "file": "speaker016_utt01_seg0001_noisy.wav",
+    "pesq_wb": 3.4165451526641846,
+    "snr_db": 14.858850211186883
+  },
+  {
+    "file": "speaker016_utt01_seg0002_noisy.wav",
+    "pesq_wb": 4.35170841217041,
+    "snr_db": 23.503622034899976
+  },
+  {
+    "file": "speaker016_utt01_seg0003_noisy.wav",
+    "pesq_wb": 4.003445625305176,
+    "snr_db": 17.2192154762438
+  },
+  {
+    "file": "speaker016_utt01_seg0004_noisy.wav",
+    "pesq_wb": 4.200746536254883,
+    "snr_db": 22.34079352791968
+  },
+  {
+    "file": "speaker016_utt01_seg0005_noisy.wav",
+    "pesq_wb": 4.479538440704346,
+    "snr_db": 21.3741151485784
+  },
+  {
+    "file": "speaker016_utt01_seg0006_noisy.wav",
+    "pesq_wb": 2.3281142711639404,
+    "snr_db": 10.964025497016367
+  },
+  {
+    "file": "speaker016_utt01_seg0007_noisy.wav",
+    "pesq_wb": 3.774420738220215,
+    "snr_db": 17.9786247907793
+  },
+  {
+    "file": "speaker016_utt01_seg0008_noisy.wav",
+    "pesq_wb": 4.352560997009277,
+    "snr_db": 21.125976508116718
+  },
+  {
+    "file": "speaker016_utt01_seg0009_noisy.wav",
+    "pesq_wb": 3.3522698879241943,
+    "snr_db": 14.994213693199052
+  },
+  {
+    "file": "speaker016_utt01_seg0010_noisy.wav",
+    "pesq_wb": 4.091710090637207,
+    "snr_db": 16.658171217287567
+  },
+  {
+    "file": "speaker016_utt01_seg0011_noisy.wav",
+    "pesq_wb": 4.2757134437561035,
+    "snr_db": 20.294362852774984
+  },
+  {
+    "file": "speaker016_utt01_seg0012_noisy.wav",
+    "pesq_wb": 4.1603827476501465,
+    "snr_db": 21.77037658442895
+  },
+  {
+    "file": "speaker016_utt01_seg0013_noisy.wav",
+    "pesq_wb": 4.073187828063965,
+    "snr_db": 22.613835580327443
+  },
+  {
+    "file": "speaker016_utt01_seg0014_noisy.wav",
+    "pesq_wb": 3.825190305709839,
+    "snr_db": 14.871589619285114
+  },
+  {
+    "file": "speaker016_utt01_seg0015_noisy.wav",
+    "pesq_wb": 3.1798019409179688,
+    "snr_db": 13.25693325250988
+  },
+  {
+    "file": "speaker016_utt01_seg0016_noisy.wav",
+    "pesq_wb": 4.052481651306152,
+    "snr_db": 22.51211754926578
+  },
+  {
+    "file": "speaker016_utt01_seg0017_noisy.wav",
+    "pesq_wb": 3.474926233291626,
+    "snr_db": 17.55456792322638
+  },
+  {
+    "file": "speaker016_utt01_seg0018_noisy.wav",
+    "pesq_wb": 2.257455348968506,
+    "snr_db": 10.03983112337119
+  },
+  {
+    "file": "speaker016_utt02_seg0001_noisy.wav",
+    "pesq_wb": 3.2838633060455322,
+    "snr_db": 16.993649271010504
+  },
+  {
+    "file": "speaker016_utt02_seg0002_noisy.wav",
+    "pesq_wb": 4.146531581878662,
+    "snr_db": 13.557206342228717
+  },
+  {
+    "file": "speaker016_utt02_seg0003_noisy.wav",
+    "pesq_wb": 2.0260424613952637,
+    "snr_db": 13.107843331646613
+  },
+  {
+    "file": "speaker016_utt02_seg0004_noisy.wav",
+    "pesq_wb": 3.4461662769317627,
+    "snr_db": 10.065304446602124
+  },
+  {
+    "file": "speaker016_utt02_seg0005_noisy.wav",
+    "pesq_wb": 4.054624080657959,
+    "snr_db": 16.32160520115986
+  },
+  {
+    "file": "speaker016_utt02_seg0006_noisy.wav",
+    "pesq_wb": 3.4034786224365234,
+    "snr_db": 10.685793758727264
+  },
+  {
+    "file": "speaker016_utt02_seg0007_noisy.wav",
+    "pesq_wb": 4.2862653732299805,
+    "snr_db": 17.63578058030844
+  },
+  {
+    "file": "speaker016_utt02_seg0008_noisy.wav",
+    "pesq_wb": 2.8079144954681396,
+    "snr_db": 11.320094268763283
+  },
+  {
+    "file": "speaker016_utt02_seg0009_noisy.wav",
+    "pesq_wb": 3.7108919620513916,
+    "snr_db": 19.106571206674555
+  },
+  {
+    "file": "speaker016_utt02_seg0010_noisy.wav",
+    "pesq_wb": 2.1131410598754883,
+    "snr_db": 13.701944452745591
+  },
+  {
+    "file": "speaker016_utt02_seg0011_noisy.wav",
+    "pesq_wb": 3.7718334197998047,
+    "snr_db": 20.382093210717393
+  },
+  {
+    "file": "speaker016_utt02_seg0012_noisy.wav",
+    "pesq_wb": 4.298008918762207,
+    "snr_db": 20.935968339511255
+  },
+  {
+    "file": "speaker037_utt01_seg0001_noisy.wav",
+    "pesq_wb": 4.246257781982422,
+    "snr_db": 23.41112886682632
+  },
+  {
+    "file": "speaker037_utt01_seg0002_noisy.wav",
+    "pesq_wb": 3.9670591354370117,
+    "snr_db": 22.224443611464704
+  },
+  {
+    "file": "speaker037_utt01_seg0003_noisy.wav",
+    "pesq_wb": 4.245046615600586,
+    "snr_db": 24.672763018523305
+  },
+  {
+    "file": "speaker037_utt01_seg0004_noisy.wav",
+    "pesq_wb": 4.516088008880615,
+    "snr_db": 25.678735498537748
+  },
+  {
+    "file": "speaker037_utt01_seg0005_noisy.wav",
+    "pesq_wb": 4.537091255187988,
+    "snr_db": 27.279882388244772
+  },
+  {
+    "file": "speaker037_utt01_seg0006_noisy.wav",
+    "pesq_wb": 4.300020694732666,
+    "snr_db": 19.605395813152388
+  },
+  {
+    "file": "speaker037_utt01_seg0007_noisy.wav",
+    "pesq_wb": 4.363824844360352,
+    "snr_db": 24.953252499599454
+  },
+  {
+    "file": "speaker037_utt01_seg0008_noisy.wav",
+    "pesq_wb": 4.33385705947876,
+    "snr_db": 26.903506975137994
+  },
+  {
+    "file": "speaker037_utt01_seg0009_noisy.wav",
+    "pesq_wb": 4.093186378479004,
+    "snr_db": 22.838984909571177
+  },
+  {
+    "file": "speaker037_utt01_seg0010_noisy.wav",
+    "pesq_wb": 3.5690181255340576,
+    "snr_db": 16.76861967638235
+  },
+  {
+    "file": "speaker037_utt01_seg0011_noisy.wav",
+    "pesq_wb": 4.082484245300293,
+    "snr_db": 24.8232269721685
+  },
+  {
+    "file": "speaker037_utt01_seg0012_noisy.wav",
+    "pesq_wb": 4.355220317840576,
+    "snr_db": 21.88499910153756
+  },
+  {
+    "file": "speaker037_utt01_seg0013_noisy.wav",
+    "pesq_wb": 4.14442777633667,
+    "snr_db": 21.7924746802263
+  },
+  {
+    "file": "speaker037_utt01_seg0014_noisy.wav",
+    "pesq_wb": 3.884260654449463,
+    "snr_db": 19.620306513456576
+  },
+  {
+    "file": "speaker037_utt01_seg0015_noisy.wav",
+    "pesq_wb": 4.393947601318359,
+    "snr_db": 26.15854234199302
+  },
+  {
+    "file": "speaker037_utt01_seg0016_noisy.wav",
+    "pesq_wb": 3.0938005447387695,
+    "snr_db": 12.529113861210558
+  },
+  {
+    "file": "speaker037_utt01_seg0017_noisy.wav",
+    "pesq_wb": 4.2088189125061035,
+    "snr_db": 24.3748046330927
+  },
+  {
+    "file": "speaker037_utt02_seg0001_noisy.wav",
+    "pesq_wb": 3.8624939918518066,
+    "snr_db": 20.44538919364518
+  },
+  {
+    "file": "speaker037_utt02_seg0002_noisy.wav",
+    "pesq_wb": 4.0582404136657715,
+    "snr_db": 21.171743659544525
+  },
+  {
+    "file": "speaker037_utt02_seg0003_noisy.wav",
+    "pesq_wb": 2.625181198120117,
+    "snr_db": 14.756953922235772
+  },
+  {
+    "file": "speaker037_utt02_seg0004_noisy.wav",
+    "pesq_wb": 4.063143730163574,
+    "snr_db": 21.09981250535824
+  },
+  {
+    "file": "speaker037_utt02_seg0005_noisy.wav",
+    "pesq_wb": 3.6790413856506348,
+    "snr_db": 19.498048655844038
+  },
+  {
+    "file": "speaker037_utt02_seg0006_noisy.wav",
+    "pesq_wb": 3.2873780727386475,
+    "snr_db": 14.602157784304337
+  },
+  {
+    "file": "speaker037_utt02_seg0007_noisy.wav",
+    "pesq_wb": 4.277547359466553,
+    "snr_db": 22.83558054413119
+  },
+  {
+    "file": "speaker037_utt02_seg0008_noisy.wav",
+    "pesq_wb": 4.3498311042785645,
+    "snr_db": 25.980341199340145
+  },
+  {
+    "file": "speaker037_utt02_seg0009_noisy.wav",
+    "pesq_wb": 4.221713542938232,
+    "snr_db": 25.403813087857085
+  },
+  {
+    "file": "speaker037_utt02_seg0010_noisy.wav",
+    "pesq_wb": 4.166024684906006,
+    "snr_db": 24.71040276521797
+  },
+  {
+    "file": "speaker037_utt02_seg0011_noisy.wav",
+    "pesq_wb": 2.762625217437744,
+    "snr_db": 12.05146792681327
+  },
+  {
+    "file": "speaker037_utt02_seg0012_noisy.wav",
+    "pesq_wb": 4.264006614685059,
+    "snr_db": 25.775535602485924
+  },
+  {
+    "file": "speaker037_utt02_seg0013_noisy.wav",
+    "pesq_wb": 4.463083267211914,
+    "snr_db": 27.81119957885715
+  },
+  {
+    "file": "speaker037_utt02_seg0014_noisy.wav",
+    "pesq_wb": 3.9185850620269775,
+    "snr_db": 19.515750006452393
+  },
+  {
+    "file": "speaker037_utt02_seg0015_noisy.wav",
+    "pesq_wb": 4.094383716583252,
+    "snr_db": 21.98279631502999
+  },
+  {
+    "file": "speaker037_utt02_seg0016_noisy.wav",
+    "pesq_wb": 4.020856857299805,
+    "snr_db": 20.43940936151591
+  },
+  {
+    "file": "speaker037_utt02_seg0017_noisy.wav",
+    "pesq_wb": 4.130215644836426,
+    "snr_db": 20.776949779725726
+  },
+  {
+    "file": "speaker037_utt02_seg0018_noisy.wav",
+    "pesq_wb": 4.1090922355651855,
+    "snr_db": 21.990906246178653
+  },
+  {
+    "file": "speaker007_utt01_seg0001_noisy.wav",
+    "pesq_wb": 4.478699207305908,
+    "snr_db": 29.675185231277442
+  },
+  {
+    "file": "speaker007_utt01_seg0002_noisy.wav",
+    "pesq_wb": 3.96612811088562,
+    "snr_db": 21.1603481057517
+  },
+  {
+    "file": "speaker007_utt01_seg0003_noisy.wav",
+    "pesq_wb": 4.395198345184326,
+    "snr_db": 30.316325887265513
+  },
+  {
+    "file": "speaker007_utt01_seg0004_noisy.wav",
+    "pesq_wb": 3.6492531299591064,
+    "snr_db": 19.059221067894793
+  },
+  {
+    "file": "speaker007_utt01_seg0005_noisy.wav",
+    "pesq_wb": 4.379520416259766,
+    "snr_db": 27.44583119564563
+  },
+  {
+    "file": "speaker007_utt01_seg0006_noisy.wav",
+    "pesq_wb": 3.6460206508636475,
+    "snr_db": 17.663596240528744
+  },
+  {
+    "file": "speaker007_utt01_seg0007_noisy.wav",
+    "pesq_wb": 3.836317300796509,
+    "snr_db": 20.02656210765792
+  },
+  {
+    "file": "speaker007_utt01_seg0008_noisy.wav",
+    "pesq_wb": 2.6614830493927,
+    "snr_db": 14.092555394672871
+  },
+  {
+    "file": "speaker007_utt01_seg0009_noisy.wav",
+    "pesq_wb": 3.272160291671753,
+    "snr_db": 18.802183170939305
+  },
+  {
+    "file": "speaker007_utt01_seg0010_noisy.wav",
+    "pesq_wb": 3.7642202377319336,
+    "snr_db": 23.21748678121059
+  },
+  {
+    "file": "speaker007_utt01_seg0011_noisy.wav",
+    "pesq_wb": 3.816735029220581,
+    "snr_db": 18.67989660842749
+  },
+  {
+    "file": "speaker007_utt01_seg0012_noisy.wav",
+    "pesq_wb": 4.055017948150635,
+    "snr_db": 22.379847664748
+  },
+  {
+    "file": "speaker007_utt01_seg0013_noisy.wav",
+    "pesq_wb": 2.2635347843170166,
+    "snr_db": 13.399186021125614
+  },
+  {
+    "file": "speaker007_utt01_seg0014_noisy.wav",
+    "pesq_wb": 3.2189576625823975,
+    "snr_db": 16.925346202104258
+  },
+  {
+    "file": "speaker007_utt01_seg0015_noisy.wav",
+    "pesq_wb": 4.227793216705322,
+    "snr_db": 26.109589336782705
+  },
+  {
+    "file": "speaker007_utt01_seg0016_noisy.wav",
+    "pesq_wb": 3.4871206283569336,
+    "snr_db": 19.28597470769866
+  },
+  {
+    "file": "speaker007_utt01_seg0017_noisy.wav",
+    "pesq_wb": 4.041591644287109,
+    "snr_db": 18.23147335468778
+  },
+  {
+    "file": "speaker007_utt02_seg0001_noisy.wav",
+    "pesq_wb": 3.122889518737793,
+    "snr_db": 21.882787616834687
+  },
+  {
+    "file": "speaker007_utt02_seg0002_noisy.wav",
+    "pesq_wb": 3.4914841651916504,
+    "snr_db": 30.154196455473027
+  },
+  {
+    "file": "speaker007_utt02_seg0003_noisy.wav",
+    "pesq_wb": 2.8615808486938477,
+    "snr_db": 22.72026291805169
+  },
+  {
+    "file": "speaker007_utt02_seg0004_noisy.wav",
+    "pesq_wb": 2.3544442653656006,
+    "snr_db": 20.31260646614455
+  },
+  {
+    "file": "speaker007_utt02_seg0005_noisy.wav",
+    "pesq_wb": 3.603372573852539,
+    "snr_db": 26.19398765763103
+  },
+  {
+    "file": "speaker007_utt02_seg0006_noisy.wav",
+    "pesq_wb": 4.011323928833008,
+    "snr_db": 31.50820339441891
+  },
+  {
+    "file": "speaker007_utt02_seg0007_noisy.wav",
+    "pesq_wb": 3.6845574378967285,
+    "snr_db": 27.412206722679002
+  },
+  {
+    "file": "speaker007_utt02_seg0008_noisy.wav",
+    "pesq_wb": 4.267491817474365,
+    "snr_db": 28.238720642164914
+  },
+  {
+    "file": "speaker007_utt02_seg0009_noisy.wav",
+    "pesq_wb": 3.467973232269287,
+    "snr_db": 21.367229675682875
+  },
+  {
+    "file": "speaker007_utt02_seg0010_noisy.wav",
+    "pesq_wb": 3.7101032733917236,
+    "snr_db": 28.92938867267897
+  },
+  {
+    "file": "speaker007_utt02_seg0011_noisy.wav",
+    "pesq_wb": 3.2776150703430176,
+    "snr_db": 23.479783073661263
+  },
+  {
+    "file": "speaker007_utt02_seg0012_noisy.wav",
+    "pesq_wb": 4.111658096313477,
+    "snr_db": 31.3982816694432
+  },
+  {
+    "file": "speaker007_utt02_seg0013_noisy.wav",
+    "pesq_wb": 2.691453456878662,
+    "snr_db": 18.033787491162688
+  },
+  {
+    "file": "speaker007_utt02_seg0014_noisy.wav",
+    "pesq_wb": 3.5072085857391357,
+    "snr_db": 24.100484025701014
+  },
+  {
+    "file": "speaker040_utt01_seg0001_noisy.wav",
+    "pesq_wb": 3.8500163555145264,
+    "snr_db": 24.135412824560056
+  },
+  {
+    "file": "speaker040_utt01_seg0002_noisy.wav",
+    "pesq_wb": 2.641037940979004,
+    "snr_db": 16.69314931223386
+  },
+  {
+    "file": "speaker040_utt01_seg0003_noisy.wav",
+    "pesq_wb": 4.353051662445068,
+    "snr_db": 27.185570112467232
+  },
+  {
+    "file": "speaker040_utt01_seg0004_noisy.wav",
+    "pesq_wb": 3.4169461727142334,
+    "snr_db": 20.034079244506522
+  },
+  {
+    "file": "speaker040_utt01_seg0005_noisy.wav",
+    "pesq_wb": 4.333316802978516,
+    "snr_db": 25.624356427617407
+  },
+  {
+    "file": "speaker040_utt01_seg0006_noisy.wav",
+    "pesq_wb": 3.442565679550171,
+    "snr_db": 20.62064416599982
+  },
+  {
+    "file": "speaker040_utt01_seg0007_noisy.wav",
+    "pesq_wb": 3.714374303817749,
+    "snr_db": 22.11903431717795
+  },
+  {
+    "file": "speaker040_utt01_seg0008_noisy.wav",
+    "pesq_wb": 2.9034247398376465,
+    "snr_db": 17.140521176270006
+  },
+  {
+    "file": "speaker040_utt01_seg0009_noisy.wav",
+    "pesq_wb": 4.430971622467041,
+    "snr_db": 27.220878044790634
+  },
+  {
+    "file": "speaker040_utt01_seg0010_noisy.wav",
+    "pesq_wb": 3.8445208072662354,
+    "snr_db": 21.770405827146636
+  },
+  {
+    "file": "speaker040_utt01_seg0011_noisy.wav",
+    "pesq_wb": 3.761157274246216,
+    "snr_db": 17.639310473080187
+  },
+  {
+    "file": "speaker040_utt01_seg0012_noisy.wav",
+    "pesq_wb": 3.5481479167938232,
+    "snr_db": 19.847578341864384
+  },
+  {
+    "file": "speaker040_utt01_seg0013_noisy.wav",
+    "pesq_wb": 3.1140565872192383,
+    "snr_db": 19.286968324372243
+  },
+  {
+    "file": "speaker040_utt01_seg0014_noisy.wav",
+    "pesq_wb": 3.6821556091308594,
+    "snr_db": 20.69888108938413
+  },
+  {
+    "file": "speaker040_utt01_seg0015_noisy.wav",
+    "pesq_wb": 3.5535874366760254,
+    "snr_db": 18.37235442051796
+  },
+  {
+    "file": "speaker040_utt01_seg0016_noisy.wav",
+    "pesq_wb": 3.7161667346954346,
+    "snr_db": 18.74548616166726
+  },
+  {
+    "file": "speaker040_utt01_seg0017_noisy.wav",
+    "pesq_wb": 4.123663902282715,
+    "snr_db": 23.856491652086728
+  },
+  {
+    "file": "speaker040_utt01_seg0018_noisy.wav",
+    "pesq_wb": 2.532716751098633,
+    "snr_db": 13.92869447461577
+  },
+  {
+    "file": "speaker040_utt01_seg0019_noisy.wav",
+    "pesq_wb": 3.278510332107544,
+    "snr_db": 18.658246090580526
+  },
+  {
+    "file": "speaker040_utt02_seg0001_noisy.wav",
+    "pesq_wb": 4.083592414855957,
+    "snr_db": 25.92174103050747
+  },
+  {
+    "file": "speaker040_utt02_seg0002_noisy.wav",
+    "pesq_wb": 2.69311261177063,
+    "snr_db": 14.11000294779906
+  },
+  {
+    "file": "speaker040_utt02_seg0003_noisy.wav",
+    "pesq_wb": 3.5794119834899902,
+    "snr_db": 19.12641649495256
+  },
+  {
+    "file": "speaker040_utt02_seg0004_noisy.wav",
+    "pesq_wb": 4.459424018859863,
+    "snr_db": 30.635195865369656
+  },
+  {
+    "file": "speaker040_utt02_seg0005_noisy.wav",
+    "pesq_wb": 3.96122145652771,
+    "snr_db": 20.34400607612209
+  },
+  {
+    "file": "speaker040_utt02_seg0006_noisy.wav",
+    "pesq_wb": 3.9207446575164795,
+    "snr_db": 23.11805542577502
+  },
+  {
+    "file": "speaker040_utt02_seg0007_noisy.wav",
+    "pesq_wb": 3.442734479904175,
+    "snr_db": 18.696871793291724
+  },
+  {
+    "file": "speaker040_utt02_seg0008_noisy.wav",
+    "pesq_wb": 3.457186460494995,
+    "snr_db": 18.883019192738256
+  },
+  {
+    "file": "speaker040_utt02_seg0009_noisy.wav",
+    "pesq_wb": 3.917876720428467,
+    "snr_db": 18.963135583927652
+  },
+  {
+    "file": "speaker040_utt02_seg0010_noisy.wav",
+    "pesq_wb": 4.243804931640625,
+    "snr_db": 24.617466083975252
+  },
+  {
+    "file": "speaker040_utt02_seg0011_noisy.wav",
+    "pesq_wb": 4.428900241851807,
+    "snr_db": 24.02326518573701
+  },
+  {
+    "file": "speaker040_utt02_seg0012_noisy.wav",
+    "pesq_wb": 4.054846286773682,
+    "snr_db": 25.399907640752993
+  },
+  {
+    "file": "speaker040_utt02_seg0013_noisy.wav",
+    "pesq_wb": 2.515613555908203,
+    "snr_db": 14.755133494351343
+  },
+  {
+    "file": "speaker040_utt02_seg0014_noisy.wav",
+    "pesq_wb": 4.459835052490234,
+    "snr_db": 30.312626875645403
+  },
+  {
+    "file": "speaker040_utt02_seg0015_noisy.wav",
+    "pesq_wb": 4.216882705688477,
+    "snr_db": 24.1939250458555
+  }
+]

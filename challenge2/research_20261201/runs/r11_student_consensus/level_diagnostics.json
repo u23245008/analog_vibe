@@ -1,0 +1,387 @@
+[
+  {
+    "file": "speaker007_utt01_seg0001_noisy.wav",
+    "native_rms": 0.09608832032014097,
+    "Noisy_derived_output_level_gain": 0.9955858654652676,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt01_seg0003_noisy.wav",
+    "native_rms": 0.10100917501490883,
+    "Noisy_derived_output_level_gain": 0.9908002205179832,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt01_seg0010_noisy.wav",
+    "native_rms": 0.13093744239946517,
+    "Noisy_derived_output_level_gain": 0.9528392649757056,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt01_seg0017_noisy.wav",
+    "native_rms": 0.12050095982214791,
+    "Noisy_derived_output_level_gain": 0.9220797421376269,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt02_seg0002_noisy.wav",
+    "native_rms": 0.18359449449386614,
+    "Noisy_derived_output_level_gain": 0.9826635896198632,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt02_seg0006_noisy.wav",
+    "native_rms": 0.15131086112623457,
+    "Noisy_derived_output_level_gain": 0.9810845131140996,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt02_seg0007_noisy.wav",
+    "native_rms": 0.174634889766938,
+    "Noisy_derived_output_level_gain": 0.9815083578161243,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt02_seg0009_noisy.wav",
+    "native_rms": 0.11496647657732674,
+    "Noisy_derived_output_level_gain": 0.8918703834686653,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt02_seg0010_noisy.wav",
+    "native_rms": 0.14561020237485053,
+    "Noisy_derived_output_level_gain": 0.9932511528318636,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt02_seg0011_noisy.wav",
+    "native_rms": 0.12437641619318214,
+    "Noisy_derived_output_level_gain": 0.9460804535350904,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker007_utt02_seg0012_noisy.wav",
+    "native_rms": 0.14179332826328042,
+    "Noisy_derived_output_level_gain": 0.9723044654069769,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt01_seg0003_noisy.wav",
+    "native_rms": 0.07737757646728505,
+    "Noisy_derived_output_level_gain": 0.9995828356777283,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt01_seg0007_noisy.wav",
+    "native_rms": 0.09291502389264393,
+    "Noisy_derived_output_level_gain": 1.000488710191469,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt01_seg0012_noisy.wav",
+    "native_rms": 0.08412981580920943,
+    "Noisy_derived_output_level_gain": 1.0063085249740822,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt01_seg0013_noisy.wav",
+    "native_rms": 0.08793644333801896,
+    "Noisy_derived_output_level_gain": 0.9951216377403844,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt01_seg0016_noisy.wav",
+    "native_rms": 0.07179449126554359,
+    "Noisy_derived_output_level_gain": 0.9869751397148151,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt01_seg0018_noisy.wav",
+    "native_rms": 0.06865243955761192,
+    "Noisy_derived_output_level_gain": 1.0086706187265198,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt02_seg0001_noisy.wav",
+    "native_rms": 0.0966026891005889,
+    "Noisy_derived_output_level_gain": 0.9988481870953286,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt02_seg0003_noisy.wav",
+    "native_rms": 0.09613710919703079,
+    "Noisy_derived_output_level_gain": 0.9939771872658827,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt02_seg0005_noisy.wav",
+    "native_rms": 0.09140357250393126,
+    "Noisy_derived_output_level_gain": 0.994758384802602,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt02_seg0007_noisy.wav",
+    "native_rms": 0.09488650823239826,
+    "Noisy_derived_output_level_gain": 1.0061556765531101,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt02_seg0010_noisy.wav",
+    "native_rms": 0.10552507095145951,
+    "Noisy_derived_output_level_gain": 0.9457711593387292,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt02_seg0015_noisy.wav",
+    "native_rms": 0.09544989840964674,
+    "Noisy_derived_output_level_gain": 0.9975065089189556,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker015_utt02_seg0016_noisy.wav",
+    "native_rms": 0.10118976617302798,
+    "Noisy_derived_output_level_gain": 1.0044366927829307,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt01_seg0003_noisy.wav",
+    "native_rms": 0.0725827288610057,
+    "Noisy_derived_output_level_gain": 0.8517668099866944,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt01_seg0004_noisy.wav",
+    "native_rms": 0.0759236663126587,
+    "Noisy_derived_output_level_gain": 0.9269086452715719,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt01_seg0008_noisy.wav",
+    "native_rms": 0.06971093603804747,
+    "Noisy_derived_output_level_gain": 0.8783790160897896,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt02_seg0002_noisy.wav",
+    "native_rms": 0.0928046449420149,
+    "Noisy_derived_output_level_gain": 0.7525835099980123,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt02_seg0007_noisy.wav",
+    "native_rms": 0.1016170484433994,
+    "Noisy_derived_output_level_gain": 0.833704204030736,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt02_seg0009_noisy.wav",
+    "native_rms": 0.07881368316017844,
+    "Noisy_derived_output_level_gain": 0.8771234458917931,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt02_seg0010_noisy.wav",
+    "native_rms": 0.0725124212465116,
+    "Noisy_derived_output_level_gain": 0.8880208742189104,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker016_utt02_seg0011_noisy.wav",
+    "native_rms": 0.07135550225876501,
+    "Noisy_derived_output_level_gain": 0.8838765522360611,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt01_seg0001_noisy.wav",
+    "native_rms": 0.05922626443303945,
+    "Noisy_derived_output_level_gain": 0.9874097896690099,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt01_seg0005_noisy.wav",
+    "native_rms": 0.08433721413572529,
+    "Noisy_derived_output_level_gain": 1.0048876717596285,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt01_seg0007_noisy.wav",
+    "native_rms": 0.07173647840211175,
+    "Noisy_derived_output_level_gain": 0.9944564366620791,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt01_seg0008_noisy.wav",
+    "native_rms": 0.08338874485353774,
+    "Noisy_derived_output_level_gain": 1.0080978139996875,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt01_seg0009_noisy.wav",
+    "native_rms": 0.09766422636131247,
+    "Noisy_derived_output_level_gain": 1.0052005072448769,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt01_seg0014_noisy.wav",
+    "native_rms": 0.0809469287010526,
+    "Noisy_derived_output_level_gain": 0.9940802510762442,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt01_seg0015_noisy.wav",
+    "native_rms": 0.07321789240334538,
+    "Noisy_derived_output_level_gain": 1.0050311370831877,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt02_seg0004_noisy.wav",
+    "native_rms": 0.11350519596034575,
+    "Noisy_derived_output_level_gain": 0.9991201083076673,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt02_seg0010_noisy.wav",
+    "native_rms": 0.14090796319907023,
+    "Noisy_derived_output_level_gain": 1.00322627588082,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt02_seg0012_noisy.wav",
+    "native_rms": 0.11359404893390028,
+    "Noisy_derived_output_level_gain": 1.0151145712799006,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt02_seg0013_noisy.wav",
+    "native_rms": 0.14361850686253982,
+    "Noisy_derived_output_level_gain": 0.9981340014650659,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker037_utt02_seg0018_noisy.wav",
+    "native_rms": 0.11901661046617422,
+    "Noisy_derived_output_level_gain": 0.99015873753751,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt01_seg0001_noisy.wav",
+    "native_rms": 0.11056154127120565,
+    "Noisy_derived_output_level_gain": 0.9770054152012795,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt01_seg0003_noisy.wav",
+    "native_rms": 0.08674086705846791,
+    "Noisy_derived_output_level_gain": 0.9869581348677149,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt01_seg0009_noisy.wav",
+    "native_rms": 0.08855766599685648,
+    "Noisy_derived_output_level_gain": 0.9982734168276,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0001_noisy.wav",
+    "native_rms": 0.10296033559720785,
+    "Noisy_derived_output_level_gain": 0.9977212750097647,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0004_noisy.wav",
+    "native_rms": 0.10746591767664282,
+    "Noisy_derived_output_level_gain": 1.000196351541128,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0006_noisy.wav",
+    "native_rms": 0.09433168230957507,
+    "Noisy_derived_output_level_gain": 0.9779728123486948,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0009_noisy.wav",
+    "native_rms": 0.08883658792514468,
+    "Noisy_derived_output_level_gain": 0.9693392145410377,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0010_noisy.wav",
+    "native_rms": 0.09160319584555453,
+    "Noisy_derived_output_level_gain": 0.997280798200644,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0012_noisy.wav",
+    "native_rms": 0.09480775315778678,
+    "Noisy_derived_output_level_gain": 0.9920863566076717,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0014_noisy.wav",
+    "native_rms": 0.07666095899135543,
+    "Noisy_derived_output_level_gain": 0.9971525390945447,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  },
+  {
+    "file": "speaker040_utt02_seg0015_noisy.wav",
+    "native_rms": 0.1145761924707249,
+    "Noisy_derived_output_level_gain": 0.9855804978726549,
+    "peak_gain": 1.0,
+    "branch": "consensus"
+  }
+]

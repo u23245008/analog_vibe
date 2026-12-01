@@ -1,0 +1,11 @@
+{
+  "name": "student128_pref25",
+  "parents": [
+    "pcs_25_dpdf_mix10",
+    "noisy_student_128"
+  ],
+  "weights": [
+    0.75,
+    0.25
+  ]
+}

@@ -1,0 +1,834 @@
+{
+  "complete": true,
+  "provided_clean_used": false,
+  "candidates": [
+    "r87_voice_complex10",
+    "r87_voice_complex25",
+    "r87_voice_complex50",
+    "r87_voice_magnitude10",
+    "r87_voice_magnitude25",
+    "r87_voice_magnitude50"
+  ],
+  "diagnostics": [
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.2438821591367518,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt01_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.2921073688335583,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt01_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.1220623126331378,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.23498425180420832,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt01_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.07095267333191056,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt01_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.33406007810819704,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt01_seg0016_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "mean_voice_recovery_gate": 0.07621825283386248,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.13068405731317154,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.03887107808605508,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt02_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.12791033601057228,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.19909003144887122,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.2523685991620591,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.10623922456052536,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.1252227151240725,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.07711304953876637,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.19814676219763647,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.08521561707331216,
+      "eligible": true
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.22268029520810984,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.19107979074110218,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.13650282888319729,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.1674327050043805,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.13025453260561154,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.08010606589556243,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.003413704411760634,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.2473444332510942,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.11637291347280886,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "mean_voice_recovery_gate": 0.06670893879997651,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.08339826195654466,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.18525491650954207,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.07437998005141264,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.2937462631834397,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.09519825879755281,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.14020536707833392,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.03885501315351837,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.20138019829608098,
+      "eligible": true
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "mean_voice_recovery_gate": 0.061435664127981064,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.009217540303515494,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.19040292069133102,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.18287887399255673,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.2897241575650456,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.07512172223006328,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.1664667105816111,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt01_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.14734958802658524,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.20572949858233727,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.2416739429408418,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.1629022104492091,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "mean_voice_recovery_gate": 0.207876204103665,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt01_seg0017_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt01_seg0018_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.04193819284517713,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.07732000570741317,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt02_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt02_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.13277414416092148,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.1111553802088688,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt02_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.14729727206530638,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.01776488318998923,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.15840917211022626,
+      "eligible": true
+    },
+    {
+      "file": "speaker016_utt02_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.22433651622380812,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.18271394511637123,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.3091173495190235,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.31614263572885276,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.32688967650846085,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.30584863330516654,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.25141972200525287,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.4381343348763606,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.2127779851634543,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.13378195222086994,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.5676656962152096,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "mean_voice_recovery_gate": 0.0014843647103413983,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "mean_voice_recovery_gate": 0.3403946322206329,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt02_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.3212015916520001,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt02_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.5630555532951805,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.2661810568179244,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.2728330594414198,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt02_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.0906613964651994,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.3149961854378436,
+      "eligible": true
+    },
+    {
+      "file": "speaker037_utt02_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0016_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0017_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "mean_voice_recovery_gate": 0.18568209182478926,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.09349622450383173,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.12767983037907715,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.13198904654387944,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.04683058509008342,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.04504063855974559,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.0063010825043415845,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.16105716052646882,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.08110210007886957,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt01_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0016_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0017_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0018_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "mean_voice_recovery_gate": 0.1638684138289952,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0002_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "mean_voice_recovery_gate": 0.12724091949675917,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "mean_voice_recovery_gate": 0.09479042787175256,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0005_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "mean_voice_recovery_gate": 0.1280872483633718,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0007_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt02_seg0008_noisy.wav",
+      "mean_voice_recovery_gate": 0.1282998786438434,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "mean_voice_recovery_gate": 0.03295254076140024,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "mean_voice_recovery_gate": 0.1219559738130272,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0011_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "mean_voice_recovery_gate": 0.1194459117915176,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0013_noisy.wav",
+      "mean_voice_recovery_gate": 0.0,
+      "eligible": false
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "mean_voice_recovery_gate": 0.31253398488733425,
+      "eligible": true
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "mean_voice_recovery_gate": 0.054631160195557436,
+      "eligible": true
+    }
+  ]
+}

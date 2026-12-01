@@ -1,0 +1,8 @@
+{
+  "provided_clean_used": false,
+  "training_paths_under_train_noisy_only": true,
+  "validation_audio_read_for_training": false,
+  "train_selected": 192,
+  "validation_filename_inventory": 164,
+  "same_basename_intersection": []
+}

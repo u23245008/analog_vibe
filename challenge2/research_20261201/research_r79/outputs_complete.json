@@ -1,0 +1,1979 @@
+{
+  "complete": true,
+  "provided_clean_used": false,
+  "candidates": [
+    "r79_input_gain_step2",
+    "r79_input_gain_step6"
+  ],
+  "rows": [
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14546920359134674,
+      "relative_waveform_change": 0.004602231607178907
+    },
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.22939780354499817,
+      "relative_waveform_change": 0.0056200854201073356
+    },
+    {
+      "file": "speaker007_utt01_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1455419361591339,
+      "relative_waveform_change": 0.00597358659676242
+    },
+    {
+      "file": "speaker007_utt01_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.31447359919548035,
+      "relative_waveform_change": 0.011079616241020988
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456972360610962,
+      "relative_waveform_change": 0.007249433608279236
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.33904263377189636,
+      "relative_waveform_change": 0.014313312250486735
+    },
+    {
+      "file": "speaker007_utt01_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14565220475196838,
+      "relative_waveform_change": 0.009019671235667338
+    },
+    {
+      "file": "speaker007_utt01_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.354042649269104,
+      "relative_waveform_change": 0.013435427136124996
+    },
+    {
+      "file": "speaker007_utt01_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14563025534152985,
+      "relative_waveform_change": 0.007044756711207909
+    },
+    {
+      "file": "speaker007_utt01_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.31151944398880005,
+      "relative_waveform_change": 0.01168095158528944
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14558236300945282,
+      "relative_waveform_change": 0.008995764803590245
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.25612887740135193,
+      "relative_waveform_change": 0.015121587554697325
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574657380580902,
+      "relative_waveform_change": 0.007637623942188847
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32159024477005005,
+      "relative_waveform_change": 0.013758101188260013
+    },
+    {
+      "file": "speaker007_utt01_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14565660059452057,
+      "relative_waveform_change": 0.009502795363547745
+    },
+    {
+      "file": "speaker007_utt01_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.27124547958374023,
+      "relative_waveform_change": 0.014399968163935089
+    },
+    {
+      "file": "speaker007_utt01_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569708704948425,
+      "relative_waveform_change": 0.00880689262299831
+    },
+    {
+      "file": "speaker007_utt01_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3302013576030731,
+      "relative_waveform_change": 0.017132142878699522
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456121951341629,
+      "relative_waveform_change": 0.004522045577305133
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2884230613708496,
+      "relative_waveform_change": 0.00837028427177311
+    },
+    {
+      "file": "speaker007_utt01_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14566729962825775,
+      "relative_waveform_change": 0.004720420494059032
+    },
+    {
+      "file": "speaker007_utt01_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3542531430721283,
+      "relative_waveform_change": 0.010759234498103083
+    },
+    {
+      "file": "speaker007_utt01_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1454155296087265,
+      "relative_waveform_change": 0.008862676602741421
+    },
+    {
+      "file": "speaker007_utt01_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.25955986976623535,
+      "relative_waveform_change": 0.010284246309902087
+    },
+    {
+      "file": "speaker007_utt01_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14550091326236725,
+      "relative_waveform_change": 0.006762843461749177
+    },
+    {
+      "file": "speaker007_utt01_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.18889014422893524,
+      "relative_waveform_change": 0.0035090228078578207
+    },
+    {
+      "file": "speaker007_utt01_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457262933254242,
+      "relative_waveform_change": 0.004614225947734537
+    },
+    {
+      "file": "speaker007_utt01_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.35318389534950256,
+      "relative_waveform_change": 0.008361721162592426
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1454850733280182,
+      "relative_waveform_change": 0.005899490992053243
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.256889283657074,
+      "relative_waveform_change": 0.004897516389008647
+    },
+    {
+      "file": "speaker007_utt01_seg0016_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14504244923591614,
+      "relative_waveform_change": 0.005773679980958633
+    },
+    {
+      "file": "speaker007_utt01_seg0016_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32798582315444946,
+      "relative_waveform_change": 0.010933951916109705
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14486989378929138,
+      "relative_waveform_change": 0.005251332324870403
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.16125930845737457,
+      "relative_waveform_change": 0.003980558044210694
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1447082757949829,
+      "relative_waveform_change": 0.0033689366336537374
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.25550442934036255,
+      "relative_waveform_change": 0.0037273583553052254
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457141935825348,
+      "relative_waveform_change": 0.002494766783841252
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.320579469203949,
+      "relative_waveform_change": 0.0050070183775739125
+    },
+    {
+      "file": "speaker007_utt02_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14573007822036743,
+      "relative_waveform_change": 0.0027808540765050316
+    },
+    {
+      "file": "speaker007_utt02_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3349028527736664,
+      "relative_waveform_change": 0.006099879672145511
+    },
+    {
+      "file": "speaker007_utt02_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14568138122558594,
+      "relative_waveform_change": 0.0038171734330885053
+    },
+    {
+      "file": "speaker007_utt02_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.24584682285785675,
+      "relative_waveform_change": 0.004019621566325732
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14571957290172577,
+      "relative_waveform_change": 0.003729432193542397
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2855969965457916,
+      "relative_waveform_change": 0.004510798843083451
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457088738679886,
+      "relative_waveform_change": 0.003714403587401156
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.22647860646247864,
+      "relative_waveform_change": 0.004662541139434755
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1453629732131958,
+      "relative_waveform_change": 0.004632500899760944
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.20810481905937195,
+      "relative_waveform_change": 0.005458434208154179
+    },
+    {
+      "file": "speaker007_utt02_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1454247534275055,
+      "relative_waveform_change": 0.003409321238100255
+    },
+    {
+      "file": "speaker007_utt02_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28535953164100647,
+      "relative_waveform_change": 0.004155857696842987
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14564907550811768,
+      "relative_waveform_change": 0.0035044674052207947
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.21020889282226562,
+      "relative_waveform_change": 0.0036996946824716555
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.12173908948898315,
+      "relative_waveform_change": 0.004265605715404411
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.17555148899555206,
+      "relative_waveform_change": 0.0056597523407247675
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569127559661865,
+      "relative_waveform_change": 0.0030130539420049106
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3260362446308136,
+      "relative_waveform_change": 0.005973560990997353
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456582397222519,
+      "relative_waveform_change": 0.0024954500566638092
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3479160666465759,
+      "relative_waveform_change": 0.0056818308534836
+    },
+    {
+      "file": "speaker007_utt02_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569349586963654,
+      "relative_waveform_change": 0.003405785588839516
+    },
+    {
+      "file": "speaker007_utt02_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.33808189630508423,
+      "relative_waveform_change": 0.007180551534928862
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14520446956157684,
+      "relative_waveform_change": 0.0011104933010004736
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.1260320544242859,
+      "relative_waveform_change": 0.00301882386075192
+    },
+    {
+      "file": "speaker015_utt01_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14567892253398895,
+      "relative_waveform_change": 0.005455709114087459
+    },
+    {
+      "file": "speaker015_utt01_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2997761070728302,
+      "relative_waveform_change": 0.009966816855498363
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14573189616203308,
+      "relative_waveform_change": 0.007403912881271839
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32688188552856445,
+      "relative_waveform_change": 0.011452025499081973
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14566855132579803,
+      "relative_waveform_change": 0.005703633164413721
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.1494593471288681,
+      "relative_waveform_change": 0.003029323241448631
+    },
+    {
+      "file": "speaker015_utt01_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.145727276802063,
+      "relative_waveform_change": 0.004459001711866128
+    },
+    {
+      "file": "speaker015_utt01_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.19182561337947845,
+      "relative_waveform_change": 0.0026514030414907883
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457463651895523,
+      "relative_waveform_change": 0.0037873180151062184
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.22657611966133118,
+      "relative_waveform_change": 0.0040684880160805955
+    },
+    {
+      "file": "speaker015_utt01_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14546996355056763,
+      "relative_waveform_change": 0.0027506779436514877
+    },
+    {
+      "file": "speaker015_utt01_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.255591481924057,
+      "relative_waveform_change": 0.003949851457168329
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14567877352237701,
+      "relative_waveform_change": 0.005558456041719137
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.26097241044044495,
+      "relative_waveform_change": 0.004560125949997949
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14370787143707275,
+      "relative_waveform_change": 0.0015215741469011901
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.0681132823228836,
+      "relative_waveform_change": 0.0012608199414977244
+    },
+    {
+      "file": "speaker015_utt01_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14427971839904785,
+      "relative_waveform_change": 0.007208626503242088
+    },
+    {
+      "file": "speaker015_utt01_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.12216555327177048,
+      "relative_waveform_change": 0.0058595822433741345
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457429677248001,
+      "relative_waveform_change": 0.008498301996654464
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3328084349632263,
+      "relative_waveform_change": 0.016026391096363987
+    },
+    {
+      "file": "speaker015_utt01_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574626088142395,
+      "relative_waveform_change": 0.0014630082316202855
+    },
+    {
+      "file": "speaker015_utt01_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3540574312210083,
+      "relative_waveform_change": 0.003118337595756728
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14563144743442535,
+      "relative_waveform_change": 0.0039055743450163486
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3518441617488861,
+      "relative_waveform_change": 0.008150603449651286
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574727416038513,
+      "relative_waveform_change": 0.006099691550286521
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.33719271421432495,
+      "relative_waveform_change": 0.012786939683195171
+    },
+    {
+      "file": "speaker015_utt01_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456492692232132,
+      "relative_waveform_change": 0.002569930379312524
+    },
+    {
+      "file": "speaker015_utt01_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.35430797934532166,
+      "relative_waveform_change": 0.00352042313065695
+    },
+    {
+      "file": "speaker015_utt01_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14556153118610382,
+      "relative_waveform_change": 0.006773319810832423
+    },
+    {
+      "file": "speaker015_utt01_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.23735377192497253,
+      "relative_waveform_change": 0.009748214151365722
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1455782949924469,
+      "relative_waveform_change": 0.004471572508500725
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.21897530555725098,
+      "relative_waveform_change": 0.002835516559996945
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14567743241786957,
+      "relative_waveform_change": 0.008296816119793559
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.35508352518081665,
+      "relative_waveform_change": 0.009110293097112672
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14567795395851135,
+      "relative_waveform_change": 0.005528551202675834
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.21108378469944,
+      "relative_waveform_change": 0.005924814162099965
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456814855337143,
+      "relative_waveform_change": 0.004000223042440654
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.29723989963531494,
+      "relative_waveform_change": 0.007935334358070029
+    },
+    {
+      "file": "speaker015_utt02_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14552438259124756,
+      "relative_waveform_change": 0.0010621762736414656
+    },
+    {
+      "file": "speaker015_utt02_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.34880331158638,
+      "relative_waveform_change": 0.002722395535704593
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456843912601471,
+      "relative_waveform_change": 0.005064390874349282
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.31999096274375916,
+      "relative_waveform_change": 0.01067682068018434
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14566583931446075,
+      "relative_waveform_change": 0.007436279585825895
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.30573195219039917,
+      "relative_waveform_change": 0.013489946729075015
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14549104869365692,
+      "relative_waveform_change": 0.00417451832207118
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32514888048171997,
+      "relative_waveform_change": 0.0037094034535083524
+    },
+    {
+      "file": "speaker015_utt02_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456218808889389,
+      "relative_waveform_change": 0.006728866655608467
+    },
+    {
+      "file": "speaker015_utt02_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2659911513328552,
+      "relative_waveform_change": 0.00664425054242424
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14572106301784515,
+      "relative_waveform_change": 0.004724162349039826
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.12946434319019318,
+      "relative_waveform_change": 0.003968513610461293
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14558671414852142,
+      "relative_waveform_change": 0.0029766069260297053
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3535507023334503,
+      "relative_waveform_change": 0.003973684922690888
+    },
+    {
+      "file": "speaker015_utt02_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14566248655319214,
+      "relative_waveform_change": 0.0034830524068267866
+    },
+    {
+      "file": "speaker015_utt02_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.35382866859436035,
+      "relative_waveform_change": 0.007891610805135495
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457251012325287,
+      "relative_waveform_change": 0.0055075953896899996
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.31934911012649536,
+      "relative_waveform_change": 0.010616305416277854
+    },
+    {
+      "file": "speaker015_utt02_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14573216438293457,
+      "relative_waveform_change": 0.0012175486507584458
+    },
+    {
+      "file": "speaker015_utt02_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3127184212207794,
+      "relative_waveform_change": 0.00327021177845806
+    },
+    {
+      "file": "speaker015_utt02_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574012160301208,
+      "relative_waveform_change": 0.0052194768696477555
+    },
+    {
+      "file": "speaker015_utt02_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.149158775806427,
+      "relative_waveform_change": 0.005140304692205562
+    },
+    {
+      "file": "speaker015_utt02_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14567412436008453,
+      "relative_waveform_change": 0.005136536063869575
+    },
+    {
+      "file": "speaker015_utt02_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.33473607897758484,
+      "relative_waveform_change": 0.004843657751068694
+    },
+    {
+      "file": "speaker015_utt02_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14555461704730988,
+      "relative_waveform_change": 0.0062867265135237915
+    },
+    {
+      "file": "speaker015_utt02_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3529691696166992,
+      "relative_waveform_change": 0.0013785869570697377
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456020325422287,
+      "relative_waveform_change": 0.0031159674559627214
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.272789865732193,
+      "relative_waveform_change": 0.005919229926463475
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456952840089798,
+      "relative_waveform_change": 0.007007013362376886
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.26023292541503906,
+      "relative_waveform_change": 0.009808559892315641
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1449710577726364,
+      "relative_waveform_change": 0.008338962427033489
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.23548449575901031,
+      "relative_waveform_change": 0.012661205771945176
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14557546377182007,
+      "relative_waveform_change": 0.003743909023801137
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.20069622993469238,
+      "relative_waveform_change": 0.004572510468961649
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14572161436080933,
+      "relative_waveform_change": 0.008142485204266837
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28187504410743713,
+      "relative_waveform_change": 0.014117130462187493
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14545701444149017,
+      "relative_waveform_change": 0.010932576631885446
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.22199442982673645,
+      "relative_waveform_change": 0.009176585518893058
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14565134048461914,
+      "relative_waveform_change": 0.009929187591214765
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.24795855581760406,
+      "relative_waveform_change": 0.013269999362501178
+    },
+    {
+      "file": "speaker016_utt01_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14570698142051697,
+      "relative_waveform_change": 0.008048265396268904
+    },
+    {
+      "file": "speaker016_utt01_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2591420114040375,
+      "relative_waveform_change": 0.001704937303802976
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569339156150818,
+      "relative_waveform_change": 0.006002102524540097
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3444844186306,
+      "relative_waveform_change": 0.012915395533481179
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14534790813922882,
+      "relative_waveform_change": 0.01122389445657937
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28207099437713623,
+      "relative_waveform_change": 0.018487246615358464
+    },
+    {
+      "file": "speaker016_utt01_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14335346221923828,
+      "relative_waveform_change": 0.008058762360442001
+    },
+    {
+      "file": "speaker016_utt01_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3060641586780548,
+      "relative_waveform_change": 0.005679545500245601
+    },
+    {
+      "file": "speaker016_utt01_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14549094438552856,
+      "relative_waveform_change": 0.012078524729705392
+    },
+    {
+      "file": "speaker016_utt01_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.287280410528183,
+      "relative_waveform_change": 0.01678633298687533
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14555051922798157,
+      "relative_waveform_change": 0.007491476910097427
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.33512067794799805,
+      "relative_waveform_change": 0.01155063494336898
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14563989639282227,
+      "relative_waveform_change": 0.010624676904823991
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.26222971081733704,
+      "relative_waveform_change": 0.014508906911379607
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456732153892517,
+      "relative_waveform_change": 0.006210412749278995
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3163697421550751,
+      "relative_waveform_change": 0.00993026141454828
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14566382765769958,
+      "relative_waveform_change": 0.008549820184045345
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.24853743612766266,
+      "relative_waveform_change": 0.007900172526134314
+    },
+    {
+      "file": "speaker016_utt01_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14561915397644043,
+      "relative_waveform_change": 0.006827018502286159
+    },
+    {
+      "file": "speaker016_utt01_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.23849840462207794,
+      "relative_waveform_change": 0.004713241720128573
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14570432901382446,
+      "relative_waveform_change": 0.010804456219099114
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.30305853486061096,
+      "relative_waveform_change": 0.02039037418334857
+    },
+    {
+      "file": "speaker016_utt01_seg0017_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456574946641922,
+      "relative_waveform_change": 0.006278518907705049
+    },
+    {
+      "file": "speaker016_utt01_seg0017_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2745248079299927,
+      "relative_waveform_change": 0.009113493078833412
+    },
+    {
+      "file": "speaker016_utt01_seg0018_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14563937485218048,
+      "relative_waveform_change": 0.007766763011266319
+    },
+    {
+      "file": "speaker016_utt01_seg0018_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3284463584423065,
+      "relative_waveform_change": 0.009515573098541688
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456761509180069,
+      "relative_waveform_change": 0.005391004729815876
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3155592083930969,
+      "relative_waveform_change": 0.010653222091420696
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14518773555755615,
+      "relative_waveform_change": 0.005781479357697393
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.08151918649673462,
+      "relative_waveform_change": 0.003564212277698235
+    },
+    {
+      "file": "speaker016_utt02_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569781720638275,
+      "relative_waveform_change": 0.0025006651371129074
+    },
+    {
+      "file": "speaker016_utt02_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.10581203550100327,
+      "relative_waveform_change": 0.0023587019159444357
+    },
+    {
+      "file": "speaker016_utt02_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456880122423172,
+      "relative_waveform_change": 0.0018628274634591856
+    },
+    {
+      "file": "speaker016_utt02_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.14647147059440613,
+      "relative_waveform_change": 0.006436352833002078
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574766159057617,
+      "relative_waveform_change": 0.005225999473525471
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.35673147439956665,
+      "relative_waveform_change": 0.007197658976705607
+    },
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14551673829555511,
+      "relative_waveform_change": 0.006087379667199013
+    },
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3307704031467438,
+      "relative_waveform_change": 0.012260761307455173
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14549656212329865,
+      "relative_waveform_change": 0.0075590541902628506
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.34120187163352966,
+      "relative_waveform_change": 0.015313261321862056
+    },
+    {
+      "file": "speaker016_utt02_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14555221796035767,
+      "relative_waveform_change": 0.0071793612305175985
+    },
+    {
+      "file": "speaker016_utt02_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3539760112762451,
+      "relative_waveform_change": 0.011219846635208749
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14568284153938293,
+      "relative_waveform_change": 0.0054294922638881
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.33237573504447937,
+      "relative_waveform_change": 0.010735546123246715
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1455947309732437,
+      "relative_waveform_change": 0.009722784806990415
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28600218892097473,
+      "relative_waveform_change": 0.017305228266785436
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14572183787822723,
+      "relative_waveform_change": 0.010040588680887233
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3544062077999115,
+      "relative_waveform_change": 0.020958364044911273
+    },
+    {
+      "file": "speaker016_utt02_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.145734503865242,
+      "relative_waveform_change": 0.006181828176943397
+    },
+    {
+      "file": "speaker016_utt02_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.33770838379859924,
+      "relative_waveform_change": 0.006310366399564261
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14573876559734344,
+      "relative_waveform_change": 0.00766257735968588
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2020183950662613,
+      "relative_waveform_change": 0.008260199176602636
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14551718533039093,
+      "relative_waveform_change": 0.006138833066924415
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3012548089027405,
+      "relative_waveform_change": 0.010102953598861066
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14428457617759705,
+      "relative_waveform_change": 0.007857209699577969
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32070663571357727,
+      "relative_waveform_change": 0.014141290042728367
+    },
+    {
+      "file": "speaker037_utt01_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14572997391223907,
+      "relative_waveform_change": 0.004627879590971648
+    },
+    {
+      "file": "speaker037_utt01_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32051846385002136,
+      "relative_waveform_change": 0.005319527451865895
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14562182128429413,
+      "relative_waveform_change": 0.006801168767798271
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.31970667839050293,
+      "relative_waveform_change": 0.007719447308566511
+    },
+    {
+      "file": "speaker037_utt01_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14572195708751678,
+      "relative_waveform_change": 0.0034084650273826173
+    },
+    {
+      "file": "speaker037_utt01_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.250165194272995,
+      "relative_waveform_change": 0.004278912376089838
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14573179185390472,
+      "relative_waveform_change": 0.005092829127424249
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32012316584587097,
+      "relative_waveform_change": 0.008280162794967861
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14560948312282562,
+      "relative_waveform_change": 0.00742590375663254
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.24163854122161865,
+      "relative_waveform_change": 0.006905527990860758
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.11548501998186111,
+      "relative_waveform_change": 0.004222801909987699
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.09125101566314697,
+      "relative_waveform_change": 0.00237887684069403
+    },
+    {
+      "file": "speaker037_utt01_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.13887761533260345,
+      "relative_waveform_change": 0.005474107706070186
+    },
+    {
+      "file": "speaker037_utt01_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.1901739239692688,
+      "relative_waveform_change": 0.006887895432279355
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1455526500940323,
+      "relative_waveform_change": 0.006907934996660792
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28092333674430847,
+      "relative_waveform_change": 0.013661137913091268
+    },
+    {
+      "file": "speaker037_utt01_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457178294658661,
+      "relative_waveform_change": 0.0038888058304836345
+    },
+    {
+      "file": "speaker037_utt01_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.355792373418808,
+      "relative_waveform_change": 0.005422801637761981
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14570899307727814,
+      "relative_waveform_change": 0.0069318869980221015
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.27938932180404663,
+      "relative_waveform_change": 0.010070648168898305
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14560596644878387,
+      "relative_waveform_change": 0.006705109362418482
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.1960456222295761,
+      "relative_waveform_change": 0.0067816160499110135
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574569463729858,
+      "relative_waveform_change": 0.008463893514077019
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.34264835715293884,
+      "relative_waveform_change": 0.013959237647059513
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14553654193878174,
+      "relative_waveform_change": 0.004561395866041616
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2930071949958801,
+      "relative_waveform_change": 0.008146727448951199
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456688642501831,
+      "relative_waveform_change": 0.005210818816751623
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2848595678806305,
+      "relative_waveform_change": 0.00910247217704743
+    },
+    {
+      "file": "speaker037_utt02_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456412374973297,
+      "relative_waveform_change": 0.004821659520160273
+    },
+    {
+      "file": "speaker037_utt02_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3538658320903778,
+      "relative_waveform_change": 0.006613634377411926
+    },
+    {
+      "file": "speaker037_utt02_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1455509066581726,
+      "relative_waveform_change": 0.00801053907620749
+    },
+    {
+      "file": "speaker037_utt02_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3125687539577484,
+      "relative_waveform_change": 0.010803043613535006
+    },
+    {
+      "file": "speaker037_utt02_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14561010897159576,
+      "relative_waveform_change": 0.004570841008516267
+    },
+    {
+      "file": "speaker037_utt02_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.31410664319992065,
+      "relative_waveform_change": 0.003650164487446214
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456882357597351,
+      "relative_waveform_change": 0.005801141856786952
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2748481035232544,
+      "relative_waveform_change": 0.0037265010298572774
+    },
+    {
+      "file": "speaker037_utt02_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457313895225525,
+      "relative_waveform_change": 0.006234055823944224
+    },
+    {
+      "file": "speaker037_utt02_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3187011778354645,
+      "relative_waveform_change": 0.007317440844525099
+    },
+    {
+      "file": "speaker037_utt02_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14562273025512695,
+      "relative_waveform_change": 0.006343097204329827
+    },
+    {
+      "file": "speaker037_utt02_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32682251930236816,
+      "relative_waveform_change": 0.004084160676580845
+    },
+    {
+      "file": "speaker037_utt02_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569488167762756,
+      "relative_waveform_change": 0.0059303645473939
+    },
+    {
+      "file": "speaker037_utt02_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2791997194290161,
+      "relative_waveform_change": 0.009045261639002886
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456839144229889,
+      "relative_waveform_change": 0.004924806101938725
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.35411757230758667,
+      "relative_waveform_change": 0.005488416418938649
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14543557167053223,
+      "relative_waveform_change": 0.0046785655929474914
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.24253590404987335,
+      "relative_waveform_change": 0.0020485292706341036
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14571426808834076,
+      "relative_waveform_change": 0.007455938884179148
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32191571593284607,
+      "relative_waveform_change": 0.01158579630752849
+    },
+    {
+      "file": "speaker037_utt02_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14532704651355743,
+      "relative_waveform_change": 0.003716342637678934
+    },
+    {
+      "file": "speaker037_utt02_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.27953866124153137,
+      "relative_waveform_change": 0.007785930484428889
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14567162096500397,
+      "relative_waveform_change": 0.0037826390133154117
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3384281098842621,
+      "relative_waveform_change": 0.008658873164304422
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14553524553775787,
+      "relative_waveform_change": 0.00546527849871196
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2945077121257782,
+      "relative_waveform_change": 0.007496323556468604
+    },
+    {
+      "file": "speaker037_utt02_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574426412582397,
+      "relative_waveform_change": 0.003507756366767675
+    },
+    {
+      "file": "speaker037_utt02_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.34696000814437866,
+      "relative_waveform_change": 0.00564830877588492
+    },
+    {
+      "file": "speaker037_utt02_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.12268443405628204,
+      "relative_waveform_change": 0.00495072497186122
+    },
+    {
+      "file": "speaker037_utt02_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2276591956615448,
+      "relative_waveform_change": 0.006111588259215382
+    },
+    {
+      "file": "speaker037_utt02_seg0016_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14570719003677368,
+      "relative_waveform_change": 0.004186680832542019
+    },
+    {
+      "file": "speaker037_utt02_seg0016_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3558472692966461,
+      "relative_waveform_change": 0.006119295783256235
+    },
+    {
+      "file": "speaker037_utt02_seg0017_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14566753804683685,
+      "relative_waveform_change": 0.008090087524076616
+    },
+    {
+      "file": "speaker037_utt02_seg0017_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28621479868888855,
+      "relative_waveform_change": 0.012571925023399797
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14570535719394684,
+      "relative_waveform_change": 0.006681642645993437
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28310462832450867,
+      "relative_waveform_change": 0.011376288157387181
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14554353058338165,
+      "relative_waveform_change": 0.007365824963510357
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.318975031375885,
+      "relative_waveform_change": 0.01130447544529883
+    },
+    {
+      "file": "speaker040_utt01_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14571870863437653,
+      "relative_waveform_change": 0.002566666043588867
+    },
+    {
+      "file": "speaker040_utt01_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32042640447616577,
+      "relative_waveform_change": 0.004848361132736476
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14571839570999146,
+      "relative_waveform_change": 0.006130860746381853
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.26901179552078247,
+      "relative_waveform_change": 0.005489089934316132
+    },
+    {
+      "file": "speaker040_utt01_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14554232358932495,
+      "relative_waveform_change": 0.007790827721204682
+    },
+    {
+      "file": "speaker040_utt01_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2874460518360138,
+      "relative_waveform_change": 0.014335409638055182
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14554771780967712,
+      "relative_waveform_change": 0.007016343103962886
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.29285532236099243,
+      "relative_waveform_change": 0.010653694455504134
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14566797018051147,
+      "relative_waveform_change": 0.003558673797694421
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.1966167688369751,
+      "relative_waveform_change": 0.003941843549790164
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574266970157623,
+      "relative_waveform_change": 0.004225016723069527
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3517751693725586,
+      "relative_waveform_change": 0.0032106534672071887
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14567352831363678,
+      "relative_waveform_change": 0.008201562871281732
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32812902331352234,
+      "relative_waveform_change": 0.014675187845207209
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14560773968696594,
+      "relative_waveform_change": 0.0020392985371118734
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.353954017162323,
+      "relative_waveform_change": 0.004817095850290065
+    },
+    {
+      "file": "speaker040_utt01_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14564193785190582,
+      "relative_waveform_change": 0.00585406226638967
+    },
+    {
+      "file": "speaker040_utt01_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3180581331253052,
+      "relative_waveform_change": 0.009391555388118152
+    },
+    {
+      "file": "speaker040_utt01_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14551284909248352,
+      "relative_waveform_change": 0.0011010606992112163
+    },
+    {
+      "file": "speaker040_utt01_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3194754123687744,
+      "relative_waveform_change": 0.002532678120717429
+    },
+    {
+      "file": "speaker040_utt01_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14564017951488495,
+      "relative_waveform_change": 0.002674148450637085
+    },
+    {
+      "file": "speaker040_utt01_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.35468214750289917,
+      "relative_waveform_change": 0.008086366945512713
+    },
+    {
+      "file": "speaker040_utt01_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1456294059753418,
+      "relative_waveform_change": 0.0020915358060911043
+    },
+    {
+      "file": "speaker040_utt01_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3480278253555298,
+      "relative_waveform_change": 0.004462249999586991
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14565131068229675,
+      "relative_waveform_change": 0.006312149881830407
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.30712610483169556,
+      "relative_waveform_change": 0.011730624201787875
+    },
+    {
+      "file": "speaker040_utt01_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457388997077942,
+      "relative_waveform_change": 0.008354493226486926
+    },
+    {
+      "file": "speaker040_utt01_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.30564066767692566,
+      "relative_waveform_change": 0.01412723367025691
+    },
+    {
+      "file": "speaker040_utt01_seg0016_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14559616148471832,
+      "relative_waveform_change": 0.0037663937424206855
+    },
+    {
+      "file": "speaker040_utt01_seg0016_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.17060770094394684,
+      "relative_waveform_change": 0.0009117132269395819
+    },
+    {
+      "file": "speaker040_utt01_seg0017_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1455671787261963,
+      "relative_waveform_change": 0.008864527347730456
+    },
+    {
+      "file": "speaker040_utt01_seg0017_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.24111402034759521,
+      "relative_waveform_change": 0.012743217344887108
+    },
+    {
+      "file": "speaker040_utt01_seg0018_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14539726078510284,
+      "relative_waveform_change": 0.008480054801951586
+    },
+    {
+      "file": "speaker040_utt01_seg0018_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.25811004638671875,
+      "relative_waveform_change": 0.012857065155428705
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14555439352989197,
+      "relative_waveform_change": 0.004501150591801465
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.2914729416370392,
+      "relative_waveform_change": 0.00663196329560789
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14554280042648315,
+      "relative_waveform_change": 0.0034259425156721044
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.30276939272880554,
+      "relative_waveform_change": 0.009711937816495018
+    },
+    {
+      "file": "speaker040_utt02_seg0002_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1454250067472458,
+      "relative_waveform_change": 0.007463870648956919
+    },
+    {
+      "file": "speaker040_utt02_seg0002_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.24998636543750763,
+      "relative_waveform_change": 0.009096784775720321
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14515447616577148,
+      "relative_waveform_change": 0.0035920314117720118
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.18923726677894592,
+      "relative_waveform_change": 0.003671550263635498
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569668471813202,
+      "relative_waveform_change": 0.003656233558298722
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3536947965621948,
+      "relative_waveform_change": 0.007674688430531379
+    },
+    {
+      "file": "speaker040_utt02_seg0005_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14565756916999817,
+      "relative_waveform_change": 0.0028793847780015204
+    },
+    {
+      "file": "speaker040_utt02_seg0005_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3386074900627136,
+      "relative_waveform_change": 0.0071234190439149955
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14538691937923431,
+      "relative_waveform_change": 0.0036256546602465253
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.31848281621932983,
+      "relative_waveform_change": 0.011128282318844648
+    },
+    {
+      "file": "speaker040_utt02_seg0007_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14571180939674377,
+      "relative_waveform_change": 0.002576508801143063
+    },
+    {
+      "file": "speaker040_utt02_seg0007_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.34835925698280334,
+      "relative_waveform_change": 0.004573870700006954
+    },
+    {
+      "file": "speaker040_utt02_seg0008_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14570492506027222,
+      "relative_waveform_change": 0.0040551905215938065
+    },
+    {
+      "file": "speaker040_utt02_seg0008_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3535931706428528,
+      "relative_waveform_change": 0.003345541204786854
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14552070200443268,
+      "relative_waveform_change": 0.003943161025423658
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3364950716495514,
+      "relative_waveform_change": 0.00942792792650485
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14558108150959015,
+      "relative_waveform_change": 0.0025733833246090122
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.28494057059288025,
+      "relative_waveform_change": 0.00434278232389073
+    },
+    {
+      "file": "speaker040_utt02_seg0011_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14569632709026337,
+      "relative_waveform_change": 0.0032291274818407817
+    },
+    {
+      "file": "speaker040_utt02_seg0011_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.3356283903121948,
+      "relative_waveform_change": 0.008756590188794383
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14543001353740692,
+      "relative_waveform_change": 0.003140418056688886
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.34666335582733154,
+      "relative_waveform_change": 0.007017152287280169
+    },
+    {
+      "file": "speaker040_utt02_seg0013_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.1457153558731079,
+      "relative_waveform_change": 0.0032472160955838315
+    },
+    {
+      "file": "speaker040_utt02_seg0013_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.14889705181121826,
+      "relative_waveform_change": 0.001663595844844022
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14572811126708984,
+      "relative_waveform_change": 0.0024832681690402625
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32125401496887207,
+      "relative_waveform_change": 0.005457806613631632
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "step": 2,
+      "maximum_band_change_db": 0.14574064314365387,
+      "relative_waveform_change": 0.0024664571994563547
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "step": 6,
+      "maximum_band_change_db": 0.32361096143722534,
+      "relative_waveform_change": 0.004656897703881491
+    }
+  ],
+  "seconds": 290.18437695503235
+}

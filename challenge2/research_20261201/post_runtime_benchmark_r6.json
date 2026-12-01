@@ -1,0 +1,21 @@
+{
+  "provided_clean_used": false,
+  "example_kind": "Two Noisy-derived model outputs",
+  "timings_under_concurrent_research_load": [
+    {
+      "threads": 1,
+      "seconds": 18.268579959869385,
+      "finite": true
+    },
+    {
+      "threads": 4,
+      "seconds": 5.547872304916382,
+      "finite": true
+    },
+    {
+      "threads": 8,
+      "seconds": 4.705146074295044,
+      "finite": true
+    }
+  ]
+}

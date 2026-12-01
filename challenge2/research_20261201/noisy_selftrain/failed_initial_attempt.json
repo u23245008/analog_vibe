@@ -1,0 +1,6 @@
+{
+  "reason": "Non-finite gradient detected before step64; no evaluation checkpoint was saved.",
+  "provided_clean_used": false,
+  "restarted_from_original_external_checkpoint": true,
+  "fix": "Keep forward atan2 identical and clamp backward squared complex norm to 1e-6."
+}
