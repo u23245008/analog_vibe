@@ -23,6 +23,7 @@ After all outputs exist, the independent `challenge2/evaluate.py --dataset DATAS
 - `bank_cold_start.json`: archive extraction and Train-Noisy provenance check.
 - `source_and_data_audit.json`: reviewed source and isolated-job data audit; this is not an OS-level file-access trace.
 - `clean_install.json`, `environment.json`: separate clean virtual environment installation and package checks.
+- `fresh_download.json`: independent GitHub clone, all 440 asset checksums, the remotely downloaded reference ZIP checksum, and five repeated entry-point/contract checks. This documentation-only follow-up does not change the validated runtime code or assets.
 - `cpu_native_smoke.json`: independent CPU native-model functional check. `cpu_full_smoke.json` records successful end-to-end enhancement of one renamed existing Noisy file in the new isolated CPU environment (about 15 minutes); CPU/CUDA full-164 metric reproduction has not been measured.
 - `portability_verification.json`: after validation, verify that the CPU/older-CUDA fallback and flat-output fixes leave all generated XPU model-stage scripts and tensor operations unchanged.
 - `history_preservation.json`: historical Git blobs retained; the previous 3.69 runner remains separately available.

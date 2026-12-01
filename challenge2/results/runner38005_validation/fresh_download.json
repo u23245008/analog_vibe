@@ -1,0 +1,18 @@
+{
+  "verified_commit": "e8fb5016816b7db7f9033ad2d4bfe6af7d1fb42e",
+  "clone_source": "https://github.com/u23245008/analog_vibe.git",
+  "branch": "challenge2/runner-3.8005-20261201",
+  "method": "New independent shallow GitHub clone; required LFS objects downloaded from remote, not copied from local cache",
+  "verified_asset_files": 440,
+  "asset_bytes": 592346322,
+  "bank_zip_bytes": 550235177,
+  "bank_zip_sha256": "26ae830770a8b2a8dfe9b4771b38de668b10e79a451ec2478542bb098943c4b2",
+  "bank_zip_entries": 3387,
+  "bank_contains_provided_clean_or_validation": false,
+  "main_help_exit_code": 0,
+  "fresh_clone_contract_tests_passed": 5,
+  "fresh_clone_contract_test_seconds": 24.968,
+  "full_164_metric_validation": "fresh_runner_summary.json",
+  "non_silent_full_cpu_validation": "cpu_full_smoke.json",
+  "scope": "Fresh clone asset hashes and entry-point/contract checks; full inference was not needlessly repeated after the same assets and DSP code were verified."
+}
