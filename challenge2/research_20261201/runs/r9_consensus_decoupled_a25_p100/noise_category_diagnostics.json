@@ -1,0 +1,208 @@
+{
+  "candidate": "r9_consensus_decoupled_a25_p100",
+  "provided_clean_audio_read": false,
+  "metadata_use": "Post-output score analysis only, never inference routing",
+  "overall": {
+    "files": 164,
+    "mean_pesq_wb": 3.6821641667587,
+    "mean_snr_db": 19.684139109297455,
+    "mean_pesq_delta": 0.0,
+    "min_pesq_wb": 1.9870260953903198,
+    "declined_over_0_05": 0
+  },
+  "category_holdout_for_r11_only": {
+    "files": 51,
+    "mean_pesq_wb": 3.9832650446424296,
+    "mean_snr_db": 21.431208948844077,
+    "mean_pesq_delta": 0.0,
+    "min_pesq_wb": 2.6372697353363037,
+    "declined_over_0_05": 0
+  },
+  "by_noise_category": {
+    "aircraft_cockpit": {
+      "files": 14,
+      "mean_pesq_wb": 3.2083905254091536,
+      "mean_snr_db": 16.21540606971045,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.3059804439544678,
+      "declined_over_0_05": 0
+    },
+    "alarm_siren": {
+      "files": 23,
+      "mean_pesq_wb": 4.277576094088347,
+      "mean_snr_db": 24.33638753079417,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 3.499424695968628,
+      "declined_over_0_05": 0
+    },
+    "animal": {
+      "files": 2,
+      "mean_pesq_wb": 4.3461174964904785,
+      "mean_snr_db": 25.608477980425356,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.113468170166016,
+      "declined_over_0_05": 0
+    },
+    "bell": {
+      "files": 3,
+      "mean_pesq_wb": 4.376097679138184,
+      "mean_snr_db": 25.05326121599239,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.2333855628967285,
+      "declined_over_0_05": 0
+    },
+    "broadband_noise": {
+      "files": 10,
+      "mean_pesq_wb": 2.919115352630615,
+      "mean_snr_db": 15.498476454988843,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.039539098739624,
+      "declined_over_0_05": 0
+    },
+    "clap": {
+      "files": 1,
+      "mean_pesq_wb": 4.185295581817627,
+      "mean_snr_db": 19.816908088520364,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.185295581817627,
+      "declined_over_0_05": 0
+    },
+    "click": {
+      "files": 1,
+      "mean_pesq_wb": 4.373253345489502,
+      "mean_snr_db": 26.822946707286576,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.373253345489502,
+      "declined_over_0_05": 0
+    },
+    "destroyer_engine": {
+      "files": 5,
+      "mean_pesq_wb": 3.2453599691390993,
+      "mean_snr_db": 18.331174789563672,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 1.9870260953903198,
+      "declined_over_0_05": 0
+    },
+    "destroyer_operations": {
+      "files": 5,
+      "mean_pesq_wb": 3.377797031402588,
+      "mean_snr_db": 16.539062584069566,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.925318717956543,
+      "declined_over_0_05": 0
+    },
+    "door_moving": {
+      "files": 1,
+      "mean_pesq_wb": 4.248019695281982,
+      "mean_snr_db": 22.934769503608713,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.248019695281982,
+      "declined_over_0_05": 0
+    },
+    "factory": {
+      "files": 5,
+      "mean_pesq_wb": 3.355166530609131,
+      "mean_snr_db": 17.828092624884555,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.5673630237579346,
+      "declined_over_0_05": 0
+    },
+    "footsteps": {
+      "files": 1,
+      "mean_pesq_wb": 3.451254367828369,
+      "mean_snr_db": 16.52722299595682,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 3.451254367828369,
+      "declined_over_0_05": 0
+    },
+    "hf_channel": {
+      "files": 4,
+      "mean_pesq_wb": 2.9050378799438477,
+      "mean_snr_db": 16.780388837760086,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.3562986850738525,
+      "declined_over_0_05": 0
+    },
+    "machine": {
+      "files": 34,
+      "mean_pesq_wb": 3.7167487495085774,
+      "mean_snr_db": 20.166203860008512,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.7188684940338135,
+      "declined_over_0_05": 0
+    },
+    "machine_gun": {
+      "files": 1,
+      "mean_pesq_wb": 4.0273261070251465,
+      "mean_snr_db": 22.057679819184063,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.0273261070251465,
+      "declined_over_0_05": 0
+    },
+    "military_vehicle": {
+      "files": 5,
+      "mean_pesq_wb": 3.565063810348511,
+      "mean_snr_db": 16.026945966950716,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 3.1087939739227295,
+      "declined_over_0_05": 0
+    },
+    "phone_dialing": {
+      "files": 4,
+      "mean_pesq_wb": 4.312864422798157,
+      "mean_snr_db": 27.172651240004335,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.19862174987793,
+      "declined_over_0_05": 0
+    },
+    "shower": {
+      "files": 1,
+      "mean_pesq_wb": 4.089969158172607,
+      "mean_snr_db": 24.49285118099953,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.089969158172607,
+      "declined_over_0_05": 0
+    },
+    "tooth_brushing": {
+      "files": 1,
+      "mean_pesq_wb": 4.080057144165039,
+      "mean_snr_db": 21.11763880363416,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 4.080057144165039,
+      "declined_over_0_05": 0
+    },
+    "traffic_vehicle": {
+      "files": 9,
+      "mean_pesq_wb": 3.6564905643463135,
+      "mean_snr_db": 18.933430490886938,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.1638741493225098,
+      "declined_over_0_05": 0
+    },
+    "vehicle_interior": {
+      "files": 3,
+      "mean_pesq_wb": 3.83491849899292,
+      "mean_snr_db": 19.713692415347982,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 3.513262987136841,
+      "declined_over_0_05": 0
+    },
+    "water": {
+      "files": 5,
+      "mean_pesq_wb": 3.533028554916382,
+      "mean_snr_db": 17.929096843603332,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.8490822315216064,
+      "declined_over_0_05": 0
+    },
+    "wind": {
+      "files": 26,
+      "mean_pesq_wb": 3.6950012353750377,
+      "mean_snr_db": 18.539914893151202,
+      "mean_pesq_delta": 0.0,
+      "min_pesq_wb": 2.6372697353363037,
+      "declined_over_0_05": 0
+    }
+  },
+  "limitation": "Categories excluded only from R11 additional learning, not necessarily public model pretraining"
+}

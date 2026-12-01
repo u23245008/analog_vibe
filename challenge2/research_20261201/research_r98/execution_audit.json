@@ -1,0 +1,14 @@
+{
+  "audit_complete": true,
+  "intended_experiment": "Second speech/noise iteration using R94 estimated speech",
+  "actual_execution": "The waveform read still used r9_gap_exact; previous-stage estimate was read only as metadata; signal algorithm duplicated R94",
+  "implementation_error": "String substitution updated a standalone metadata model name but not the composed runs/r9_gap_exact waveform path",
+  "all_164_front_audio_arrays_identical_to_R94": true,
+  "float_WAV_container_hash_difference": "SoundFile FLOAT WAV peak timestamps differ; actual sample arrays verified identical",
+  "provided_clean_used": false,
+  "affects_r99_candidate": false,
+  "count_as_independent_improvement_experiment": false,
+  "inference_stopped": true,
+  "stop_reason": "Unnecessary duplicate inference; original-observation update did not execute; excluded from independent research results",
+  "no_final_candidate_reuses_r98": true
+}

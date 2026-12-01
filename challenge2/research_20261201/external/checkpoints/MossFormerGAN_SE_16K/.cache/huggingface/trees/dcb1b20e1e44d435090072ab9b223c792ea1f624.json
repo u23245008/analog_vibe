@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "files": {
+    ".gitattributes": {
+      "size": 1519,
+      "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+    },
+    "README.md": {
+      "size": 334,
+      "blob_id": "61d840aff4be8782784060d070a0c72bab345230"
+    },
+    "last_best_checkpoint": {
+      "size": 24,
+      "blob_id": "98b04fb38c032a55f03f4a7583600e7e112b8e09"
+    },
+    "last_best_checkpoint.disc.pt": {
+      "size": 97588777,
+      "blob_id": "c505af9b4ccce467c30c1438f3bad585dfb808d4",
+      "lfs_sha256": "4a5ebead6e364896c1cd972526edef1dd48937a7b98e702e348d11b2000632f1",
+      "lfs_size": 97588777,
+      "xet_hash": "6aa67b5e121934d6bda04d457794ee1f85e8ff73c0b85b2e5d9429ba16185e09"
+    },
+    "last_best_checkpoint.pt": {
+      "size": 38845593,
+      "blob_id": "6786645d1eeeb773221b8d9997e84782c3d424f6",
+      "lfs_sha256": "04bf00db575389e1ea8b1fcca48d9efcf073e50ad170e6dd5230df3bac98be27",
+      "lfs_size": 38845593,
+      "xet_hash": "3717b31a9208926069cbcac5d122f33b3c71e9e71478328b5c1ca6d7209bab45"
+    }
+  }
+}

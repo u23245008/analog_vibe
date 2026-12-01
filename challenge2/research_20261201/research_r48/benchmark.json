@@ -1,0 +1,35 @@
+{
+  "complete": false,
+  "provided_clean_used_in_inference": false,
+  "input_files": [
+    "speaker001_utt01_seg0010_noisy.wav"
+  ],
+  "parents": [],
+  "model": "Public BSRNN-Flow EMA, CPU dynamic-int8 Linear/LSTM; small deterministic warm-start step",
+  "checkpoint_source": {
+    "repo": "lichenda/icassp_2026_urgent_baseline",
+    "revision": "d4add2435a74b3f2dd54a9bbd417a058c68983b1",
+    "file": "flow_bsrnn.ckpt",
+    "bytes": 1239788006,
+    "sha256": "f9201821243797fd5f9b852779040057b6f204267935712f96ccf0353cd9d438",
+    "seconds": 60.54718542098999
+  },
+  "fraction_of_T_rev": 0.1,
+  "actual_time": 0.1,
+  "solver": "One experimental deterministic warm-start Euler correction, not the official full stochastic sampler",
+  "maximum_change_rms_fraction": 0.1,
+  "reference_gain_or_time_fitted": false,
+  "Noisy_derived_baseline_rms_preserved": true,
+  "fixed_global_recipe": true,
+  "per_file_oracle_selection": false,
+  "seconds": 5.7140867710113525,
+  "source": "One existing Train Noisy and its public-GAP estimate, no supplied labels",
+  "diagnostics": [
+    {
+      "file": "speaker001_utt01_seg0010_noisy.wav",
+      "proposal_finite": true,
+      "raw_proposal_relative_change_rms": 1.2467283180157678,
+      "analysis_roundtrip_max_error": 1.7881393432617188e-07
+    }
+  ]
+}

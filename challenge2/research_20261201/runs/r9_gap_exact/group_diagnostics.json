@@ -1,0 +1,68 @@
+{
+  "candidate": "r9_gap_exact",
+  "provided_clean_waveforms_read_by_this_script": false,
+  "inputs": "Completed numerical scores and Noisy-derived group labels only",
+  "group_limitation": "Estimated texture clusters; not proof of unseen original noise sources or hidden-test performance",
+  "summary": {
+    "all": {
+      "files": 164,
+      "mean_pesq_wb": 3.534265548717685,
+      "mean_snr_db": 20.651695801287676,
+      "min_pesq_wb": 1.6584863662719727,
+      "lowest_10pct_mean_pesq": 2.190354781992295,
+      "below_3_pesq": 33,
+      "vs_r9_consensus_decoupled_a25_p100": {
+        "mean_pesq_delta": -0.14789861804101526,
+        "mean_snr_delta": 0.9675566919902194,
+        "improved_at_least_005_pesq": 17,
+        "declined_at_least_005_pesq": 110
+      },
+      "vs_r9_gap_exact": {
+        "mean_pesq_delta": 0.0,
+        "mean_snr_delta": 0.0,
+        "improved_at_least_005_pesq": 0,
+        "declined_at_least_005_pesq": 0
+      }
+    },
+    "withheld_texture": {
+      "files": 26,
+      "mean_pesq_wb": 3.3308879412137546,
+      "mean_snr_db": 20.09704774804633,
+      "min_pesq_wb": 1.6584863662719727,
+      "lowest_10pct_mean_pesq": 2.144597848256429,
+      "below_3_pesq": 6,
+      "vs_r9_consensus_decoupled_a25_p100": {
+        "mean_pesq_delta": -0.1702049466279837,
+        "mean_snr_delta": 1.0338255791570554,
+        "improved_at_least_005_pesq": 1,
+        "declined_at_least_005_pesq": 24
+      },
+      "vs_r9_gap_exact": {
+        "mean_pesq_delta": 0.0,
+        "mean_snr_delta": 0.0,
+        "improved_at_least_005_pesq": 0,
+        "declined_at_least_005_pesq": 0
+      }
+    },
+    "other_texture": {
+      "files": 138,
+      "mean_pesq_wb": 3.5725830689720484,
+      "mean_snr_db": 20.756194709869376,
+      "min_pesq_wb": 1.7537841796875,
+      "lowest_10pct_mean_pesq": 2.203691295215062,
+      "below_3_pesq": 27,
+      "vs_r9_consensus_decoupled_a25_p100": {
+        "mean_pesq_delta": -0.14369597642318063,
+        "mean_snr_delta": 0.9550712494805257,
+        "improved_at_least_005_pesq": 16,
+        "declined_at_least_005_pesq": 86
+      },
+      "vs_r9_gap_exact": {
+        "mean_pesq_delta": 0.0,
+        "mean_snr_delta": 0.0,
+        "improved_at_least_005_pesq": 0,
+        "declined_at_least_005_pesq": 0
+      }
+    }
+  }
+}

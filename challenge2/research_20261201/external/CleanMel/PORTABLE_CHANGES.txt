@@ -1,0 +1,1 @@
+Offline inference only: remove unused Lightning import, substitute public Mamba 1 inference equations with local portable backend; use full-sequence evaluation (inference=False) rather than autoregressive cache; weights strictly loaded unchanged.

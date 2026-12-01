@@ -1,0 +1,21 @@
+{
+  "date_kst": "2026-11-28",
+  "working_baseline": "pcs_25_new_cleanmel_L_map_basephase25",
+  "baseline_mean_pesq_wb": 3.420533301626764,
+  "baseline_mean_snr_db": 13.942629306777883,
+  "target_mean_pesq_wb": 3.6,
+  "target_achieved": false,
+  "highest_numeric_candidate": "pcs_40_r2_shared35_balanced_pre",
+  "highest_mean_pesq_wb": 3.4375091289601674,
+  "highest_mean_snr_db": 13.5877578323131,
+  "conservative_review_candidate": "r2_safe_balanced50",
+  "review_mean_pesq_wb": 3.4349211897791885,
+  "review_mean_snr_db": 14.030484490139099,
+  "new_outputs_fully_scored": 88,
+  "files_per_evaluation": 164,
+  "provided_clean_use": "Post-output numerical scoring only",
+  "provided_answer_code_opened": false,
+  "github_modified_this_round": false,
+  "details": "round_20261128b.json",
+  "human_listening_feedback": "pending"
+}

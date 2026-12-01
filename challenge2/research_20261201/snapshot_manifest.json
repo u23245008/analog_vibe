@@ -1,0 +1,44 @@
+{
+  "date_kst": "2026-12-01",
+  "candidate": "r99_native_ceiling150",
+  "human_preferred_baseline": "r73_view_delta_envelope50",
+  "completed_settings": 2110,
+  "weights": [
+    {
+      "path": "noisy_adaptation_r65/checkpoints/step0096.pt",
+      "sha256": "3c87e5b08e38e3b61bb8d75270ed3992c2be3e4475d643393a40d34ee2762136",
+      "bytes": 28705
+    },
+    {
+      "path": "noisy_adaptation_r11/checkpoints/ema_step0192.pt",
+      "sha256": "fd6880b5e3b4827d205915c0507a05c7b72b9595ee04d6f383508d1109489cca",
+      "bytes": 88488343
+    },
+    {
+      "path": "external/checkpoints/gap-urgenet/Predictor.pt",
+      "sha256": "1e58c270c12ab953e4df32a34e4b580f780d016bee9bf5580684d6c982f77866",
+      "bytes": 88469158
+    },
+    {
+      "path": "external/checkpoints/gap-urgenet/PostNet.pt",
+      "sha256": "d401c7572451341d1482bf35a1bc2c590b9fe8c21d17f0b4b1268e0d88d1c066",
+      "bytes": 19170170
+    },
+    {
+      "path": "external/checkpoints/TFGridNetUrgent25/valid.loss.ave_5best.pth",
+      "sha256": "8350b6f84bb5de01646b7cebe9d19d5b1fc4318cd85c31d242caccc2442d276e",
+      "bytes": 34192512
+    },
+    {
+      "path": "external/checkpoints/DPDFNet/onnx/dpdfnet8.onnx",
+      "sha256": "899d4f23f3ff86edbffa8c537e4bcbdc49da1b4e84e0ef390611e0604a3b26cb",
+      "bytes": 14542517
+    }
+  ],
+  "provided_original_noisy_or_clean_audio_included": false,
+  "course_answer_code_included": false,
+  "scope": "Research snapshot and exact final-stage reconstruction from saved Noisy-derived intermediate estimates; NOT a generic unseen-input submission runner",
+  "full_intermediate_caches_and_all_unselected_external_weights_included": false,
+  "human_preference_for_3_8005": "pending",
+  "reference_use": "Provided Clean only in isolated post-generation numerical scoring; no training, teacher, inference, gain or delay fitting"
+}

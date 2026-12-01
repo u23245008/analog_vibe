@@ -1,0 +1,40 @@
+{
+  "_id": "6a2253fc7dfc5547584e8dcb",
+  "id": "yongjoonlee/semambapp",
+  "private": false,
+  "tags": [
+    "arxiv:2603.11669",
+    "license:gpl-2.0",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "yongjoonlee/semambapp",
+  "author": "yongjoonlee",
+  "sha": "d4c75dbe713ac1500a3430fe3e7adbb5b0974831",
+  "lastModified": "2026-08-20T11:23:44Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "gpl-2.0"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "semambapp.pth"
+    }
+  ],
+  "spaces": [
+    "smartsoundlab/SEMambapp",
+    "yongjoonlee/SEMambapp"
+  ],
+  "createdAt": "2026-06-05T04:43:40Z",
+  "usedStorage": 21913649
+}

@@ -1,0 +1,11 @@
+{
+  "date_kst": "2026-11-28",
+  "preferred_candidate": "pcs_10_r4_loco_decoupled_a25_p50",
+  "mean_pesq_wb": 3.507823353860436,
+  "mean_snr_db": 14.495807041167895,
+  "user_feedback": "B new 3.5078 is better than A previous 3.4409",
+  "comparison_samples": "listening_20261128d/selection.json",
+  "scope": "Listening preference on two stressful clips; not a claim of every-file listening approval",
+  "provided_clean_audio_used_for_listening": false,
+  "github_modified": false
+}

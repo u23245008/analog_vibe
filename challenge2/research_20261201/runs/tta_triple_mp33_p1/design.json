@@ -1,0 +1,14 @@
+{
+  "name": "tta_triple_mp33_p1",
+  "parents": [
+    "tta_zip",
+    "tta_moss",
+    "tta_mp"
+  ],
+  "weights": [
+    0.33333333333333337,
+    0.33333333333333337,
+    0.3333333333333333
+  ],
+  "spectral_power": 1
+}

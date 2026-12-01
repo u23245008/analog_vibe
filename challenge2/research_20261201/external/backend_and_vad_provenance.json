@@ -1,0 +1,38 @@
+{
+  "date_kst": "2026-11-26",
+  "provided_clean_used_for_inference_or_training": false,
+  "backend_validation": "Small random recurrence matched sequential reference to about 1.2e-7; full checkpoint loaded strictly",
+  "external_model": "SEMamba VD (public checkpoint, no local Clean training)",
+  "local_modifications": [
+    {
+      "path": "external/SEMamba/models/portable_mamba.py",
+      "sha256": "724c32cb16ae5ea9254442c53736e357b69bec504d0203f86680097022038f96"
+    },
+    {
+      "path": "external/SEMamba/models/cpu_scan.py",
+      "sha256": "2c3935d49052dc140c577d2ea121608dcf4aa083a93e80d1225e356e8a4e7abf"
+    },
+    {
+      "path": "external/SEMamba/models/mamba_block.py",
+      "sha256": "ea60c0957b9aea70dd3ded0c9136c4a7c2a9c7bf85adbe08a0cc5d5657936b72"
+    },
+    {
+      "path": "infer_public.py",
+      "sha256": "798ca0264247c7dd9d1376f0f03878f4f57ceb920a62de8c401d55539ab6af93"
+    },
+    {
+      "path": "residual_candidates.py",
+      "sha256": "f91afd16ebf4cea9542097435cb8c0a38f03ab6b76a0cd05403d10716f80bce4"
+    },
+    {
+      "path": "evaluate_fidelity.py",
+      "sha256": "09494e2525c4d0bb2841dedddba5a0dc73e666b069805e78146fed855d300c2f"
+    }
+  ],
+  "vad_source": {
+    "repo": "https://github.com/snakers4/silero-vad",
+    "commit": "bfa5f8cef40abb5de2bd4a2f4c3f22778172dfec",
+    "purpose": "Output-only speech activity; never provided Clean"
+  },
+  "vad_checkpoint_sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+}

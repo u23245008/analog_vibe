@@ -1,0 +1,10 @@
+{
+  "baseline_preferred": "r6_band_50_25_10",
+  "baseline_numeric": "r8_gap_trainbank_wave25",
+  "target_pesq": 3.8,
+  "files": 164,
+  "provided_clean_use": "Post-output scoring only",
+  "provided_answer_code_opened": false,
+  "github_modified": false,
+  "status": "R9 exact-length predictor and new BSRNN-Flow experiments in progress"
+}

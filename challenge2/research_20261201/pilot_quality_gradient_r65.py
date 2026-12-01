@@ -1,0 +1,9 @@
+"""Check a frozen reference-free estimator's gradient on a Train-Noisy estimate."""
+import sys
+from infer_gap_r6 import R
+import torch,torchaudio,numpy as np,json,time,hashlib
+def main():
+ torch.set_num_threads(2);root=R/'research_r65';root.mkdir(exist_ok=True);m=json.loads((R/'noisy_adaptation_r60/teacher_manifest.json').read_text());assert m['complete'] and not m['provided_clean_used'];name=m['train_files'][0]
+ with np.load(R/'noisy_adaptation_r60/targets'/(R/name).with_suffix('.npz').name) as z:x=z['conditioned_target'][8192:24576].copy()
+ weights=R/'external/checkpoints/SQUIM/squim_objective_dns2020.pth';model=torchaudio.models.squim_objective_base();model.load_state_dict(torch.load(weights,map_location='cpu',weights_only=True),strict=True);model.eval().requires_grad_(False);wave=torch.from_numpy(x[None]).requires_grad_(True);started=time.time();values=model(wave);values[1].mean().backward();grad=wave.grad;passed=bool(grad is not None and torch.isfinite(grad).all() and grad.square().mean()>0);result={'complete':True,'provided_clean_used':False,'validation_audio_used':False,'input_source':'One existing Train-Noisy-derived teacher estimate','input_file':name,'differentiable_waveform_input_verified':passed,'estimated_scores_not_actual_reference_scores':{'STOI':float(values[0].detach().mean()),'PESQ':float(values[1].detach().mean()),'SI_SDR':float(values[2].detach().mean())},'waveform_gradient_rms':float(grad.square().mean().sqrt()),'checkpoint_sha256':hashlib.file_digest(weights.open('rb'),'sha256').hexdigest(),'sources':['https://docs.pytorch.org/audio/stable/tutorials/squim_tutorial.html','https://arxiv.org/abs/2111.03847'],'full_PESQNet_training_replication':False,'parameters_updated':False,'seconds':time.time()-started};(root/'gradient_pilot.json').write_text(json.dumps(result,indent=2));print(json.dumps(result),flush=True)
+if __name__=='__main__':main()

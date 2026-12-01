@@ -1,0 +1,1974 @@
+{
+  "provided_clean_used": false,
+  "seconds": 56.13784956932068,
+  "rows": [
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.4802056854972397e-15,
+      "mean_voiced_confidence": 0.04895337151288988
+    },
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 3.4139358007223564e-15,
+      "mean_voiced_confidence": 0.021551955655632643
+    },
+    {
+      "file": "speaker007_utt01_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.134781488891349e-16,
+      "mean_voiced_confidence": 0.04618672603139083
+    },
+    {
+      "file": "speaker007_utt01_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.245004513516506e-16,
+      "mean_voiced_confidence": 0.02284701866261985
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.535829210951031e-16,
+      "mean_voiced_confidence": 0.04041679410524687
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.875033200913139e-16,
+      "mean_voiced_confidence": 0.01768458201259054
+    },
+    {
+      "file": "speaker007_utt01_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.418476861114186e-16,
+      "mean_voiced_confidence": 0.04388171142287323
+    },
+    {
+      "file": "speaker007_utt01_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.28550816809042e-16,
+      "mean_voiced_confidence": 0.020948195729600095
+    },
+    {
+      "file": "speaker007_utt01_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.1710090180710444e-15,
+      "mean_voiced_confidence": 0.041165166325961206
+    },
+    {
+      "file": "speaker007_utt01_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.4155343563970746e-15,
+      "mean_voiced_confidence": 0.020922487122237793
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.881784197001252e-16,
+      "mean_voiced_confidence": 0.024141405651924287
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 9.939965517347105e-16,
+      "mean_voiced_confidence": 0.010102141413435966
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 9.846630297991004e-16,
+      "mean_voiced_confidence": 0.04840068761835793
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.6306400674181987e-15,
+      "mean_voiced_confidence": 0.022174081959240092
+    },
+    {
+      "file": "speaker007_utt01_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.0308266445866862
+    },
+    {
+      "file": "speaker007_utt01_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.367167763562643e-16,
+      "mean_voiced_confidence": 0.01591345624924983
+    },
+    {
+      "file": "speaker007_utt01_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.5354987979418553e-15,
+      "mean_voiced_confidence": 0.04089794496718466
+    },
+    {
+      "file": "speaker007_utt01_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.057256980649088e-15,
+      "mean_voiced_confidence": 0.021025795342432835
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.938893903907228e-16,
+      "mean_voiced_confidence": 0.03529056713139231
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 9.694605782913356e-16,
+      "mean_voiced_confidence": 0.020707864975347948
+    },
+    {
+      "file": "speaker007_utt01_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.978733960281817e-16,
+      "mean_voiced_confidence": 0.03550635938257966
+    },
+    {
+      "file": "speaker007_utt01_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.551121899385226e-16,
+      "mean_voiced_confidence": 0.016590263337565685
+    },
+    {
+      "file": "speaker007_utt01_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.4980018054066022e-15,
+      "mean_voiced_confidence": 0.043927135950054035
+    },
+    {
+      "file": "speaker007_utt01_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.7929047963226594e-15,
+      "mean_voiced_confidence": 0.021776165693657857
+    },
+    {
+      "file": "speaker007_utt01_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.454424009010536e-16,
+      "mean_voiced_confidence": 0.026495410581734356
+    },
+    {
+      "file": "speaker007_utt01_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.545902364027965e-16,
+      "mean_voiced_confidence": 0.014103370218981273
+    },
+    {
+      "file": "speaker007_utt01_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.497413668604471e-16,
+      "mean_voiced_confidence": 0.034053269148179736
+    },
+    {
+      "file": "speaker007_utt01_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.5391875979401896e-15,
+      "mean_voiced_confidence": 0.016205745074087567
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.887379141862766e-15,
+      "mean_voiced_confidence": 0.03915750979869045
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.1262020972758347e-15,
+      "mean_voiced_confidence": 0.01723315321358435
+    },
+    {
+      "file": "speaker007_utt01_seg0016_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 9.694605782913356e-16,
+      "mean_voiced_confidence": 0.03818292911919909
+    },
+    {
+      "file": "speaker007_utt01_seg0016_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.394717674685353e-15,
+      "mean_voiced_confidence": 0.01807049914997008
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.451856111102413e-16,
+      "mean_voiced_confidence": 0.03694855839705854
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.069846772046872e-16,
+      "mean_voiced_confidence": 0.014503461698929344
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.028663855320258e-16,
+      "mean_voiced_confidence": 0.038324659582948895
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.497413668604471e-16,
+      "mean_voiced_confidence": 0.01657679988241351
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.4702462297909733e-15,
+      "mean_voiced_confidence": 0.025516153608308095
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.3314683517128287e-15,
+      "mean_voiced_confidence": 0.013593409295634741
+    },
+    {
+      "file": "speaker007_utt02_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.031079037241464148
+    },
+    {
+      "file": "speaker007_utt02_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.661397792720613e-16,
+      "mean_voiced_confidence": 0.014396571541318171
+    },
+    {
+      "file": "speaker007_utt02_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.484587321511725e-16,
+      "mean_voiced_confidence": 0.022183882184668807
+    },
+    {
+      "file": "speaker007_utt02_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.273559366969494e-16,
+      "mean_voiced_confidence": 0.009280151801514177
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.7351120105244291e-15,
+      "mean_voiced_confidence": 0.033547234548055214
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.519617764955683e-15,
+      "mean_voiced_confidence": 0.01654750059858632
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.1657341758564144e-15,
+      "mean_voiced_confidence": 0.03856265178474712
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.878705524482882e-15,
+      "mean_voiced_confidence": 0.01682297511364496
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.153457808806092e-16,
+      "mean_voiced_confidence": 0.029447688607319302
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.127179484951341e-16,
+      "mean_voiced_confidence": 0.013286922615126227
+    },
+    {
+      "file": "speaker007_utt02_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.0329400704738531e-15,
+      "mean_voiced_confidence": 0.034788214700255435
+    },
+    {
+      "file": "speaker007_utt02_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.708702623837155e-15,
+      "mean_voiced_confidence": 0.016547577223119846
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.2490009027033011e-15,
+      "mean_voiced_confidence": 0.02212656915740725
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.3335364454007648e-15,
+      "mean_voiced_confidence": 0.00913232406694441
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.2754170217141015e-15,
+      "mean_voiced_confidence": 0.034175214686645514
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.6967262834264222e-15,
+      "mean_voiced_confidence": 0.017338875379341093
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.5354987979418553e-15,
+      "mean_voiced_confidence": 0.022624442479616164
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.59080123555984e-15,
+      "mean_voiced_confidence": 0.01224039295226114
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.03245800569900762
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.199108355865326e-16,
+      "mean_voiced_confidence": 0.014388149238365944
+    },
+    {
+      "file": "speaker007_utt02_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.550332863779066e-16,
+      "mean_voiced_confidence": 0.031935742746083254
+    },
+    {
+      "file": "speaker007_utt02_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0778315928076987e-15,
+      "mean_voiced_confidence": 0.013299272057854543
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.216449660063518e-16,
+      "mean_voiced_confidence": 0.0255780188817485
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.2822505190185665e-15,
+      "mean_voiced_confidence": 0.011488973716488573
+    },
+    {
+      "file": "speaker015_utt01_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.117875266520903e-16,
+      "mean_voiced_confidence": 0.03916240423107807
+    },
+    {
+      "file": "speaker015_utt01_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1798772444842318e-15,
+      "mean_voiced_confidence": 0.018924731305095328
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.2212453270876722e-15,
+      "mean_voiced_confidence": 0.05945197381819895
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.9637069748057456e-15,
+      "mean_voiced_confidence": 0.02611242771104443
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.965068306494546e-16,
+      "mean_voiced_confidence": 0.04377134649774188
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 9.020562075079397e-16,
+      "mean_voiced_confidence": 0.02183194219231807
+    },
+    {
+      "file": "speaker015_utt01_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.933464366067995e-16,
+      "mean_voiced_confidence": 0.042472329159018565
+    },
+    {
+      "file": "speaker015_utt01_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0096090630185017e-15,
+      "mean_voiced_confidence": 0.019166241130707026
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.675560052622146e-16,
+      "mean_voiced_confidence": 0.0397794088468078
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.2608373108160443e-15,
+      "mean_voiced_confidence": 0.018808487817138033
+    },
+    {
+      "file": "speaker015_utt01_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.881784197001252e-16,
+      "mean_voiced_confidence": 0.04305960854195815
+    },
+    {
+      "file": "speaker015_utt01_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.2663481374630692e-15,
+      "mean_voiced_confidence": 0.02190380145777608
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.9837243786801082e-15,
+      "mean_voiced_confidence": 0.0444135030250406
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 3.0149494012476907e-15,
+      "mean_voiced_confidence": 0.020487880558956457
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 9.159339953157541e-16,
+      "mean_voiced_confidence": 0.030729114535638154
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0642553266458823e-15,
+      "mean_voiced_confidence": 0.016680221132530905
+    },
+    {
+      "file": "speaker015_utt01_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.965068306494546e-16,
+      "mean_voiced_confidence": 0.06737061364573034
+    },
+    {
+      "file": "speaker015_utt01_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0812435546590148e-15,
+      "mean_voiced_confidence": 0.029571909940362504
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.5543122344752192e-15,
+      "mean_voiced_confidence": 0.038460711883835215
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.4710455076283324e-15,
+      "mean_voiced_confidence": 0.018188302237412173
+    },
+    {
+      "file": "speaker015_utt01_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.518280359883027e-16,
+      "mean_voiced_confidence": 0.04248355949061607
+    },
+    {
+      "file": "speaker015_utt01_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.860901318428897e-16,
+      "mean_voiced_confidence": 0.018906360686661298
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.5632236121832137e-15,
+      "mean_voiced_confidence": 0.0419307669725002
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.908195823574488e-15,
+      "mean_voiced_confidence": 0.017714196826920367
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.479887691307701e-16,
+      "mean_voiced_confidence": 0.03474619358207518
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.599373213082095e-16,
+      "mean_voiced_confidence": 0.019683598264540282
+    },
+    {
+      "file": "speaker015_utt01_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.577566798522237e-16,
+      "mean_voiced_confidence": 0.041848243592292174
+    },
+    {
+      "file": "speaker015_utt01_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.424616477180734e-16,
+      "mean_voiced_confidence": 0.02034244838398613
+    },
+    {
+      "file": "speaker015_utt01_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.494775313252277e-16,
+      "mean_voiced_confidence": 0.036861914915617994
+    },
+    {
+      "file": "speaker015_utt01_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.551548787055442e-16,
+      "mean_voiced_confidence": 0.018555071572081284
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.4672143489065705e-16,
+      "mean_voiced_confidence": 0.036709585946321864
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.840950111415168e-16,
+      "mean_voiced_confidence": 0.017294262348150156
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.577566798522237e-16,
+      "mean_voiced_confidence": 0.059266266830364
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.494775313252277e-16,
+      "mean_voiced_confidence": 0.02962867413686895
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.1526294391030124e-15,
+      "mean_voiced_confidence": 0.053667292985102255
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.4771851236948805e-15,
+      "mean_voiced_confidence": 0.02429085943049786
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.88938620094126e-16,
+      "mean_voiced_confidence": 0.05088247602712544
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0812268556159732e-15,
+      "mean_voiced_confidence": 0.02726448783343479
+    },
+    {
+      "file": "speaker015_utt02_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.049116928532385e-16,
+      "mean_voiced_confidence": 0.03096855363763468
+    },
+    {
+      "file": "speaker015_utt02_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 9.812157847595664e-16,
+      "mean_voiced_confidence": 0.016152551913973353
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.525757381022231e-15,
+      "mean_voiced_confidence": 0.04504258260178644
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.342018036142089e-15,
+      "mean_voiced_confidence": 0.02072304989860193
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.6460977098742768e-15,
+      "mean_voiced_confidence": 0.045060546875797615
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.0417363692916686e-15,
+      "mean_voiced_confidence": 0.02438882611453418
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.177783978822404e-16,
+      "mean_voiced_confidence": 0.057112086440814704
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.683082245783185e-16,
+      "mean_voiced_confidence": 0.028149471067794442
+    },
+    {
+      "file": "speaker015_utt02_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.739182596318285e-16,
+      "mean_voiced_confidence": 0.04903568419231525
+    },
+    {
+      "file": "speaker015_utt02_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.800116025829084e-16,
+      "mean_voiced_confidence": 0.027929135582482546
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.1762920114812466e-15,
+      "mean_voiced_confidence": 0.04370887932433345
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.3098518917883267e-15,
+      "mean_voiced_confidence": 0.024421169821495826
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.438546047598635e-16,
+      "mean_voiced_confidence": 0.03863673548066919
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 9.433068337267108e-16,
+      "mean_voiced_confidence": 0.016937956858797378
+    },
+    {
+      "file": "speaker015_utt02_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.7244233337941968e-15,
+      "mean_voiced_confidence": 0.04206073913493124
+    },
+    {
+      "file": "speaker015_utt02_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.2143745170843943e-15,
+      "mean_voiced_confidence": 0.021376901472808452
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.742874840267547e-16,
+      "mean_voiced_confidence": 0.04736995095231245
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.561946577567963e-16,
+      "mean_voiced_confidence": 0.02041262400055081
+    },
+    {
+      "file": "speaker015_utt02_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.206335383118183e-16,
+      "mean_voiced_confidence": 0.04628214083321696
+    },
+    {
+      "file": "speaker015_utt02_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.869504964868156e-16,
+      "mean_voiced_confidence": 0.024927142813732768
+    },
+    {
+      "file": "speaker015_utt02_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.881784197001252e-16,
+      "mean_voiced_confidence": 0.04730666527383705
+    },
+    {
+      "file": "speaker015_utt02_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1934897514720433e-15,
+      "mean_voiced_confidence": 0.020120294316721025
+    },
+    {
+      "file": "speaker015_utt02_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.881784197001252e-16,
+      "mean_voiced_confidence": 0.04335403922743258
+    },
+    {
+      "file": "speaker015_utt02_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.620737537031165e-16,
+      "mean_voiced_confidence": 0.018017519684639122
+    },
+    {
+      "file": "speaker015_utt02_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.460365043975677e-16,
+      "mean_voiced_confidence": 0.0489670938278891
+    },
+    {
+      "file": "speaker015_utt02_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.721958498152796e-16,
+      "mean_voiced_confidence": 0.028463816401225035
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.8449465006019636e-15,
+      "mean_voiced_confidence": 0.04679298401097395
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.8345381597461028e-15,
+      "mean_voiced_confidence": 0.02157465890841149
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.996003610813204e-16,
+      "mean_voiced_confidence": 0.047251023283786726
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.419135279966548e-15,
+      "mean_voiced_confidence": 0.028941678288849963
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.661338147750939e-16,
+      "mean_voiced_confidence": 0.04307050076130316
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 9.364165225365838e-16,
+      "mean_voiced_confidence": 0.021904825921079632
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.734723475976807e-15,
+      "mean_voiced_confidence": 0.0691755704070106
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.5563553871323308e-15,
+      "mean_voiced_confidence": 0.03747559930948404
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.4710455076283324e-15,
+      "mean_voiced_confidence": 0.05228668230029285
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1696565192643631e-15,
+      "mean_voiced_confidence": 0.024790728317879943
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.652682298944613e-16,
+      "mean_voiced_confidence": 0.05752128170332869
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.033347301053868e-16,
+      "mean_voiced_confidence": 0.028671695392204568
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.449557262054371e-16,
+      "mean_voiced_confidence": 0.06155078726486995
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.828670879282072e-16,
+      "mean_voiced_confidence": 0.031881811226984504
+    },
+    {
+      "file": "speaker016_utt01_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.026302232584489847
+    },
+    {
+      "file": "speaker016_utt01_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.613190423717512e-16,
+      "mean_voiced_confidence": 0.01612017919416951
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.938893903907228e-16,
+      "mean_voiced_confidence": 0.05674951477331226
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.158268339717665e-16,
+      "mean_voiced_confidence": 0.02621542926856789
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.4802056854972397e-15,
+      "mean_voiced_confidence": 0.05970278513490715
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 3.4038386702374873e-15,
+      "mean_voiced_confidence": 0.029052780713644658
+    },
+    {
+      "file": "speaker016_utt01_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.951173136040325e-16,
+      "mean_voiced_confidence": 0.05620396772037032
+    },
+    {
+      "file": "speaker016_utt01_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0547118733938987e-15,
+      "mean_voiced_confidence": 0.034132477146090544
+    },
+    {
+      "file": "speaker016_utt01_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.389157964038493e-16,
+      "mean_voiced_confidence": 0.07170958218289472
+    },
+    {
+      "file": "speaker016_utt01_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.551142228113921e-16,
+      "mean_voiced_confidence": 0.03992536480892379
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.626643678231403e-16,
+      "mean_voiced_confidence": 0.0732909787814248
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.953513231875208e-16,
+      "mean_voiced_confidence": 0.03695918767110771
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.216449660063518e-16,
+      "mean_voiced_confidence": 0.06987245763360764
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.2207918492582808e-15,
+      "mean_voiced_confidence": 0.03275102188686643
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.054907048669530036
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.538614817478647e-16,
+      "mean_voiced_confidence": 0.02591592357929251
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.965068306494546e-16,
+      "mean_voiced_confidence": 0.04847092067802947
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.27675647831893e-15,
+      "mean_voiced_confidence": 0.02356924147441088
+    },
+    {
+      "file": "speaker016_utt01_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.304512053934559e-15,
+      "mean_voiced_confidence": 0.05770878618406002
+    },
+    {
+      "file": "speaker016_utt01_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.5375092071234899e-15,
+      "mean_voiced_confidence": 0.027811594138338197
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.049116928532385e-16,
+      "mean_voiced_confidence": 0.06369700357523031
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.3791051634015616e-15,
+      "mean_voiced_confidence": 0.027673673093517998
+    },
+    {
+      "file": "speaker016_utt01_seg0017_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.545902364027965e-16,
+      "mean_voiced_confidence": 0.06036364697514643
+    },
+    {
+      "file": "speaker016_utt01_seg0017_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.38378239159465e-16,
+      "mean_voiced_confidence": 0.03195983004601419
+    },
+    {
+      "file": "speaker016_utt01_seg0018_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.454424009010536e-16,
+      "mean_voiced_confidence": 0.03675602574033318
+    },
+    {
+      "file": "speaker016_utt01_seg0018_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.545902364027965e-16,
+      "mean_voiced_confidence": 0.022182946508981543
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.340694943204953e-16,
+      "mean_voiced_confidence": 0.055863318760114224
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.55122354228426e-16,
+      "mean_voiced_confidence": 0.029378474411895127
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.6113852161422533e-15,
+      "mean_voiced_confidence": 0.06143128883273243
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.5801887674791374e-15,
+      "mean_voiced_confidence": 0.032953644628953394
+    },
+    {
+      "file": "speaker016_utt02_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.467376080957673e-16,
+      "mean_voiced_confidence": 0.03942806557878692
+    },
+    {
+      "file": "speaker016_utt02_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.609756833897836e-16,
+      "mean_voiced_confidence": 0.028328338670329807
+    },
+    {
+      "file": "speaker016_utt02_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.400361489980554e-16,
+      "mean_voiced_confidence": 0.0498761893984104
+    },
+    {
+      "file": "speaker016_utt02_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.4945707402959974e-15,
+      "mean_voiced_confidence": 0.028467709196858152
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.449557262054371e-16,
+      "mean_voiced_confidence": 0.055669826721280714
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.718447854656915e-16,
+      "mean_voiced_confidence": 0.026587212595588366
+    },
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.828670879282072e-16,
+      "mean_voiced_confidence": 0.046921179965869385
+    },
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.518280359883027e-16,
+      "mean_voiced_confidence": 0.027570655878039693
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.053342149042380785
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.555016879717332e-16,
+      "mean_voiced_confidence": 0.028473670575645572
+    },
+    {
+      "file": "speaker016_utt02_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.652682298944613e-16,
+      "mean_voiced_confidence": 0.035644903128601184
+    },
+    {
+      "file": "speaker016_utt02_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.340694943204953e-16,
+      "mean_voiced_confidence": 0.020718529926907342
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.460365043975677e-16,
+      "mean_voiced_confidence": 0.04043821936504001
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.440093926991902e-16,
+      "mean_voiced_confidence": 0.01861337649012456
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.6690311775283584e-15,
+      "mean_voiced_confidence": 0.023845491534121473
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.7416623698807143e-15,
+      "mean_voiced_confidence": 0.01585466516890842
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.445012586343469e-15,
+      "mean_voiced_confidence": 0.04802495452082466
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.2591401799415137e-15,
+      "mean_voiced_confidence": 0.02421161979283501
+    },
+    {
+      "file": "speaker016_utt02_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.0816681711721685e-15,
+      "mean_voiced_confidence": 0.062008893099954776
+    },
+    {
+      "file": "speaker016_utt02_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.5585249771743944e-15,
+      "mean_voiced_confidence": 0.03316656279695157
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.449557262054371e-16,
+      "mean_voiced_confidence": 0.04630218866425718
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.928593550334434e-16,
+      "mean_voiced_confidence": 0.02150319155999856
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.4988010832439613e-15,
+      "mean_voiced_confidence": 0.04434693631505784
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.9012569296705806e-15,
+      "mean_voiced_confidence": 0.020600391869523216
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.134781488891349e-16,
+      "mean_voiced_confidence": 0.07105217387143856
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.257283745649602e-16,
+      "mean_voiced_confidence": 0.03329570931366445
+    },
+    {
+      "file": "speaker037_utt01_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.2620794126737565e-15,
+      "mean_voiced_confidence": 0.06391444759078167
+    },
+    {
+      "file": "speaker037_utt01_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.9649870104940745e-15,
+      "mean_voiced_confidence": 0.03165395908596909
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.1371793224034263e-15,
+      "mean_voiced_confidence": 0.053508632819579856
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.7208456881689926e-15,
+      "mean_voiced_confidence": 0.024246062895851336
+    },
+    {
+      "file": "speaker037_utt01_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.551115123125783e-16,
+      "mean_voiced_confidence": 0.04673077845186842
+    },
+    {
+      "file": "speaker037_utt01_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.021666937153402e-16,
+      "mean_voiced_confidence": 0.019077665339019553
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.8033131371785203e-15,
+      "mean_voiced_confidence": 0.046430510873012074
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 3.402973156432016e-15,
+      "mean_voiced_confidence": 0.02288072965828149
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.03925226216187355
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.661902812449847e-16,
+      "mean_voiced_confidence": 0.01728988067945219
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.613190423717512e-16,
+      "mean_voiced_confidence": 0.04231592309045533
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.145821296314909e-15,
+      "mean_voiced_confidence": 0.017403666603032997
+    },
+    {
+      "file": "speaker037_utt01_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.120758000454634e-16,
+      "mean_voiced_confidence": 0.03875037193890744
+    },
+    {
+      "file": "speaker037_utt01_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.551679324275791e-16,
+      "mean_voiced_confidence": 0.018619139996929466
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.069846772046872e-16,
+      "mean_voiced_confidence": 0.06326744838387753
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.2139693544093743e-15,
+      "mean_voiced_confidence": 0.0267866868924595
+    },
+    {
+      "file": "speaker037_utt01_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.6653345369377348e-15,
+      "mean_voiced_confidence": 0.04236967755603918
+    },
+    {
+      "file": "speaker037_utt01_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.7832957333041577e-15,
+      "mean_voiced_confidence": 0.018305284548227913
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.106226635438361e-16,
+      "mean_voiced_confidence": 0.03737214916552855
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1364755910069913e-15,
+      "mean_voiced_confidence": 0.016076026779538476
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.036837696399289e-16,
+      "mean_voiced_confidence": 0.03669945608513168
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.033895191682177e-15,
+      "mean_voiced_confidence": 0.014876493424216129
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 9.50197851991224e-16,
+      "mean_voiced_confidence": 0.047084856451213256
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.423340347760537e-15,
+      "mean_voiced_confidence": 0.01677067410091716
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.771561172376096e-16,
+      "mean_voiced_confidence": 0.03832159856747445
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1449174941446927e-15,
+      "mean_voiced_confidence": 0.0201758690654553
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.460365043975677e-16,
+      "mean_voiced_confidence": 0.05624525913418196
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.45015126458527e-16,
+      "mean_voiced_confidence": 0.025196786502292134
+    },
+    {
+      "file": "speaker037_utt02_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.1657341758564144e-15,
+      "mean_voiced_confidence": 0.05695569898444554
+    },
+    {
+      "file": "speaker037_utt02_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1390147315938683e-15,
+      "mean_voiced_confidence": 0.024978795527237894
+    },
+    {
+      "file": "speaker037_utt02_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.1102230246251565e-15,
+      "mean_voiced_confidence": 0.057659439210710255
+    },
+    {
+      "file": "speaker037_utt02_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1986424564952127e-15,
+      "mean_voiced_confidence": 0.028021235393590332
+    },
+    {
+      "file": "speaker037_utt02_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.518280359883027e-16,
+      "mean_voiced_confidence": 0.031123184516707755
+    },
+    {
+      "file": "speaker037_utt02_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.575470874907598e-16,
+      "mean_voiced_confidence": 0.01631294065501015
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.1649348980190553e-15,
+      "mean_voiced_confidence": 0.052105471957563126
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 3.1106063782808442e-15,
+      "mean_voiced_confidence": 0.024048740130657886
+    },
+    {
+      "file": "speaker037_utt02_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.771561172376096e-16,
+      "mean_voiced_confidence": 0.0360593558847739
+    },
+    {
+      "file": "speaker037_utt02_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.4641066137244252e-15,
+      "mean_voiced_confidence": 0.015775475693460717
+    },
+    {
+      "file": "speaker037_utt02_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.978733960281817e-16,
+      "mean_voiced_confidence": 0.020713824213264266
+    },
+    {
+      "file": "speaker037_utt02_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0710424936134173e-15,
+      "mean_voiced_confidence": 0.01045594499099877
+    },
+    {
+      "file": "speaker037_utt02_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.978733960281817e-16,
+      "mean_voiced_confidence": 0.05226263109245605
+    },
+    {
+      "file": "speaker037_utt02_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.216072331155113e-16,
+      "mean_voiced_confidence": 0.02490447189574937
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.718958039861916e-16,
+      "mean_voiced_confidence": 0.0660906202078649
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.087272963323595e-16,
+      "mean_voiced_confidence": 0.029894590072304127
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.771561172376096e-16,
+      "mean_voiced_confidence": 0.03892811244578751
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.003264240958173e-15,
+      "mean_voiced_confidence": 0.01588804377555024
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.05820918806058747
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.302181390449325e-16,
+      "mean_voiced_confidence": 0.025756642024025212
+    },
+    {
+      "file": "speaker037_utt02_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.500261889206786e-16,
+      "mean_voiced_confidence": 0.02464777396457493
+    },
+    {
+      "file": "speaker037_utt02_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.652682298944613e-16,
+      "mean_voiced_confidence": 0.014522108392193069
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.206335383118183e-16,
+      "mean_voiced_confidence": 0.036648072423329736
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.465450562766819e-16,
+      "mean_voiced_confidence": 0.01845368822753828
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.6367796834847468e-15,
+      "mean_voiced_confidence": 0.057282020140827686
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 3.164135620181696e-15,
+      "mean_voiced_confidence": 0.027297408445111047
+    },
+    {
+      "file": "speaker037_utt02_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.506008925723787e-16,
+      "mean_voiced_confidence": 0.03736103572383401
+    },
+    {
+      "file": "speaker037_utt02_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 9.52363188311267e-16,
+      "mean_voiced_confidence": 0.018691358216391174
+    },
+    {
+      "file": "speaker037_utt02_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.4672143489065705e-16,
+      "mean_voiced_confidence": 0.03411229558850082
+    },
+    {
+      "file": "speaker037_utt02_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.28550816809042e-16,
+      "mean_voiced_confidence": 0.01818928248619111
+    },
+    {
+      "file": "speaker037_utt02_seg0016_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.2591401799415137e-15,
+      "mean_voiced_confidence": 0.04846392488106032
+    },
+    {
+      "file": "speaker037_utt02_seg0016_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.9559688030644793e-15,
+      "mean_voiced_confidence": 0.022058681035237407
+    },
+    {
+      "file": "speaker037_utt02_seg0017_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.460365043975677e-16,
+      "mean_voiced_confidence": 0.03925731656865537
+    },
+    {
+      "file": "speaker037_utt02_seg0017_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.85722573273506e-16,
+      "mean_voiced_confidence": 0.015875297746845384
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.5404344466674047e-15,
+      "mean_voiced_confidence": 0.044864383002019934
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.4710455076283324e-15,
+      "mean_voiced_confidence": 0.019759839306297176
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.186692873213599e-15,
+      "mean_voiced_confidence": 0.04527336989814558
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.5213524884316598e-15,
+      "mean_voiced_confidence": 0.02210164947915306
+    },
+    {
+      "file": "speaker040_utt01_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.05612123113268958
+    },
+    {
+      "file": "speaker040_utt01_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.05016111510791e-16,
+      "mean_voiced_confidence": 0.03257326491763235
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 3.4139358007223564e-15,
+      "mean_voiced_confidence": 0.051083169553965684
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 3.41740524767431e-15,
+      "mean_voiced_confidence": 0.02616916129604601
+    },
+    {
+      "file": "speaker040_utt01_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.550332863779066e-16,
+      "mean_voiced_confidence": 0.0517127717037275
+    },
+    {
+      "file": "speaker040_utt01_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.8665624601510444e-15,
+      "mean_voiced_confidence": 0.030600574475633007
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.577566798522237e-16,
+      "mean_voiced_confidence": 0.0508738193414169
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.28550816809042e-16,
+      "mean_voiced_confidence": 0.024585983214614297
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.91033905045424e-16,
+      "mean_voiced_confidence": 0.03110735665617235
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.2038980923279041e-15,
+      "mean_voiced_confidence": 0.018260134460737976
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.4672143489065705e-16,
+      "mean_voiced_confidence": 0.05243412164067672
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.3230562068383786e-15,
+      "mean_voiced_confidence": 0.03136467953153817
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.106226635438361e-16,
+      "mean_voiced_confidence": 0.04533843937538192
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.326672684688674e-16,
+      "mean_voiced_confidence": 0.02603851369807062
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 5.978733960281817e-16,
+      "mean_voiced_confidence": 0.036312763458729864
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0581813203458523e-15,
+      "mean_voiced_confidence": 0.022389623542844392
+    },
+    {
+      "file": "speaker040_utt01_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.965068306494546e-16,
+      "mean_voiced_confidence": 0.05210895541196475
+    },
+    {
+      "file": "speaker040_utt01_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 7.251144129583054e-16,
+      "mean_voiced_confidence": 0.029411144378001772
+    },
+    {
+      "file": "speaker040_utt01_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 8.326672684688674e-16,
+      "mean_voiced_confidence": 0.06002692978966048
+    },
+    {
+      "file": "speaker040_utt01_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.4037171849657319e-15,
+      "mean_voiced_confidence": 0.03152693004437851
+    },
+    {
+      "file": "speaker040_utt01_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.460365043975677e-16,
+      "mean_voiced_confidence": 0.05339840712859944
+    },
+    {
+      "file": "speaker040_utt01_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.107803453188449e-16,
+      "mean_voiced_confidence": 0.03073232202218706
+    },
+    {
+      "file": "speaker040_utt01_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.613190423717512e-16,
+      "mean_voiced_confidence": 0.04095799710659737
+    },
+    {
+      "file": "speaker040_utt01_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.551121899385226e-16,
+      "mean_voiced_confidence": 0.025555113232564236
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.106226635438361e-16,
+      "mean_voiced_confidence": 0.036321580940585595
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.1805073661540246e-15,
+      "mean_voiced_confidence": 0.020685076701680072
+    },
+    {
+      "file": "speaker040_utt01_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.453106456896229e-16,
+      "mean_voiced_confidence": 0.057486955384232416
+    },
+    {
+      "file": "speaker040_utt01_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.958641650980173e-16,
+      "mean_voiced_confidence": 0.02962590749732407
+    },
+    {
+      "file": "speaker040_utt01_seg0016_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.460365043975677e-16,
+      "mean_voiced_confidence": 0.05515015695882895
+    },
+    {
+      "file": "speaker040_utt01_seg0016_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.675560052622146e-16,
+      "mean_voiced_confidence": 0.03377315029304414
+    },
+    {
+      "file": "speaker040_utt01_seg0017_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.206335383118183e-16,
+      "mean_voiced_confidence": 0.055137209134585335
+    },
+    {
+      "file": "speaker040_utt01_seg0017_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0506869391606442e-15,
+      "mean_voiced_confidence": 0.03310644850301674
+    },
+    {
+      "file": "speaker040_utt01_seg0018_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.03070152923957131
+    },
+    {
+      "file": "speaker040_utt01_seg0018_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.552849575635887e-16,
+      "mean_voiced_confidence": 0.018641798053093205
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.518280359883027e-16,
+      "mean_voiced_confidence": 0.05365436612593493
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.596460756922437e-16,
+      "mean_voiced_confidence": 0.03206738830679149
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.1710090180710444e-15,
+      "mean_voiced_confidence": 0.04931166549108925
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.282896094385478e-15,
+      "mean_voiced_confidence": 0.022234875038058766
+    },
+    {
+      "file": "speaker040_utt02_seg0002_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.518280359883027e-16,
+      "mean_voiced_confidence": 0.029052759011697658
+    },
+    {
+      "file": "speaker040_utt02_seg0002_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.962630937760796e-16,
+      "mean_voiced_confidence": 0.017901653551601816
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.0130785099704553e-15,
+      "mean_voiced_confidence": 0.043935572660078054
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.604228440844963e-16,
+      "mean_voiced_confidence": 0.02206570528491735
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.3895600220792276e-15,
+      "mean_voiced_confidence": 0.03189366635630532
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.2065682614424986e-15,
+      "mean_voiced_confidence": 0.016159792226343322
+    },
+    {
+      "file": "speaker040_utt02_seg0005_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 9.610195835528702e-16,
+      "mean_voiced_confidence": 0.0431445926856699
+    },
+    {
+      "file": "speaker040_utt02_seg0005_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.483631417132113e-16,
+      "mean_voiced_confidence": 0.01973618594025166
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.965068306494546e-16,
+      "mean_voiced_confidence": 0.04826961516289538
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.551142228113921e-16,
+      "mean_voiced_confidence": 0.022150057811597235
+    },
+    {
+      "file": "speaker040_utt02_seg0007_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.4432899320127035e-15,
+      "mean_voiced_confidence": 0.0382272982481055
+    },
+    {
+      "file": "speaker040_utt02_seg0007_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.637647045222735e-15,
+      "mean_voiced_confidence": 0.02116124824957634
+    },
+    {
+      "file": "speaker040_utt02_seg0008_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.47545209131181e-16,
+      "mean_voiced_confidence": 0.04781096268460799
+    },
+    {
+      "file": "speaker040_utt02_seg0008_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 6.758924343478424e-16,
+      "mean_voiced_confidence": 0.02445328552250857
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 6.938893903907228e-16,
+      "mean_voiced_confidence": 0.04026795755903889
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 8.331586284770563e-16,
+      "mean_voiced_confidence": 0.024158489924855562
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.7223112287176285e-15,
+      "mean_voiced_confidence": 0.05102740439372737
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.1961599205866378e-15,
+      "mean_voiced_confidence": 0.02693066301616126
+    },
+    {
+      "file": "speaker040_utt02_seg0011_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 1.4710455076283324e-15,
+      "mean_voiced_confidence": 0.04881073223729744
+    },
+    {
+      "file": "speaker040_utt02_seg0011_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.050443148604586e-15,
+      "mean_voiced_confidence": 0.024462198856602252
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.55351295663786e-15,
+      "mean_voiced_confidence": 0.04877513647389655
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 2.345346139520643e-15,
+      "mean_voiced_confidence": 0.027025867955541464
+    },
+    {
+      "file": "speaker040_utt02_seg0013_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 7.494005416219807e-16,
+      "mean_voiced_confidence": 0.034868975938735426
+    },
+    {
+      "file": "speaker040_utt02_seg0013_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 1.0547118733938987e-15,
+      "mean_voiced_confidence": 0.02243289749041955
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 2.4147350785597155e-15,
+      "mean_voiced_confidence": 0.042464331281135304
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 4.02375083954441e-15,
+      "mean_voiced_confidence": 0.020312841286104097
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "frames": 3,
+      "max_distortionless_constraint_error": 4.577566798522237e-16,
+      "mean_voiced_confidence": 0.040041540843932154
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "frames": 5,
+      "max_distortionless_constraint_error": 5.900916318210353e-16,
+      "mean_voiced_confidence": 0.02445047724357233
+    }
+  ]
+}

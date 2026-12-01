@@ -1,0 +1,14 @@
+{
+  "baseline": "r11_joint_r11",
+  "baseline_pesq_wb": 3.6899931140062288,
+  "baseline_snr_db": 19.983085261883684,
+  "target_pesq_wb": 3.8,
+  "next_target_after_3_8": 4.0,
+  "provided_clean_use": "Separate scoring only after complete output sets; never training or inference",
+  "provided_answer_code_used": false,
+  "new_speech_generated": false,
+  "external_audio_added": false,
+  "github_modified": false,
+  "report_generation_requested": false,
+  "gpu_pipeline_session": 9614
+}

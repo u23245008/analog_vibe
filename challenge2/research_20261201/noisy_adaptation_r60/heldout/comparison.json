@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "results": {
+    "initial_r11": {
+      "files": 48,
+      "mean_pesq_wb": 3.144398224850496,
+      "mean_snr_db": 20.61820413013263,
+      "groups": {
+        "withheld_noise_category": {
+          "files": 24,
+          "mean_pesq_wb": 3.5667597552140555,
+          "mean_snr_db": 23.78599525999502
+        },
+        "withheld_speaker": {
+          "files": 24,
+          "mean_pesq_wb": 2.722036694486936,
+          "mean_snr_db": 17.450413000270235
+        }
+      },
+      "provided_clean_use": "Numerical scoring only after both complete output sets",
+      "reference_gain_or_time_fitted": false,
+      "excluded_files": 0
+    },
+    "updated_r60": {
+      "files": 48,
+      "mean_pesq_wb": 3.1690741032361984,
+      "mean_snr_db": 20.75067113368958,
+      "groups": {
+        "withheld_noise_category": {
+          "files": 24,
+          "mean_pesq_wb": 3.5897663235664368,
+          "mean_snr_db": 23.975677379435666
+        },
+        "withheld_speaker": {
+          "files": 24,
+          "mean_pesq_wb": 2.74838188290596,
+          "mean_snr_db": 17.525664887943492
+        }
+      },
+      "provided_clean_use": "Numerical scoring only after both complete output sets",
+      "reference_gain_or_time_fitted": false,
+      "excluded_files": 0
+    }
+  },
+  "scope": "Raw model additional-learning holdout only; public pretraining uncontrolled; does not validate the complete reference-assisted pipeline"
+}

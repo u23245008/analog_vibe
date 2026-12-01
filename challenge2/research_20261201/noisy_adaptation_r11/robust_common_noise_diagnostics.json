@@ -1,0 +1,1861 @@
+{
+  "provided_clean_used": false,
+  "rows": [
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0001_noisy.wav",
+        "speaker024_utt02_seg0013_noisy.wav",
+        "speaker011_utt01_seg0001_noisy.wav",
+        "speaker031_utt02_seg0012_noisy.wav",
+        "speaker009_utt02_seg0002_noisy.wav",
+        "speaker023_utt01_seg0007_noisy.wav",
+        "speaker003_utt01_seg0004_noisy.wav",
+        "speaker001_utt02_seg0007_noisy.wav",
+        "speaker038_utt01_seg0015_noisy.wav",
+        "speaker006_utt01_seg0013_noisy.wav",
+        "speaker014_utt02_seg0013_noisy.wav",
+        "speaker032_utt02_seg0013_noisy.wav",
+        "speaker021_utt01_seg0020_noisy.wav",
+        "speaker012_utt02_seg0024_noisy.wav",
+        "speaker029_utt01_seg0001_noisy.wav",
+        "speaker022_utt01_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 3.275313584627683,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.21469350763319503,
+          "Noisy_only_gain": 0.9982240188796716
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.14474551442270733,
+          "Noisy_only_gain": 0.9988605210094303
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "references": [
+        "speaker039_utt01_seg0006_noisy.wav",
+        "speaker032_utt01_seg0006_noisy.wav",
+        "speaker029_utt01_seg0003_noisy.wav",
+        "speaker019_utt02_seg0001_noisy.wav",
+        "speaker009_utt01_seg0005_noisy.wav",
+        "speaker036_utt02_seg0004_noisy.wav",
+        "speaker023_utt01_seg0003_noisy.wav",
+        "speaker020_utt02_seg0019_noisy.wav",
+        "speaker030_utt01_seg0026_noisy.wav",
+        "speaker022_utt01_seg0009_noisy.wav",
+        "speaker003_utt02_seg0014_noisy.wav",
+        "speaker033_utt01_seg0009_noisy.wav",
+        "speaker025_utt02_seg0002_noisy.wav",
+        "speaker021_utt01_seg0010_noisy.wav",
+        "speaker001_utt01_seg0008_noisy.wav",
+        "speaker035_utt01_seg0007_noisy.wav",
+        "speaker038_utt02_seg0013_noisy.wav"
+      ],
+      "mean_effective_support": 3.103893537919405,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.3295423805330284,
+          "Noisy_only_gain": 0.9967394023575895
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.2946190016101805,
+          "Noisy_only_gain": 1.011807916900621
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "references": [
+        "speaker001_utt01_seg0029_noisy.wav",
+        "speaker030_utt01_seg0030_noisy.wav",
+        "speaker012_utt01_seg0006_noisy.wav",
+        "speaker023_utt02_seg0008_noisy.wav",
+        "speaker017_utt01_seg0015_noisy.wav",
+        "speaker020_utt02_seg0003_noisy.wav",
+        "speaker005_utt02_seg0016_noisy.wav",
+        "speaker035_utt01_seg0006_noisy.wav",
+        "speaker002_utt01_seg0002_noisy.wav",
+        "speaker006_utt01_seg0002_noisy.wav",
+        "speaker026_utt01_seg0007_noisy.wav",
+        "speaker004_utt02_seg0002_noisy.wav",
+        "speaker032_utt02_seg0004_noisy.wav",
+        "speaker033_utt02_seg0010_noisy.wav",
+        "speaker025_utt02_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 3.492456674464637,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.5065957984276398,
+          "Noisy_only_gain": 0.9915584483264168
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.49402314466084596,
+          "Noisy_only_gain": 0.9917233938554977
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0003_noisy.wav",
+        "speaker026_utt02_seg0012_noisy.wav",
+        "speaker035_utt01_seg0010_noisy.wav",
+        "speaker036_utt02_seg0014_noisy.wav",
+        "speaker023_utt02_seg0014_noisy.wav",
+        "speaker001_utt01_seg0007_noisy.wav",
+        "speaker006_utt02_seg0012_noisy.wav",
+        "speaker034_utt02_seg0003_noisy.wav",
+        "speaker009_utt02_seg0018_noisy.wav",
+        "speaker021_utt01_seg0012_noisy.wav",
+        "speaker022_utt01_seg0013_noisy.wav",
+        "speaker012_utt02_seg0005_noisy.wav",
+        "speaker004_utt01_seg0009_noisy.wav",
+        "speaker008_utt02_seg0011_noisy.wav",
+        "speaker032_utt02_seg0020_noisy.wav"
+      ],
+      "mean_effective_support": 2.1283062883576647,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.09907090310950112,
+          "Noisy_only_gain": 0.9839605433292622
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.07366967335925918,
+          "Noisy_only_gain": 0.9845878644395468
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "references": [
+        "speaker001_utt01_seg0023_noisy.wav",
+        "speaker020_utt01_seg0006_noisy.wav",
+        "speaker029_utt02_seg0017_noisy.wav",
+        "speaker005_utt02_seg0017_noisy.wav",
+        "speaker012_utt01_seg0027_noisy.wav",
+        "speaker004_utt02_seg0013_noisy.wav",
+        "speaker003_utt02_seg0016_noisy.wav",
+        "speaker032_utt02_seg0005_noisy.wav",
+        "speaker036_utt02_seg0009_noisy.wav",
+        "speaker030_utt01_seg0009_noisy.wav",
+        "speaker033_utt02_seg0004_noisy.wav",
+        "speaker039_utt02_seg0014_noisy.wav",
+        "speaker028_utt02_seg0005_noisy.wav",
+        "speaker022_utt01_seg0008_noisy.wav",
+        "speaker018_utt02_seg0005_noisy.wav",
+        "speaker031_utt02_seg0005_noisy.wav"
+      ],
+      "mean_effective_support": 4.739688910517114,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.6635152599787904,
+          "Noisy_only_gain": 0.9998306311746309
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.6328814460964933,
+          "Noisy_only_gain": 0.9999897242582093
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "references": [
+        "speaker028_utt02_seg0007_noisy.wav",
+        "speaker004_utt01_seg0008_noisy.wav",
+        "speaker039_utt02_seg0011_noisy.wav",
+        "speaker034_utt02_seg0011_noisy.wav",
+        "speaker001_utt02_seg0017_noisy.wav",
+        "speaker023_utt02_seg0015_noisy.wav",
+        "speaker026_utt01_seg0023_noisy.wav",
+        "speaker032_utt01_seg0001_noisy.wav",
+        "speaker009_utt02_seg0013_noisy.wav",
+        "speaker025_utt02_seg0009_noisy.wav",
+        "speaker035_utt02_seg0005_noisy.wav",
+        "speaker006_utt01_seg0010_noisy.wav",
+        "speaker017_utt01_seg0009_noisy.wav",
+        "speaker005_utt02_seg0006_noisy.wav",
+        "speaker012_utt01_seg0020_noisy.wav",
+        "speaker020_utt01_seg0008_noisy.wav",
+        "speaker031_utt02_seg0007_noisy.wav",
+        "speaker027_utt02_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 1.4798936910401086,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.020224820505982084,
+          "Noisy_only_gain": 0.9933152636969166
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.013367896587007181,
+          "Noisy_only_gain": 0.9932657025980698
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "references": [
+        "speaker036_utt02_seg0002_noisy.wav",
+        "speaker003_utt01_seg0007_noisy.wav",
+        "speaker038_utt02_seg0001_noisy.wav",
+        "speaker011_utt01_seg0020_noisy.wav",
+        "speaker024_utt02_seg0005_noisy.wav",
+        "speaker012_utt02_seg0025_noisy.wav",
+        "speaker034_utt01_seg0013_noisy.wav",
+        "speaker035_utt02_seg0004_noisy.wav",
+        "speaker004_utt02_seg0009_noisy.wav",
+        "speaker005_utt01_seg0028_noisy.wav",
+        "speaker029_utt02_seg0012_noisy.wav",
+        "speaker025_utt02_seg0015_noisy.wav",
+        "speaker030_utt01_seg0020_noisy.wav",
+        "speaker020_utt02_seg0017_noisy.wav",
+        "speaker032_utt02_seg0014_noisy.wav",
+        "speaker021_utt01_seg0013_noisy.wav",
+        "speaker033_utt02_seg0011_noisy.wav",
+        "speaker031_utt02_seg0002_noisy.wav",
+        "speaker019_utt01_seg0015_noisy.wav"
+      ],
+      "mean_effective_support": 2.0527018492767053,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.1462227868370973,
+          "Noisy_only_gain": 0.9846950186870849
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.1171175391142963,
+          "Noisy_only_gain": 0.9848600680972193
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "references": [
+        "speaker038_utt02_seg0016_noisy.wav",
+        "speaker003_utt02_seg0002_noisy.wav",
+        "speaker005_utt02_seg0014_noisy.wav",
+        "speaker029_utt02_seg0007_noisy.wav",
+        "speaker020_utt02_seg0016_noisy.wav",
+        "speaker021_utt02_seg0005_noisy.wav",
+        "speaker030_utt01_seg0028_noisy.wav",
+        "speaker027_utt01_seg0018_noisy.wav",
+        "speaker022_utt02_seg0004_noisy.wav",
+        "speaker024_utt01_seg0010_noisy.wav",
+        "speaker032_utt01_seg0009_noisy.wav",
+        "speaker012_utt02_seg0020_noisy.wav",
+        "speaker001_utt02_seg0002_noisy.wav",
+        "speaker039_utt02_seg0012_noisy.wav",
+        "speaker009_utt02_seg0003_noisy.wav",
+        "speaker002_utt01_seg0001_noisy.wav"
+      ],
+      "mean_effective_support": 2.6955001261150606,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.23366667969686247,
+          "Noisy_only_gain": 0.9646209658851027
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.19305280305188607,
+          "Noisy_only_gain": 0.9642782755488708
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "references": [
+        "speaker021_utt01_seg0014_noisy.wav",
+        "speaker004_utt01_seg0015_noisy.wav",
+        "speaker038_utt01_seg0011_noisy.wav",
+        "speaker003_utt02_seg0008_noisy.wav",
+        "speaker024_utt01_seg0014_noisy.wav",
+        "speaker005_utt01_seg0010_noisy.wav",
+        "speaker028_utt01_seg0010_noisy.wav",
+        "speaker011_utt02_seg0010_noisy.wav",
+        "speaker002_utt01_seg0014_noisy.wav",
+        "speaker012_utt01_seg0002_noisy.wav",
+        "speaker010_utt02_seg0010_noisy.wav",
+        "speaker036_utt02_seg0015_noisy.wav",
+        "speaker014_utt02_seg0003_noisy.wav",
+        "speaker033_utt02_seg0006_noisy.wav",
+        "speaker020_utt01_seg0007_noisy.wav",
+        "speaker009_utt02_seg0009_noisy.wav"
+      ],
+      "mean_effective_support": 4.266080991260559,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.5586092702180955,
+          "Noisy_only_gain": 0.9915779163241948
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.49732340914448,
+          "Noisy_only_gain": 0.9918709080318336
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "references": [
+        "speaker026_utt01_seg0028_noisy.wav",
+        "speaker031_utt01_seg0018_noisy.wav",
+        "speaker002_utt02_seg0012_noisy.wav",
+        "speaker001_utt02_seg0020_noisy.wav",
+        "speaker021_utt02_seg0002_noisy.wav",
+        "speaker020_utt01_seg0009_noisy.wav",
+        "speaker038_utt02_seg0004_noisy.wav",
+        "speaker008_utt01_seg0006_noisy.wav",
+        "speaker011_utt01_seg0008_noisy.wav",
+        "speaker005_utt01_seg0003_noisy.wav",
+        "speaker024_utt02_seg0012_noisy.wav",
+        "speaker017_utt02_seg0010_noisy.wav",
+        "speaker036_utt01_seg0014_noisy.wav",
+        "speaker023_utt02_seg0007_noisy.wav",
+        "speaker004_utt01_seg0001_noisy.wav",
+        "speaker012_utt02_seg0002_noisy.wav"
+      ],
+      "mean_effective_support": 4.755684879695803,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.624492681900033,
+          "Noisy_only_gain": 1.0301765291403626
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.5684061668097382,
+          "Noisy_only_gain": 1.0299388805086755
+        }
+      ]
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "references": [
+        "speaker036_utt01_seg0003_noisy.wav",
+        "speaker032_utt01_seg0015_noisy.wav",
+        "speaker003_utt02_seg0006_noisy.wav",
+        "speaker012_utt01_seg0001_noisy.wav",
+        "speaker030_utt01_seg0018_noisy.wav",
+        "speaker023_utt02_seg0019_noisy.wav",
+        "speaker025_utt01_seg0006_noisy.wav",
+        "speaker027_utt02_seg0007_noisy.wav",
+        "speaker001_utt01_seg0028_noisy.wav",
+        "speaker018_utt01_seg0001_noisy.wav",
+        "speaker017_utt02_seg0005_noisy.wav",
+        "speaker020_utt01_seg0013_noisy.wav",
+        "speaker010_utt02_seg0006_noisy.wav",
+        "speaker006_utt02_seg0009_noisy.wav",
+        "speaker011_utt01_seg0010_noisy.wav"
+      ],
+      "mean_effective_support": 4.150988402413451,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.6161893968567024,
+          "Noisy_only_gain": 0.9907874380540976
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.5900807276803981,
+          "Noisy_only_gain": 0.9909725416088807
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "references": [
+        "speaker012_utt01_seg0007_noisy.wav",
+        "speaker032_utt01_seg0006_noisy.wav",
+        "speaker039_utt01_seg0006_noisy.wav",
+        "speaker036_utt02_seg0004_noisy.wav",
+        "speaker018_utt02_seg0006_noisy.wav",
+        "speaker026_utt01_seg0015_noisy.wav",
+        "speaker020_utt02_seg0019_noisy.wav",
+        "speaker025_utt02_seg0002_noisy.wav",
+        "speaker023_utt01_seg0003_noisy.wav",
+        "speaker001_utt01_seg0008_noisy.wav",
+        "speaker033_utt01_seg0009_noisy.wav",
+        "speaker021_utt01_seg0010_noisy.wav",
+        "speaker004_utt01_seg0011_noisy.wav",
+        "speaker022_utt01_seg0009_noisy.wav",
+        "speaker003_utt02_seg0014_noisy.wav",
+        "speaker035_utt01_seg0007_noisy.wav",
+        "speaker038_utt02_seg0013_noisy.wav",
+        "speaker014_utt01_seg0011_noisy.wav"
+      ],
+      "mean_effective_support": 3.3567055858449772,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.35898870910914893,
+          "Noisy_only_gain": 1.0055563248731902
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.3199359564669436,
+          "Noisy_only_gain": 1.0073084424225418
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "references": [
+        "speaker026_utt01_seg0006_noisy.wav",
+        "speaker021_utt01_seg0003_noisy.wav",
+        "speaker003_utt01_seg0018_noisy.wav",
+        "speaker018_utt02_seg0001_noisy.wav",
+        "speaker025_utt01_seg0004_noisy.wav",
+        "speaker008_utt01_seg0018_noisy.wav",
+        "speaker001_utt01_seg0013_noisy.wav",
+        "speaker027_utt01_seg0008_noisy.wav",
+        "speaker012_utt01_seg0008_noisy.wav",
+        "speaker032_utt02_seg0008_noisy.wav",
+        "speaker019_utt02_seg0012_noisy.wav",
+        "speaker017_utt01_seg0012_noisy.wav",
+        "speaker010_utt02_seg0003_noisy.wav",
+        "speaker014_utt01_seg0016_noisy.wav",
+        "speaker029_utt01_seg0008_noisy.wav",
+        "speaker023_utt02_seg0002_noisy.wav",
+        "speaker030_utt01_seg0011_noisy.wav",
+        "speaker002_utt01_seg0003_noisy.wav",
+        "speaker039_utt01_seg0011_noisy.wav"
+      ],
+      "mean_effective_support": 4.636268771402624,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.3466732959872484,
+          "Noisy_only_gain": 0.9573105384444304
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.21385284193962287,
+          "Noisy_only_gain": 0.9855741485176235
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "references": [
+        "speaker038_utt02_seg0016_noisy.wav",
+        "speaker020_utt02_seg0016_noisy.wav",
+        "speaker005_utt02_seg0014_noisy.wav",
+        "speaker027_utt01_seg0018_noisy.wav",
+        "speaker029_utt02_seg0007_noisy.wav",
+        "speaker032_utt01_seg0009_noisy.wav",
+        "speaker022_utt02_seg0004_noisy.wav",
+        "speaker019_utt02_seg0005_noisy.wav",
+        "speaker021_utt02_seg0005_noisy.wav",
+        "speaker012_utt02_seg0020_noisy.wav",
+        "speaker024_utt01_seg0010_noisy.wav",
+        "speaker039_utt02_seg0012_noisy.wav",
+        "speaker001_utt02_seg0002_noisy.wav",
+        "speaker033_utt02_seg0009_noisy.wav",
+        "speaker030_utt01_seg0028_noisy.wav",
+        "speaker009_utt02_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 2.798869059239632,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.2407292495285632,
+          "Noisy_only_gain": 0.9559625540545871
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.19332509460859174,
+          "Noisy_only_gain": 0.955363022152639
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "references": [
+        "speaker012_utt01_seg0001_noisy.wav",
+        "speaker036_utt01_seg0003_noisy.wav",
+        "speaker003_utt02_seg0006_noisy.wav",
+        "speaker030_utt01_seg0018_noisy.wav",
+        "speaker001_utt01_seg0028_noisy.wav",
+        "speaker025_utt01_seg0006_noisy.wav",
+        "speaker032_utt01_seg0015_noisy.wav",
+        "speaker023_utt02_seg0019_noisy.wav",
+        "speaker005_utt01_seg0033_noisy.wav",
+        "speaker008_utt02_seg0006_noisy.wav",
+        "speaker013_utt02_seg0013_noisy.wav",
+        "speaker018_utt01_seg0001_noisy.wav",
+        "speaker017_utt02_seg0005_noisy.wav",
+        "speaker028_utt01_seg0020_noisy.wav",
+        "speaker006_utt02_seg0009_noisy.wav",
+        "speaker011_utt01_seg0010_noisy.wav"
+      ],
+      "mean_effective_support": 6.073776933554273,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.8542152759509725,
+          "Noisy_only_gain": 0.9993149530595482
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.816535222683636,
+          "Noisy_only_gain": 0.9997577181080258
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "references": [
+        "speaker001_utt01_seg0030_noisy.wav",
+        "speaker010_utt02_seg0016_noisy.wav",
+        "speaker038_utt01_seg0007_noisy.wav",
+        "speaker012_utt02_seg0004_noisy.wav",
+        "speaker018_utt02_seg0013_noisy.wav",
+        "speaker006_utt01_seg0006_noisy.wav",
+        "speaker028_utt01_seg0001_noisy.wav",
+        "speaker039_utt01_seg0003_noisy.wav",
+        "speaker026_utt02_seg0021_noisy.wav",
+        "speaker008_utt01_seg0001_noisy.wav",
+        "speaker003_utt02_seg0021_noisy.wav",
+        "speaker032_utt01_seg0013_noisy.wav",
+        "speaker020_utt02_seg0004_noisy.wav",
+        "speaker019_utt01_seg0005_noisy.wav",
+        "speaker004_utt01_seg0006_noisy.wav"
+      ],
+      "mean_effective_support": 2.7517041414018464,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.2841635342025765,
+          "Noisy_only_gain": 1.1930048834143316
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.26519953364310894,
+          "Noisy_only_gain": 1.1941151415309714
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "references": [
+        "speaker026_utt01_seg0023_noisy.wav",
+        "speaker004_utt01_seg0008_noisy.wav",
+        "speaker023_utt02_seg0015_noisy.wav",
+        "speaker028_utt02_seg0007_noisy.wav",
+        "speaker039_utt02_seg0011_noisy.wav",
+        "speaker001_utt02_seg0017_noisy.wav",
+        "speaker034_utt02_seg0011_noisy.wav",
+        "speaker009_utt02_seg0013_noisy.wav",
+        "speaker032_utt01_seg0001_noisy.wav",
+        "speaker025_utt02_seg0009_noisy.wav",
+        "speaker035_utt02_seg0005_noisy.wav",
+        "speaker002_utt01_seg0006_noisy.wav",
+        "speaker036_utt01_seg0026_noisy.wav",
+        "speaker017_utt01_seg0009_noisy.wav",
+        "speaker020_utt01_seg0008_noisy.wav",
+        "speaker005_utt01_seg0009_noisy.wav",
+        "speaker012_utt01_seg0020_noisy.wav",
+        "speaker031_utt02_seg0007_noisy.wav",
+        "speaker027_utt02_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 1.3124331558384885,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.016694090838781348,
+          "Noisy_only_gain": 1.1085542686114032
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.01222435601928804,
+          "Noisy_only_gain": 1.1080780248273319
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "references": [
+        "speaker001_utt01_seg0009_noisy.wav",
+        "speaker030_utt02_seg0005_noisy.wav",
+        "speaker038_utt01_seg0006_noisy.wav",
+        "speaker013_utt01_seg0002_noisy.wav",
+        "speaker009_utt02_seg0012_noisy.wav",
+        "speaker017_utt02_seg0003_noisy.wav",
+        "speaker014_utt01_seg0014_noisy.wav",
+        "speaker026_utt02_seg0014_noisy.wav",
+        "speaker003_utt02_seg0020_noisy.wav",
+        "speaker036_utt02_seg0012_noisy.wav",
+        "speaker039_utt02_seg0005_noisy.wav",
+        "speaker027_utt01_seg0002_noisy.wav",
+        "speaker008_utt01_seg0012_noisy.wav",
+        "speaker019_utt01_seg0019_noisy.wav"
+      ],
+      "mean_effective_support": 3.5842133025438816,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.4431160748431005,
+          "Noisy_only_gain": 0.9992057796145156
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.38363535409231925,
+          "Noisy_only_gain": 1.0004666912945925
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "references": [
+        "speaker026_utt01_seg0028_noisy.wav",
+        "speaker031_utt01_seg0018_noisy.wav",
+        "speaker002_utt02_seg0012_noisy.wav",
+        "speaker001_utt02_seg0020_noisy.wav",
+        "speaker021_utt02_seg0002_noisy.wav",
+        "speaker020_utt01_seg0009_noisy.wav",
+        "speaker008_utt01_seg0006_noisy.wav",
+        "speaker011_utt01_seg0008_noisy.wav",
+        "speaker038_utt02_seg0004_noisy.wav",
+        "speaker005_utt01_seg0003_noisy.wav",
+        "speaker024_utt02_seg0012_noisy.wav",
+        "speaker017_utt02_seg0010_noisy.wav",
+        "speaker036_utt01_seg0014_noisy.wav",
+        "speaker023_utt02_seg0007_noisy.wav",
+        "speaker004_utt01_seg0001_noisy.wav",
+        "speaker012_utt02_seg0002_noisy.wav"
+      ],
+      "mean_effective_support": 4.78221181251646,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.6282101947590546,
+          "Noisy_only_gain": 1.0204101895167321
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.5712611685563774,
+          "Noisy_only_gain": 1.0205777014713133
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "references": [
+        "speaker003_utt01_seg0007_noisy.wav",
+        "speaker001_utt01_seg0003_noisy.wav",
+        "speaker034_utt01_seg0013_noisy.wav",
+        "speaker012_utt02_seg0025_noisy.wav",
+        "speaker024_utt02_seg0005_noisy.wav",
+        "speaker032_utt02_seg0014_noisy.wav",
+        "speaker031_utt02_seg0002_noisy.wav",
+        "speaker038_utt02_seg0001_noisy.wav",
+        "speaker035_utt02_seg0004_noisy.wav",
+        "speaker011_utt01_seg0020_noisy.wav",
+        "speaker005_utt01_seg0028_noisy.wav",
+        "speaker006_utt02_seg0004_noisy.wav",
+        "speaker025_utt02_seg0015_noisy.wav",
+        "speaker020_utt02_seg0017_noisy.wav",
+        "speaker029_utt02_seg0012_noisy.wav",
+        "speaker017_utt01_seg0005_noisy.wav",
+        "speaker021_utt01_seg0013_noisy.wav",
+        "speaker019_utt01_seg0015_noisy.wav"
+      ],
+      "mean_effective_support": 2.1754513849324493,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.15809631014232287,
+          "Noisy_only_gain": 0.9748441842815342
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.12527498550789437,
+          "Noisy_only_gain": 0.9752567568048517
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "references": [
+        "speaker021_utt02_seg0010_noisy.wav",
+        "speaker001_utt01_seg0023_noisy.wav",
+        "speaker020_utt01_seg0006_noisy.wav",
+        "speaker017_utt02_seg0012_noisy.wav",
+        "speaker030_utt02_seg0016_noisy.wav",
+        "speaker029_utt02_seg0017_noisy.wav",
+        "speaker005_utt02_seg0017_noisy.wav",
+        "speaker012_utt01_seg0027_noisy.wav",
+        "speaker003_utt02_seg0016_noisy.wav",
+        "speaker032_utt02_seg0005_noisy.wav",
+        "speaker036_utt02_seg0009_noisy.wav",
+        "speaker033_utt02_seg0004_noisy.wav",
+        "speaker009_utt02_seg0015_noisy.wav",
+        "speaker023_utt02_seg0017_noisy.wav",
+        "speaker028_utt02_seg0005_noisy.wav",
+        "speaker026_utt01_seg0021_noisy.wav",
+        "speaker018_utt02_seg0005_noisy.wav"
+      ],
+      "mean_effective_support": 5.897103309031728,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.7654905418322799,
+          "Noisy_only_gain": 1.0010887853223434
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.7183736035064858,
+          "Noisy_only_gain": 1.0010717718693638
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0003_noisy.wav",
+        "speaker026_utt02_seg0012_noisy.wav",
+        "speaker006_utt02_seg0012_noisy.wav",
+        "speaker023_utt02_seg0014_noisy.wav",
+        "speaker035_utt01_seg0010_noisy.wav",
+        "speaker001_utt01_seg0007_noisy.wav",
+        "speaker036_utt02_seg0014_noisy.wav",
+        "speaker009_utt02_seg0018_noisy.wav",
+        "speaker025_utt02_seg0020_noisy.wav",
+        "speaker021_utt01_seg0012_noisy.wav",
+        "speaker039_utt02_seg0008_noisy.wav",
+        "speaker004_utt01_seg0009_noisy.wav",
+        "speaker012_utt02_seg0005_noisy.wav",
+        "speaker008_utt02_seg0011_noisy.wav",
+        "speaker024_utt01_seg0015_noisy.wav",
+        "speaker032_utt02_seg0020_noisy.wav"
+      ],
+      "mean_effective_support": 2.1811226544219924,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.091755360712803,
+          "Noisy_only_gain": 0.9764478296825675
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.06581314939276106,
+          "Noisy_only_gain": 0.9784458707709252
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0001_noisy.wav",
+        "speaker024_utt02_seg0013_noisy.wav",
+        "speaker011_utt01_seg0001_noisy.wav",
+        "speaker031_utt02_seg0012_noisy.wav",
+        "speaker001_utt02_seg0007_noisy.wav",
+        "speaker009_utt02_seg0002_noisy.wav",
+        "speaker023_utt01_seg0007_noisy.wav",
+        "speaker006_utt01_seg0013_noisy.wav",
+        "speaker032_utt02_seg0013_noisy.wav",
+        "speaker038_utt01_seg0015_noisy.wav",
+        "speaker003_utt01_seg0004_noisy.wav",
+        "speaker029_utt01_seg0001_noisy.wav",
+        "speaker012_utt02_seg0024_noisy.wav",
+        "speaker022_utt01_seg0003_noisy.wav",
+        "speaker028_utt01_seg0003_noisy.wav",
+        "speaker005_utt02_seg0019_noisy.wav"
+      ],
+      "mean_effective_support": 3.6049093853458034,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.23830438885456573,
+          "Noisy_only_gain": 0.9914330078392573
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.15836201011493725,
+          "Noisy_only_gain": 0.9920055567739965
+        }
+      ]
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "references": [
+        "speaker030_utt01_seg0030_noisy.wav",
+        "speaker001_utt01_seg0029_noisy.wav",
+        "speaker012_utt01_seg0006_noisy.wav",
+        "speaker020_utt02_seg0003_noisy.wav",
+        "speaker023_utt02_seg0008_noisy.wav",
+        "speaker005_utt02_seg0016_noisy.wav",
+        "speaker004_utt02_seg0002_noisy.wav",
+        "speaker035_utt01_seg0006_noisy.wav",
+        "speaker017_utt01_seg0015_noisy.wav",
+        "speaker006_utt01_seg0002_noisy.wav",
+        "speaker002_utt01_seg0002_noisy.wav",
+        "speaker032_utt02_seg0004_noisy.wav",
+        "speaker026_utt01_seg0007_noisy.wav",
+        "speaker025_utt02_seg0003_noisy.wav",
+        "speaker033_utt02_seg0010_noisy.wav"
+      ],
+      "mean_effective_support": 2.848514898529935,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.3259620018865963,
+          "Noisy_only_gain": 0.9937704888710172
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.3189521828963594,
+          "Noisy_only_gain": 0.9941494598475075
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "references": [
+        "speaker003_utt02_seg0002_noisy.wav",
+        "speaker038_utt02_seg0016_noisy.wav",
+        "speaker005_utt02_seg0014_noisy.wav",
+        "speaker029_utt02_seg0007_noisy.wav",
+        "speaker020_utt02_seg0016_noisy.wav",
+        "speaker021_utt02_seg0005_noisy.wav",
+        "speaker027_utt01_seg0018_noisy.wav",
+        "speaker022_utt02_seg0004_noisy.wav",
+        "speaker024_utt01_seg0010_noisy.wav",
+        "speaker039_utt02_seg0012_noisy.wav",
+        "speaker032_utt01_seg0009_noisy.wav",
+        "speaker012_utt02_seg0020_noisy.wav",
+        "speaker009_utt02_seg0003_noisy.wav",
+        "speaker001_utt02_seg0002_noisy.wav",
+        "speaker034_utt01_seg0010_noisy.wav",
+        "speaker017_utt02_seg0004_noisy.wav",
+        "speaker004_utt02_seg0008_noisy.wav",
+        "speaker002_utt01_seg0001_noisy.wav"
+      ],
+      "mean_effective_support": 2.5826240325540772,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.21707227684535657,
+          "Noisy_only_gain": 0.9309700299233127
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.18276130466636165,
+          "Noisy_only_gain": 0.9304651732282102
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "references": [
+        "speaker001_utt02_seg0021_noisy.wav",
+        "speaker020_utt01_seg0011_noisy.wav",
+        "speaker023_utt02_seg0018_noisy.wav"
+      ],
+      "mean_effective_support": 1.199157450299991,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.007565085520051565,
+          "Noisy_only_gain": 0.7929598738293682
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.006499901919056012,
+          "Noisy_only_gain": 0.8170469057300166
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "references": [
+        "speaker018_utt02_seg0001_noisy.wav",
+        "speaker026_utt01_seg0006_noisy.wav",
+        "speaker012_utt01_seg0008_noisy.wav",
+        "speaker001_utt01_seg0013_noisy.wav",
+        "speaker023_utt02_seg0002_noisy.wav",
+        "speaker027_utt01_seg0008_noisy.wav",
+        "speaker038_utt02_seg0011_noisy.wav",
+        "speaker011_utt01_seg0013_noisy.wav",
+        "speaker029_utt01_seg0008_noisy.wav",
+        "speaker003_utt01_seg0018_noisy.wav",
+        "speaker020_utt01_seg0003_noisy.wav",
+        "speaker006_utt01_seg0015_noisy.wav",
+        "speaker019_utt02_seg0012_noisy.wav",
+        "speaker014_utt01_seg0016_noisy.wav",
+        "speaker032_utt02_seg0008_noisy.wav",
+        "speaker021_utt01_seg0003_noisy.wav",
+        "speaker002_utt01_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 4.332675109136178,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.37948511085307896,
+          "Noisy_only_gain": 0.9233092517214652
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.252593174668815,
+          "Noisy_only_gain": 0.9239938321319559
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "references": [
+        "speaker009_utt02_seg0002_noisy.wav",
+        "speaker023_utt01_seg0007_noisy.wav",
+        "speaker029_utt01_seg0001_noisy.wav",
+        "speaker031_utt02_seg0012_noisy.wav",
+        "speaker012_utt02_seg0024_noisy.wav",
+        "speaker032_utt02_seg0013_noisy.wav",
+        "speaker011_utt01_seg0001_noisy.wav",
+        "speaker038_utt01_seg0015_noisy.wav",
+        "speaker022_utt01_seg0003_noisy.wav",
+        "speaker024_utt02_seg0013_noisy.wav",
+        "speaker003_utt01_seg0004_noisy.wav",
+        "speaker030_utt02_seg0001_noisy.wav",
+        "speaker019_utt01_seg0001_noisy.wav",
+        "speaker018_utt01_seg0008_noisy.wav",
+        "speaker001_utt02_seg0007_noisy.wav",
+        "speaker033_utt01_seg0013_noisy.wav"
+      ],
+      "mean_effective_support": 2.2149688112280677,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.10576675901115122,
+          "Noisy_only_gain": 0.7052556583700745
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.07318263098031418,
+          "Noisy_only_gain": 0.7057267243760691
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "references": [
+        "speaker036_utt02_seg0002_noisy.wav",
+        "speaker004_utt02_seg0009_noisy.wav",
+        "speaker038_utt02_seg0001_noisy.wav",
+        "speaker003_utt01_seg0007_noisy.wav",
+        "speaker012_utt02_seg0025_noisy.wav",
+        "speaker024_utt02_seg0005_noisy.wav",
+        "speaker031_utt02_seg0002_noisy.wav",
+        "speaker005_utt01_seg0028_noisy.wav",
+        "speaker011_utt01_seg0020_noisy.wav",
+        "speaker029_utt02_seg0012_noisy.wav",
+        "speaker017_utt01_seg0005_noisy.wav",
+        "speaker035_utt02_seg0004_noisy.wav",
+        "speaker033_utt02_seg0011_noisy.wav",
+        "speaker025_utt02_seg0015_noisy.wav",
+        "speaker020_utt02_seg0017_noisy.wav",
+        "speaker021_utt01_seg0013_noisy.wav",
+        "speaker019_utt01_seg0015_noisy.wav"
+      ],
+      "mean_effective_support": 2.038659164841347,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.1312179414653965,
+          "Noisy_only_gain": 0.9250195221236979
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.09931906139541245,
+          "Noisy_only_gain": 0.9252876780803463
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "references": [
+        "speaker004_utt01_seg0007_noisy.wav",
+        "speaker024_utt01_seg0011_noisy.wav",
+        "speaker012_utt01_seg0022_noisy.wav",
+        "speaker025_utt02_seg0019_noisy.wav",
+        "speaker014_utt01_seg0002_noisy.wav",
+        "speaker029_utt01_seg0002_noisy.wav",
+        "speaker011_utt01_seg0003_noisy.wav",
+        "speaker033_utt01_seg0014_noisy.wav",
+        "speaker005_utt01_seg0015_noisy.wav",
+        "speaker028_utt01_seg0002_noisy.wav",
+        "speaker035_utt02_seg0011_noisy.wav",
+        "speaker019_utt01_seg0014_noisy.wav"
+      ],
+      "mean_effective_support": 2.8182766057920077,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.31664748435199125,
+          "Noisy_only_gain": 0.8596651631053795
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.29058167138212665,
+          "Noisy_only_gain": 0.8596231647190611
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "references": [
+        "speaker021_utt02_seg0007_noisy.wav",
+        "speaker018_utt02_seg0015_noisy.wav",
+        "speaker012_utt01_seg0021_noisy.wav",
+        "speaker001_utt01_seg0027_noisy.wav",
+        "speaker026_utt02_seg0010_noisy.wav",
+        "speaker005_utt02_seg0015_noisy.wav",
+        "speaker009_utt01_seg0018_noisy.wav"
+      ],
+      "mean_effective_support": 2.4714031002497086,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.22130974991666508,
+          "Noisy_only_gain": 0.9583304398567376
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.19262927240115196,
+          "Noisy_only_gain": 0.962944367521152
+        }
+      ]
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "references": [
+        "speaker031_utt01_seg0018_noisy.wav",
+        "speaker019_utt01_seg0006_noisy.wav",
+        "speaker001_utt02_seg0020_noisy.wav",
+        "speaker026_utt01_seg0028_noisy.wav",
+        "speaker024_utt02_seg0012_noisy.wav",
+        "speaker033_utt01_seg0021_noisy.wav",
+        "speaker036_utt01_seg0014_noisy.wav",
+        "speaker002_utt02_seg0012_noisy.wav",
+        "speaker035_utt02_seg0010_noisy.wav"
+      ],
+      "mean_effective_support": 2.209087592252366,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.20482969913329185,
+          "Noisy_only_gain": 0.893997265819443
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.17987138212680115,
+          "Noisy_only_gain": 0.8923088733184003
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "references": [
+        "speaker030_utt01_seg0018_noisy.wav",
+        "speaker018_utt01_seg0001_noisy.wav",
+        "speaker027_utt02_seg0007_noisy.wav",
+        "speaker036_utt01_seg0003_noisy.wav",
+        "speaker012_utt02_seg0019_noisy.wav",
+        "speaker001_utt01_seg0028_noisy.wav",
+        "speaker008_utt02_seg0006_noisy.wav",
+        "speaker005_utt01_seg0033_noisy.wav",
+        "speaker020_utt01_seg0013_noisy.wav",
+        "speaker017_utt02_seg0005_noisy.wav",
+        "speaker028_utt01_seg0020_noisy.wav",
+        "speaker022_utt01_seg0014_noisy.wav",
+        "speaker038_utt01_seg0012_noisy.wav",
+        "speaker002_utt02_seg0004_noisy.wav",
+        "speaker011_utt01_seg0010_noisy.wav"
+      ],
+      "mean_effective_support": 3.762101439082138,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.5565741247991475,
+          "Noisy_only_gain": 0.971478210543018
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.5279596181110608,
+          "Noisy_only_gain": 0.9720155410234198
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "references": [
+        "speaker017_utt02_seg0012_noisy.wav",
+        "speaker001_utt01_seg0023_noisy.wav",
+        "speaker020_utt01_seg0006_noisy.wav",
+        "speaker029_utt02_seg0017_noisy.wav",
+        "speaker032_utt02_seg0005_noisy.wav",
+        "speaker036_utt02_seg0009_noisy.wav",
+        "speaker003_utt02_seg0016_noisy.wav",
+        "speaker023_utt02_seg0017_noisy.wav",
+        "speaker012_utt01_seg0027_noisy.wav",
+        "speaker028_utt02_seg0005_noisy.wav",
+        "speaker009_utt02_seg0015_noisy.wav",
+        "speaker018_utt02_seg0005_noisy.wav",
+        "speaker026_utt02_seg0017_noisy.wav",
+        "speaker021_utt02_seg0010_noisy.wav",
+        "speaker035_utt01_seg0020_noisy.wav"
+      ],
+      "mean_effective_support": 4.37682509564293,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.623870249341008,
+          "Noisy_only_gain": 0.9730847474803687
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.5807944067011602,
+          "Noisy_only_gain": 0.9742279860645215
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "references": [
+        "speaker018_utt02_seg0001_noisy.wav",
+        "speaker025_utt01_seg0004_noisy.wav",
+        "speaker008_utt01_seg0018_noisy.wav",
+        "speaker026_utt01_seg0006_noisy.wav",
+        "speaker010_utt02_seg0003_noisy.wav",
+        "speaker038_utt02_seg0011_noisy.wav",
+        "speaker014_utt01_seg0016_noisy.wav",
+        "speaker001_utt01_seg0013_noisy.wav",
+        "speaker019_utt02_seg0012_noisy.wav",
+        "speaker027_utt01_seg0008_noisy.wav",
+        "speaker031_utt01_seg0008_noisy.wav",
+        "speaker021_utt01_seg0003_noisy.wav",
+        "speaker030_utt01_seg0011_noisy.wav",
+        "speaker003_utt02_seg0019_noisy.wav",
+        "speaker012_utt01_seg0008_noisy.wav",
+        "speaker005_utt01_seg0029_noisy.wav",
+        "speaker039_utt01_seg0011_noisy.wav",
+        "speaker002_utt01_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 5.115734280698565,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.3741776326121752,
+          "Noisy_only_gain": 0.9841707068398475
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.23953281926526848,
+          "Noisy_only_gain": 0.9833618520786959
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "references": [
+        "speaker012_utt01_seg0007_noisy.wav",
+        "speaker032_utt01_seg0006_noisy.wav",
+        "speaker029_utt01_seg0003_noisy.wav",
+        "speaker036_utt02_seg0004_noisy.wav",
+        "speaker023_utt01_seg0003_noisy.wav",
+        "speaker026_utt01_seg0015_noisy.wav",
+        "speaker021_utt01_seg0010_noisy.wav",
+        "speaker020_utt02_seg0019_noisy.wav",
+        "speaker018_utt02_seg0006_noisy.wav",
+        "speaker025_utt02_seg0002_noisy.wav",
+        "speaker001_utt01_seg0008_noisy.wav",
+        "speaker033_utt01_seg0009_noisy.wav",
+        "speaker003_utt02_seg0014_noisy.wav",
+        "speaker035_utt01_seg0007_noisy.wav",
+        "speaker034_utt02_seg0009_noisy.wav",
+        "speaker038_utt02_seg0013_noisy.wav"
+      ],
+      "mean_effective_support": 3.4745064556313494,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.3744393953746004,
+          "Noisy_only_gain": 1.0076929671399424
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.3261491872095869,
+          "Noisy_only_gain": 1.0096109643278202
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "references": [
+        "speaker004_utt01_seg0007_noisy.wav",
+        "speaker024_utt01_seg0011_noisy.wav",
+        "speaker012_utt01_seg0022_noisy.wav",
+        "speaker025_utt02_seg0019_noisy.wav",
+        "speaker017_utt02_seg0006_noisy.wav",
+        "speaker014_utt01_seg0002_noisy.wav",
+        "speaker029_utt01_seg0002_noisy.wav",
+        "speaker011_utt01_seg0003_noisy.wav",
+        "speaker028_utt01_seg0002_noisy.wav",
+        "speaker005_utt01_seg0015_noisy.wav",
+        "speaker021_utt01_seg0006_noisy.wav",
+        "speaker033_utt01_seg0014_noisy.wav",
+        "speaker035_utt02_seg0011_noisy.wav",
+        "speaker019_utt01_seg0014_noisy.wav",
+        "speaker031_utt02_seg0004_noisy.wav",
+        "speaker001_utt01_seg0014_noisy.wav"
+      ],
+      "mean_effective_support": 3.683134225091702,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.4793062867045444,
+          "Noisy_only_gain": 0.9891411821549825
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.43878965265508046,
+          "Noisy_only_gain": 0.9889333294725126
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0005_noisy.wav",
+        "speaker001_utt01_seg0009_noisy.wav",
+        "speaker012_utt02_seg0018_noisy.wav",
+        "speaker014_utt01_seg0014_noisy.wav",
+        "speaker038_utt01_seg0006_noisy.wav",
+        "speaker017_utt02_seg0003_noisy.wav",
+        "speaker019_utt01_seg0019_noisy.wav",
+        "speaker003_utt02_seg0020_noisy.wav",
+        "speaker008_utt01_seg0012_noisy.wav",
+        "speaker036_utt02_seg0012_noisy.wav",
+        "speaker026_utt02_seg0014_noisy.wav",
+        "speaker027_utt01_seg0002_noisy.wav",
+        "speaker024_utt02_seg0007_noisy.wav",
+        "speaker039_utt02_seg0005_noisy.wav",
+        "speaker009_utt02_seg0012_noisy.wav",
+        "speaker011_utt01_seg0019_noisy.wav"
+      ],
+      "mean_effective_support": 3.0251731799912025,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.36803685353405713,
+          "Noisy_only_gain": 0.9979160151149863
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.34450557278947674,
+          "Noisy_only_gain": 0.9988359169227233
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "references": [
+        "speaker026_utt01_seg0023_noisy.wav",
+        "speaker028_utt02_seg0007_noisy.wav",
+        "speaker001_utt02_seg0017_noisy.wav",
+        "speaker034_utt02_seg0011_noisy.wav",
+        "speaker004_utt01_seg0008_noisy.wav",
+        "speaker009_utt02_seg0013_noisy.wav",
+        "speaker023_utt02_seg0015_noisy.wav",
+        "speaker039_utt02_seg0011_noisy.wav",
+        "speaker032_utt01_seg0001_noisy.wav",
+        "speaker002_utt01_seg0006_noisy.wav",
+        "speaker025_utt02_seg0009_noisy.wav",
+        "speaker006_utt01_seg0010_noisy.wav",
+        "speaker005_utt02_seg0006_noisy.wav",
+        "speaker017_utt01_seg0009_noisy.wav",
+        "speaker029_utt01_seg0012_noisy.wav",
+        "speaker020_utt01_seg0008_noisy.wav",
+        "speaker031_utt02_seg0007_noisy.wav",
+        "speaker027_utt02_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 1.3908284787964247,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.018410377975441882,
+          "Noisy_only_gain": 0.8618636778213968
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.011610997165012321,
+          "Noisy_only_gain": 0.8619872562102654
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "references": [
+        "speaker019_utt01_seg0006_noisy.wav",
+        "speaker001_utt02_seg0020_noisy.wav",
+        "speaker026_utt02_seg0013_noisy.wav",
+        "speaker031_utt01_seg0018_noisy.wav",
+        "speaker002_utt02_seg0012_noisy.wav",
+        "speaker036_utt01_seg0014_noisy.wav",
+        "speaker020_utt01_seg0009_noisy.wav",
+        "speaker024_utt02_seg0012_noisy.wav",
+        "speaker005_utt01_seg0003_noisy.wav",
+        "speaker003_utt01_seg0013_noisy.wav",
+        "speaker008_utt01_seg0006_noisy.wav",
+        "speaker017_utt02_seg0010_noisy.wav",
+        "speaker033_utt01_seg0021_noisy.wav",
+        "speaker029_utt01_seg0011_noisy.wav",
+        "speaker012_utt02_seg0002_noisy.wav"
+      ],
+      "mean_effective_support": 4.1150248882679605,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.5532288644550596,
+          "Noisy_only_gain": 1.019897718745884
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.4928909032535844,
+          "Noisy_only_gain": 1.0208727953692585
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0003_noisy.wav",
+        "speaker006_utt02_seg0012_noisy.wav",
+        "speaker001_utt01_seg0007_noisy.wav",
+        "speaker026_utt02_seg0012_noisy.wav",
+        "speaker034_utt02_seg0003_noisy.wav",
+        "speaker009_utt02_seg0018_noisy.wav",
+        "speaker035_utt01_seg0010_noisy.wav",
+        "speaker022_utt01_seg0013_noisy.wav",
+        "speaker023_utt02_seg0014_noisy.wav",
+        "speaker021_utt01_seg0012_noisy.wav",
+        "speaker005_utt01_seg0013_noisy.wav",
+        "speaker025_utt02_seg0020_noisy.wav",
+        "speaker039_utt02_seg0008_noisy.wav",
+        "speaker020_utt01_seg0015_noisy.wav",
+        "speaker031_utt01_seg0013_noisy.wav",
+        "speaker032_utt02_seg0020_noisy.wav"
+      ],
+      "mean_effective_support": 2.2484539773727916,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.09999774973024034,
+          "Noisy_only_gain": 1.0295581118047858
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.06919547551878086,
+          "Noisy_only_gain": 1.0292103863666777
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "references": [
+        "speaker012_utt01_seg0006_noisy.wav",
+        "speaker030_utt01_seg0030_noisy.wav",
+        "speaker023_utt02_seg0008_noisy.wav",
+        "speaker020_utt02_seg0003_noisy.wav",
+        "speaker001_utt01_seg0029_noisy.wav",
+        "speaker017_utt01_seg0015_noisy.wav",
+        "speaker035_utt01_seg0006_noisy.wav",
+        "speaker004_utt02_seg0002_noisy.wav",
+        "speaker006_utt01_seg0002_noisy.wav",
+        "speaker026_utt01_seg0007_noisy.wav",
+        "speaker005_utt02_seg0016_noisy.wav",
+        "speaker032_utt02_seg0004_noisy.wav",
+        "speaker002_utt01_seg0002_noisy.wav",
+        "speaker025_utt02_seg0003_noisy.wav",
+        "speaker033_utt02_seg0010_noisy.wav"
+      ],
+      "mean_effective_support": 4.295760938527337,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.6216966752977217,
+          "Noisy_only_gain": 0.977183565433368
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.599386980422041,
+          "Noisy_only_gain": 0.9779008494976142
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0001_noisy.wav",
+        "speaker011_utt01_seg0001_noisy.wav",
+        "speaker024_utt02_seg0013_noisy.wav",
+        "speaker031_utt02_seg0012_noisy.wav",
+        "speaker023_utt01_seg0007_noisy.wav",
+        "speaker006_utt01_seg0013_noisy.wav",
+        "speaker001_utt02_seg0007_noisy.wav",
+        "speaker003_utt01_seg0004_noisy.wav",
+        "speaker009_utt02_seg0002_noisy.wav",
+        "speaker029_utt01_seg0001_noisy.wav",
+        "speaker032_utt02_seg0013_noisy.wav",
+        "speaker038_utt01_seg0015_noisy.wav",
+        "speaker028_utt01_seg0003_noisy.wav",
+        "speaker012_utt02_seg0024_noisy.wav",
+        "speaker005_utt02_seg0019_noisy.wav",
+        "speaker021_utt01_seg0020_noisy.wav",
+        "speaker022_utt01_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 3.652440225322039,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.24086316842621897,
+          "Noisy_only_gain": 1.0376468246495691
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.15689011505619313,
+          "Noisy_only_gain": 1.038091479259608
+        }
+      ]
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "references": [
+        "speaker005_utt02_seg0014_noisy.wav",
+        "speaker038_utt02_seg0016_noisy.wav",
+        "speaker003_utt02_seg0002_noisy.wav",
+        "speaker029_utt02_seg0007_noisy.wav",
+        "speaker020_utt02_seg0016_noisy.wav",
+        "speaker032_utt01_seg0009_noisy.wav",
+        "speaker022_utt02_seg0004_noisy.wav",
+        "speaker019_utt02_seg0005_noisy.wav",
+        "speaker027_utt01_seg0018_noisy.wav",
+        "speaker021_utt02_seg0005_noisy.wav",
+        "speaker012_utt02_seg0020_noisy.wav",
+        "speaker034_utt01_seg0010_noisy.wav",
+        "speaker001_utt02_seg0002_noisy.wav",
+        "speaker017_utt02_seg0004_noisy.wav",
+        "speaker004_utt02_seg0008_noisy.wav",
+        "speaker033_utt02_seg0009_noisy.wav",
+        "speaker009_utt02_seg0003_noisy.wav",
+        "speaker002_utt01_seg0001_noisy.wav"
+      ],
+      "mean_effective_support": 2.460133708697656,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.18789043873300598,
+          "Noisy_only_gain": 1.009111124173488
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.16059099123977577,
+          "Noisy_only_gain": 1.0099152171811303
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "references": [
+        "speaker005_utt02_seg0014_noisy.wav",
+        "speaker038_utt02_seg0016_noisy.wav",
+        "speaker020_utt02_seg0016_noisy.wav",
+        "speaker003_utt02_seg0002_noisy.wav",
+        "speaker022_utt02_seg0004_noisy.wav",
+        "speaker012_utt02_seg0020_noisy.wav",
+        "speaker024_utt01_seg0010_noisy.wav",
+        "speaker039_utt02_seg0012_noisy.wav",
+        "speaker027_utt01_seg0018_noisy.wav",
+        "speaker032_utt01_seg0009_noisy.wav",
+        "speaker001_utt02_seg0002_noisy.wav",
+        "speaker004_utt02_seg0008_noisy.wav",
+        "speaker034_utt01_seg0010_noisy.wav",
+        "speaker017_utt02_seg0004_noisy.wav",
+        "speaker033_utt02_seg0009_noisy.wav",
+        "speaker009_utt02_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 2.4749392213641355,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.16594356763066848,
+          "Noisy_only_gain": 0.9594919983038164
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.1341260578937062,
+          "Noisy_only_gain": 0.9582286797796262
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "references": [
+        "speaker008_utt01_seg0018_noisy.wav",
+        "speaker023_utt02_seg0002_noisy.wav",
+        "speaker012_utt01_seg0008_noisy.wav",
+        "speaker003_utt01_seg0018_noisy.wav",
+        "speaker038_utt02_seg0011_noisy.wav",
+        "speaker025_utt01_seg0004_noisy.wav",
+        "speaker006_utt01_seg0015_noisy.wav",
+        "speaker029_utt01_seg0008_noisy.wav",
+        "speaker035_utt01_seg0001_noisy.wav",
+        "speaker017_utt01_seg0012_noisy.wav",
+        "speaker011_utt01_seg0013_noisy.wav",
+        "speaker020_utt01_seg0003_noisy.wav",
+        "speaker032_utt02_seg0008_noisy.wav",
+        "speaker026_utt01_seg0006_noisy.wav",
+        "speaker033_utt01_seg0015_noisy.wav",
+        "speaker030_utt01_seg0011_noisy.wav",
+        "speaker039_utt01_seg0011_noisy.wav"
+      ],
+      "mean_effective_support": 4.2763053064509045,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.34815250428803934,
+          "Noisy_only_gain": 0.9612486932675038
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.23002832392387812,
+          "Noisy_only_gain": 0.9618196246559525
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "references": [
+        "speaker039_utt01_seg0006_noisy.wav",
+        "speaker032_utt01_seg0006_noisy.wav",
+        "speaker029_utt01_seg0003_noisy.wav",
+        "speaker019_utt02_seg0001_noisy.wav",
+        "speaker036_utt02_seg0004_noisy.wav",
+        "speaker023_utt01_seg0003_noisy.wav",
+        "speaker001_utt01_seg0008_noisy.wav",
+        "speaker020_utt02_seg0019_noisy.wav",
+        "speaker012_utt02_seg0010_noisy.wav",
+        "speaker003_utt02_seg0014_noisy.wav",
+        "speaker025_utt02_seg0002_noisy.wav",
+        "speaker033_utt01_seg0009_noisy.wav",
+        "speaker035_utt01_seg0007_noisy.wav",
+        "speaker021_utt01_seg0010_noisy.wav",
+        "speaker018_utt02_seg0006_noisy.wav",
+        "speaker038_utt02_seg0013_noisy.wav"
+      ],
+      "mean_effective_support": 2.6340777715319006,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.2528372520222255,
+          "Noisy_only_gain": 0.9899533056555956
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.22325945516885623,
+          "Noisy_only_gain": 0.9969349032109597
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "references": [
+        "speaker026_utt01_seg0023_noisy.wav",
+        "speaker028_utt02_seg0007_noisy.wav",
+        "speaker004_utt01_seg0008_noisy.wav",
+        "speaker034_utt02_seg0011_noisy.wav",
+        "speaker023_utt02_seg0015_noisy.wav",
+        "speaker009_utt02_seg0013_noisy.wav",
+        "speaker039_utt02_seg0011_noisy.wav",
+        "speaker032_utt01_seg0001_noisy.wav",
+        "speaker025_utt02_seg0009_noisy.wav",
+        "speaker035_utt02_seg0005_noisy.wav",
+        "speaker006_utt01_seg0010_noisy.wav",
+        "speaker002_utt01_seg0006_noisy.wav",
+        "speaker005_utt02_seg0006_noisy.wav",
+        "speaker036_utt01_seg0026_noisy.wav",
+        "speaker012_utt01_seg0020_noisy.wav",
+        "speaker029_utt01_seg0012_noisy.wav",
+        "speaker017_utt01_seg0009_noisy.wav",
+        "speaker031_utt02_seg0007_noisy.wav",
+        "speaker027_utt02_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 1.4017245995062908,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.01837409545217063,
+          "Noisy_only_gain": 1.0526171237051862
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.012271900090483685,
+          "Noisy_only_gain": 1.0520703160547453
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "references": [
+        "speaker021_utt02_seg0010_noisy.wav",
+        "speaker020_utt01_seg0006_noisy.wav",
+        "speaker017_utt02_seg0012_noisy.wav",
+        "speaker030_utt02_seg0016_noisy.wav",
+        "speaker005_utt02_seg0017_noisy.wav",
+        "speaker003_utt02_seg0016_noisy.wav",
+        "speaker032_utt02_seg0005_noisy.wav",
+        "speaker035_utt01_seg0020_noisy.wav",
+        "speaker036_utt02_seg0009_noisy.wav",
+        "speaker039_utt02_seg0014_noisy.wav",
+        "speaker027_utt02_seg0010_noisy.wav",
+        "speaker006_utt01_seg0008_noisy.wav",
+        "speaker034_utt02_seg0005_noisy.wav",
+        "speaker022_utt01_seg0008_noisy.wav",
+        "speaker018_utt02_seg0005_noisy.wav",
+        "speaker011_utt02_seg0002_noisy.wav"
+      ],
+      "mean_effective_support": 4.529075372272962,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.6925631475788216,
+          "Noisy_only_gain": 0.9801417276711342
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.6721890912731467,
+          "Noisy_only_gain": 0.9799917473385077
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "references": [
+        "speaker012_utt02_seg0025_noisy.wav",
+        "speaker036_utt02_seg0002_noisy.wav",
+        "speaker001_utt01_seg0003_noisy.wav",
+        "speaker038_utt02_seg0001_noisy.wav",
+        "speaker024_utt02_seg0005_noisy.wav",
+        "speaker004_utt02_seg0009_noisy.wav",
+        "speaker005_utt01_seg0028_noisy.wav",
+        "speaker031_utt02_seg0002_noisy.wav",
+        "speaker006_utt02_seg0004_noisy.wav",
+        "speaker029_utt02_seg0012_noisy.wav",
+        "speaker017_utt01_seg0005_noisy.wav",
+        "speaker034_utt01_seg0013_noisy.wav",
+        "speaker035_utt02_seg0004_noisy.wav",
+        "speaker008_utt01_seg0008_noisy.wav",
+        "speaker020_utt02_seg0017_noisy.wav",
+        "speaker030_utt02_seg0007_noisy.wav",
+        "speaker021_utt01_seg0013_noisy.wav",
+        "speaker019_utt01_seg0015_noisy.wav"
+      ],
+      "mean_effective_support": 2.1339456267257124,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.156507126249301,
+          "Noisy_only_gain": 0.9818272609712378
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.12185172442841205,
+          "Noisy_only_gain": 0.9823780278779723
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "references": [
+        "speaker001_utt01_seg0030_noisy.wav",
+        "speaker012_utt02_seg0004_noisy.wav",
+        "speaker010_utt02_seg0016_noisy.wav",
+        "speaker038_utt01_seg0007_noisy.wav",
+        "speaker026_utt02_seg0021_noisy.wav",
+        "speaker006_utt01_seg0006_noisy.wav",
+        "speaker028_utt01_seg0001_noisy.wav",
+        "speaker003_utt02_seg0021_noisy.wav",
+        "speaker019_utt01_seg0005_noisy.wav",
+        "speaker008_utt01_seg0001_noisy.wav",
+        "speaker030_utt02_seg0004_noisy.wav",
+        "speaker032_utt01_seg0013_noisy.wav",
+        "speaker004_utt01_seg0006_noisy.wav",
+        "speaker014_utt01_seg0003_noisy.wav"
+      ],
+      "mean_effective_support": 2.322237960392094,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.20300477415887447,
+          "Noisy_only_gain": 1.2430361366851754
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.1921359952298463,
+          "Noisy_only_gain": 1.2447359285474922
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "references": [
+        "speaker026_utt01_seg0028_noisy.wav",
+        "speaker019_utt01_seg0006_noisy.wav",
+        "speaker031_utt01_seg0018_noisy.wav",
+        "speaker001_utt02_seg0020_noisy.wav",
+        "speaker002_utt02_seg0012_noisy.wav",
+        "speaker011_utt01_seg0008_noisy.wav",
+        "speaker020_utt01_seg0009_noisy.wav",
+        "speaker038_utt02_seg0004_noisy.wav",
+        "speaker008_utt01_seg0006_noisy.wav",
+        "speaker005_utt02_seg0002_noisy.wav",
+        "speaker033_utt01_seg0021_noisy.wav",
+        "speaker024_utt02_seg0012_noisy.wav",
+        "speaker029_utt01_seg0011_noisy.wav",
+        "speaker012_utt02_seg0002_noisy.wav"
+      ],
+      "mean_effective_support": 3.551951181970441,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.46066619308445633,
+          "Noisy_only_gain": 1.0325458638470373
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.4103571457002299,
+          "Noisy_only_gain": 1.0319719905512652
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "references": [
+        "speaker019_utt02_seg0011_noisy.wav",
+        "speaker001_utt02_seg0004_noisy.wav",
+        "speaker032_utt02_seg0015_noisy.wav",
+        "speaker005_utt01_seg0022_noisy.wav",
+        "speaker004_utt01_seg0012_noisy.wav",
+        "speaker038_utt02_seg0005_noisy.wav",
+        "speaker010_utt02_seg0007_noisy.wav",
+        "speaker008_utt01_seg0015_noisy.wav",
+        "speaker011_utt02_seg0023_noisy.wav",
+        "speaker034_utt02_seg0019_noisy.wav",
+        "speaker027_utt01_seg0006_noisy.wav",
+        "speaker039_utt01_seg0002_noisy.wav",
+        "speaker028_utt01_seg0014_noisy.wav",
+        "speaker035_utt01_seg0022_noisy.wav",
+        "speaker036_utt01_seg0027_noisy.wav",
+        "speaker002_utt02_seg0006_noisy.wav",
+        "speaker012_utt02_seg0014_noisy.wav"
+      ],
+      "mean_effective_support": 2.2486893822081897,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.1702647785971502,
+          "Noisy_only_gain": 0.9841176517864059
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.14660654112027013,
+          "Noisy_only_gain": 0.9858974152096517
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "references": [
+        "speaker030_utt02_seg0001_noisy.wav",
+        "speaker024_utt02_seg0013_noisy.wav",
+        "speaker031_utt02_seg0012_noisy.wav",
+        "speaker003_utt01_seg0004_noisy.wav",
+        "speaker011_utt01_seg0001_noisy.wav",
+        "speaker006_utt01_seg0013_noisy.wav",
+        "speaker023_utt01_seg0007_noisy.wav",
+        "speaker001_utt02_seg0007_noisy.wav",
+        "speaker032_utt02_seg0013_noisy.wav",
+        "speaker029_utt01_seg0001_noisy.wav",
+        "speaker022_utt01_seg0003_noisy.wav",
+        "speaker009_utt02_seg0002_noisy.wav",
+        "speaker039_utt02_seg0009_noisy.wav",
+        "speaker020_utt02_seg0002_noisy.wav"
+      ],
+      "mean_effective_support": 3.071636536844324,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.1494459961568525,
+          "Noisy_only_gain": 0.9824272614610334
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.10641314807538084,
+          "Noisy_only_gain": 0.983296459718303
+        }
+      ]
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "references": [
+        "speaker030_utt01_seg0018_noisy.wav",
+        "speaker036_utt01_seg0003_noisy.wav",
+        "speaker003_utt02_seg0006_noisy.wav",
+        "speaker001_utt01_seg0028_noisy.wav",
+        "speaker012_utt01_seg0001_noisy.wav",
+        "speaker025_utt01_seg0006_noisy.wav",
+        "speaker005_utt01_seg0033_noisy.wav",
+        "speaker032_utt01_seg0015_noisy.wav",
+        "speaker008_utt02_seg0006_noisy.wav",
+        "speaker023_utt02_seg0019_noisy.wav",
+        "speaker013_utt02_seg0013_noisy.wav",
+        "speaker018_utt01_seg0001_noisy.wav",
+        "speaker028_utt01_seg0020_noisy.wav",
+        "speaker017_utt02_seg0005_noisy.wav",
+        "speaker006_utt02_seg0009_noisy.wav",
+        "speaker011_utt01_seg0010_noisy.wav"
+      ],
+      "mean_effective_support": 4.985935437468218,
+      "recipes": [
+        {
+          "uncertainty_penalty": 1.0,
+          "mean_confidence": 0.7648583138714344,
+          "Noisy_only_gain": 0.977742181054648
+        },
+        {
+          "uncertainty_penalty": 3.0,
+          "mean_confidence": 0.7240754999492135,
+          "Noisy_only_gain": 0.9774376063810352
+        }
+      ]
+    }
+  ],
+  "seconds": 42.99105954170227
+}

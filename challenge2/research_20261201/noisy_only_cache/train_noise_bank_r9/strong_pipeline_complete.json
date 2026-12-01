@@ -1,0 +1,6 @@
+{
+  "complete": true,
+  "neural_stage_skipped": false,
+  "provided_clean_use": "Separate post-output numerical scoring only",
+  "routing": "Noisy-only correlation >= .9; fallback globally fixed 3.6509 candidate"
+}

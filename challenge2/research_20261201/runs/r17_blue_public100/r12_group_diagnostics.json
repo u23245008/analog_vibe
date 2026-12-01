@@ -1,0 +1,50 @@
+{
+  "candidate": "r17_blue_public100",
+  "baseline": "r11_joint_r11",
+  "provided_clean_waveforms_read": false,
+  "input_use": "Completed numerical scores and frozen Noisy-only match groups; analysis only",
+  "inference_or_training_uses_these_score_groups": false,
+  "limitation": "Template-unmatched is not synonymous with an unseen noise category; no hidden-test performance is inferred",
+  "groups": {
+    "all": {
+      "files": 164,
+      "mean_pesq_wb": 3.6831892379900304,
+      "mean_snr_db": 20.360921414634888,
+      "mean_pesq_delta": -0.006803876016198135,
+      "min_pesq_wb": 1.7995398044586182,
+      "lowest_10pct_mean_pesq": 2.4868492939892937,
+      "improved_over_005": 18,
+      "declined_over_005": 31
+    },
+    "previously_declined_8": {
+      "files": 8,
+      "mean_pesq_wb": 3.480847716331482,
+      "mean_snr_db": 20.587452859184246,
+      "mean_pesq_delta": 0.10710683465003967,
+      "min_pesq_wb": 2.6614580154418945,
+      "lowest_10pct_mean_pesq": 2.6614580154418945,
+      "improved_over_005": 2,
+      "declined_over_005": 1
+    },
+    "baseline_lowest_33": {
+      "files": 33,
+      "mean_pesq_wb": 2.831054839220914,
+      "mean_snr_db": 16.422180354570376,
+      "mean_pesq_delta": 0.08283739378958037,
+      "min_pesq_wb": 1.7995398044586182,
+      "lowest_10pct_mean_pesq": 2.0867313146591187,
+      "improved_over_005": 5,
+      "declined_over_005": 1
+    },
+    "no_confident_template_match_109": {
+      "files": 109,
+      "mean_pesq_wb": 3.585606437210643,
+      "mean_snr_db": 19.096331858926565,
+      "mean_pesq_delta": 0.04148149927821728,
+      "min_pesq_wb": 2.0315842628479004,
+      "lowest_10pct_mean_pesq": 2.431690671227195,
+      "improved_over_005": 14,
+      "declined_over_005": 2
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "r5_loco_diverse5",
+  "parents": [
+    "r4_loco_dns",
+    "r4_loco_dns_polarity",
+    "r4_loco_ctx500",
+    "r5_loco_shared",
+    "r5_loco_preemph25"
+  ],
+  "weights": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ]
+}

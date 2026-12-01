@@ -1,0 +1,8 @@
+espnet: '202304'
+files:
+  model_file: exp_vctk_dns20/enh_train_enh_bsrnn_large_double_noncausal_raw/98epoch.pth
+python: "3.8.16 (default, Mar  2 2023, 03:21:46) \n[GCC 11.2.0]"
+timestamp: 1722936461.368898
+torch: 2.0.1+cu118
+yaml_files:
+  train_config: exp_vctk_dns20/enh_train_enh_bsrnn_large_double_noncausal_raw/config.yaml

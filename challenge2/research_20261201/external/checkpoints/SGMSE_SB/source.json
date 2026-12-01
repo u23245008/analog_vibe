@@ -1,0 +1,9 @@
+{
+  "url": "https://www2.informatik.uni-hamburg.de/sp/audio/publications/lipdiffuser/checkpoints/SB_VB-DMD_EARS-WHAM_900k.pt",
+  "sha256": "e9d6a9a5245d99938bf46d738e14bf60438e843a7da937a107b620cf099dc6c0",
+  "bytes": 1312970335,
+  "public_code_revision": "1961cf4483e37df1bb92ccf0eb8b28bf6f44cb0e",
+  "provided_clean_used": false,
+  "external_audio_downloaded": false,
+  "load": "weights_only=True; data class allowlisted as inert placeholder, never instantiated"
+}

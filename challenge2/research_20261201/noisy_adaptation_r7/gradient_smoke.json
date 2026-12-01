@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "provided_clean_used": false,
+  "validation_audio_used": false,
+  "optimizer_update_or_checkpoint_saved": false,
+  "parameters": 22087196,
+  "crop_samples": 16384,
+  "batch": 1,
+  "finite_loss": 0.3967400789260864,
+  "finite_gradient_norm_before_clip": 1.7578749656677246,
+  "forward_backward_seconds_under_concurrent_teacher_load": 23.76271915435791
+}

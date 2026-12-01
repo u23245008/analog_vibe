@@ -1,0 +1,147 @@
+{
+  "repository": "https://github.com/sp-uhh/sgmse",
+  "revision": "1961cf4483e37df1bb92ccf0eb8b28bf6f44cb0e",
+  "files": [
+    {
+      "file": "LICENSE",
+      "sha256": "8748956d2e5afe9dfc8311188b4119dacc7c5293b0561e7cca7a21cf80e54caa",
+      "bytes": 1101
+    },
+    {
+      "file": "README.md",
+      "sha256": "e6a92d2a863665bd556bd65b19d831510db45b0b141a49bedc75dd3aab77e47d",
+      "bytes": 13300
+    },
+    {
+      "file": "enhancement.py",
+      "sha256": "01a764f278fbb21b882a6d1c973b88e22ce6829b11d4ec6963c439044d754c69",
+      "bytes": 4305
+    },
+    {
+      "file": "sgmse/__init__.py",
+      "sha256": "3ebbb4065141012142168ecc70776886d2a452d80c3c3c1b19fc94665136fd5c",
+      "bytes": 21
+    },
+    {
+      "file": "sgmse/backbones/__init__.py",
+      "sha256": "345d30172586d9bc866e167b44642fb3d8af793ec53fe85112972c75badedca0",
+      "bytes": 238
+    },
+    {
+      "file": "sgmse/backbones/dcunet.py",
+      "sha256": "7820bc595acce30b7cb98d2c9c808f1d2a041e1e3c74770c09345fb8d9b79e5d",
+      "bytes": 26148
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp.py",
+      "sha256": "0201122482f0a9b1deb7de6cad8a201d08695c9ec3634991b54913b221fa4c28",
+      "bytes": 16897
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_48k.py",
+      "sha256": "3448d346920d7b8fe4c7e9d3125e1f6875b1476fe2d0a5d051ba9c80f1f18dab",
+      "bytes": 17210
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/layers.py",
+      "sha256": "1bc76e88c0f599016f1add9adb3646d922f1ecb10cbbd1876d05b82060ad568a",
+      "bytes": 22579
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/layerspp.py",
+      "sha256": "55714531661209ede4c30df64f8660abcf21addc09d6ccf947911dd7e8e8da50",
+      "bytes": 9001
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/normalization.py",
+      "sha256": "0195a2f50be2df649e823a6a2bda91090d54f6c7ab480bbda99376898395c447",
+      "bytes": 7657
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/op/__init__.py",
+      "sha256": "385ed65df84a4d59caf7d3f1d7611fa77ee46cc880e5bb080cf4096cbcc104e8",
+      "bytes": 74
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/op/upfirdn2d.py",
+      "sha256": "719d80648bb27435e0f76c0e33e6845d0ae9ccf0fafbd0fde953121bc8d2990d",
+      "bytes": 5963
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/op/upfirdn2d_native.py",
+      "sha256": "141d9338787b06014813583dd3fd848637190908c8eb3c687d39799e1ac13e98",
+      "bytes": 1663
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/up_or_down_sampling.py",
+      "sha256": "60fcb69165ab6990676c3d232e7bed936c6b9330e1ff8d59f48293a84784649c",
+      "bytes": 8901
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_utils/utils.py",
+      "sha256": "3d335173d3a8dbc54535677915ff6a173e621c9f8df9b60ae3f4152822d39934",
+      "bytes": 5608
+    },
+    {
+      "file": "sgmse/backbones/ncsnpp_v2.py",
+      "sha256": "53e83bccd8fb00ea6afc4f5433c79c94137763bf8fd103c8d26d680ad23631c3",
+      "bytes": 15820
+    },
+    {
+      "file": "sgmse/backbones/shared.py",
+      "sha256": "fa84028375eeaf86ec3d846322c236e704a4a45cdf0f7d0d07d958c613a26917",
+      "bytes": 4879
+    },
+    {
+      "file": "sgmse/data_module.py",
+      "sha256": "0afe4b3a3ee152925aa1a9836ffa1222288df17773c57ffe630253c3c9f9f889",
+      "bytes": 10807
+    },
+    {
+      "file": "sgmse/model.py",
+      "sha256": "ed7b959bfa2c589f9eef2c9b5076712323db5ee28f5b8c9e21b8c6f8ebbb0ce5",
+      "bytes": 21011
+    },
+    {
+      "file": "sgmse/sampling/__init__.py",
+      "sha256": "6bf715175629f024835b013884d3e1d0d0aeb89b486e7643c73e38e8a55a306a",
+      "bytes": 10741
+    },
+    {
+      "file": "sgmse/sampling/correctors.py",
+      "sha256": "5253b099827b913e5200fe6326c9759a991d673754cbc2436906824aa6f7a289",
+      "bytes": 3019
+    },
+    {
+      "file": "sgmse/sampling/predictors.py",
+      "sha256": "85819b1cfb4e853b92858803beae63a6c287a1efa84cd71c95a070ff8be342e1",
+      "bytes": 2309
+    },
+    {
+      "file": "sgmse/sdes.py",
+      "sha256": "40d7bbd9cfec79a66eedbd55283be2fc67ec6b3eb5668611994cf870690bf3e4",
+      "bytes": 11732
+    },
+    {
+      "file": "sgmse/util/inference.py",
+      "sha256": "c43dbc31d3d01f8f0a714031ab15ef42006a159ed9857c4478cb595f4344a8eb",
+      "bytes": 1804
+    },
+    {
+      "file": "sgmse/util/other.py",
+      "sha256": "092efb6e7da82d11c0afa555e5b124dd950e1216237e1c165a3aea8d4551ffd0",
+      "bytes": 4192
+    },
+    {
+      "file": "sgmse/util/registry.py",
+      "sha256": "89dc143d28c450a8f8c1edb65ee38662f0958ed1fd6fc1875093787165fb2a9a",
+      "bytes": 1247
+    },
+    {
+      "file": "sgmse/util/tensors.py",
+      "sha256": "bb6264d7aa45000997d804273e1b952cdf28f61000b46113f7ef284f939e4c49",
+      "bytes": 652
+    }
+  ],
+  "downloaded_audio": false
+}

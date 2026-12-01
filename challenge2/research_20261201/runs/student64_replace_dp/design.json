@@ -1,0 +1,11 @@
+{
+  "name": "student64_replace_dp",
+  "parents": [
+    "student64_replace",
+    "dpdf8"
+  ],
+  "weights": [
+    0.9,
+    0.1
+  ]
+}

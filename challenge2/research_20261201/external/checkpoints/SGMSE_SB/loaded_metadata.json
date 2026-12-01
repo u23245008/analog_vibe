@@ -1,0 +1,74 @@
+{
+  "keys": [
+    "epoch",
+    "global_step",
+    "pytorch-lightning_version",
+    "state_dict",
+    "loops",
+    "callbacks",
+    "optimizer_states",
+    "lr_schedulers",
+    "hparams_name",
+    "hyper_parameters",
+    "ema"
+  ],
+  "hparams": {
+    "backbone": "ncsnpp_v2",
+    "sde": "sbve",
+    "lr": 0.0001,
+    "ema_decay": 0.999,
+    "t_eps": 0.03,
+    "num_eval_files": 20,
+    "loss_type": "data_prediction",
+    "loss_weighting": "sigma^2",
+    "network_scaling": null,
+    "c_in": "1",
+    "c_out": "1",
+    "c_skip": "0",
+    "sigma_data": 0.1,
+    "l1_weight": 0.001,
+    "pesq_weight": 0.0,
+    "sr": 16000,
+    "N": 50,
+    "k": 2.6,
+    "c": 0.4,
+    "eps": 1e-08,
+    "sampler_type": "ode",
+    "nf": 128,
+    "ch_mult": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "num_res_blocks": 2,
+    "attn_resolutions": [
+      16
+    ],
+    "base_dir": "/data3/databases",
+    "format": "ears-wham+vb-dmd",
+    "batch_size": 16,
+    "n_fft": 510,
+    "hop_length": 128,
+    "num_frames": 256,
+    "window": "hann",
+    "num_workers": 4,
+    "dummy": false,
+    "spec_factor": 0.15,
+    "spec_abs_exponent": 0.5,
+    "normalize": "noisy",
+    "transform_type": "exponent"
+  },
+  "ema_keys": [
+    "decay",
+    "num_updates",
+    "shadow_params",
+    "collected_params"
+  ],
+  "unsafe_globals": [
+    "sgmse.data_module.SpecsDataModule"
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "complete": true,
+  "provided_clean_used": false,
+  "rows": [
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "mean_gate": 0.008090940850012059,
+      "active_gate_fraction": 0.035725395047903445
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "mean_gate": 0.11698495294953587,
+      "active_gate_fraction": 0.2996661274936751
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "mean_gate": 0.02737858519250983,
+      "active_gate_fraction": 0.10446476711874249
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "mean_gate": 3.662959828543242e-05,
+      "active_gate_fraction": 0.00019182116046617727
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "mean_gate": 0.011067094894261876,
+      "active_gate_fraction": 0.04952096553440338
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "mean_gate": 0.08102224799549727,
+      "active_gate_fraction": 0.23988532205217536
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "mean_gate": 0.02944423148110736,
+      "active_gate_fraction": 0.1288467919207001
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "mean_gate": 0.009550926820707838,
+      "active_gate_fraction": 0.049837211231388165
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "mean_gate": 0.01356953530342309,
+      "active_gate_fraction": 0.050013479324789514
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "mean_gate": 0.03188885038425257,
+      "active_gate_fraction": 0.1432696694454813
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "mean_gate": 0.0031722366472429404,
+      "active_gate_fraction": 0.013204553938036582
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "mean_gate": 0.019856877796761232,
+      "active_gate_fraction": 0.08905167765750073
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "mean_gate": 0.009370045595566607,
+      "active_gate_fraction": 0.042143627389987975
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "mean_gate": 0.03134932077923184,
+      "active_gate_fraction": 0.12504665920119448
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "mean_gate": 0.0051608093649118,
+      "active_gate_fraction": 0.027191945585002694
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "mean_gate": 0.17132925283622596,
+      "active_gate_fraction": 0.39809112023557713
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "mean_gate": 0.1618518156286881,
+      "active_gate_fraction": 0.35542905727676166
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "mean_gate": 0.007531754868511008,
+      "active_gate_fraction": 0.04117933723196881
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "mean_gate": 0.02040839633495957,
+      "active_gate_fraction": 0.07544274397577869
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "mean_gate": 0.16564673897301843,
+      "active_gate_fraction": 0.38394819791796275
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "mean_gate": 0.014631345109381418,
+      "active_gate_fraction": 0.06582057981834018
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "mean_gate": 0.030966033371604043,
+      "active_gate_fraction": 0.10446476711874249
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "mean_gate": 0.00043933430197526396,
+      "active_gate_fraction": 0.0025455186429430552
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "mean_gate": 0.09284588402034304,
+      "active_gate_fraction": 0.23225395047903447
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "mean_gate": 0.05878122235505206,
+      "active_gate_fraction": 0.15666604454398408
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "mean_gate": 0.025475994098990942,
+      "active_gate_fraction": 0.0971029820413919
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "mean_gate": 0.024588188141482524,
+      "active_gate_fraction": 0.1082856372610012
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "mean_gate": 0.12568193673199665,
+      "active_gate_fraction": 0.3300568205383435
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "mean_gate": 0.015094681598725485,
+      "active_gate_fraction": 0.0652347476255651
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "mean_gate": 0.03313412306336997,
+      "active_gate_fraction": 0.07503836423209323
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "mean_gate": 0.033926285016879644,
+      "active_gate_fraction": 0.12840093733150845
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "mean_gate": 0.027060846777076746,
+      "active_gate_fraction": 0.11928165567583261
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "mean_gate": 0.02025041411964011,
+      "active_gate_fraction": 0.08678092986603625
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "mean_gate": 0.011039625849977993,
+      "active_gate_fraction": 0.04745759197046991
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "mean_gate": 0.01086119473255627,
+      "active_gate_fraction": 0.042708722160009954
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "mean_gate": 8.04174068640021e-05,
+      "active_gate_fraction": 0.0005599104143337066
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "mean_gate": 0.036254250265108236,
+      "active_gate_fraction": 0.14728236074820622
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "mean_gate": 0.014240200166519376,
+      "active_gate_fraction": 0.07104122599643316
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "mean_gate": 0.0956358255993248,
+      "active_gate_fraction": 0.27423167848699764
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "mean_gate": 0.01924440217875318,
+      "active_gate_fraction": 0.10095495831778027
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "mean_gate": 0.011138975500616561,
+      "active_gate_fraction": 0.05798701837335656
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "mean_gate": 0.0451539467262042,
+      "active_gate_fraction": 0.2031645307121231
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "mean_gate": 0.2281565455149476,
+      "active_gate_fraction": 0.5545860810418481
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "mean_gate": 0.17587040950935334,
+      "active_gate_fraction": 0.4950489403176973
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "mean_gate": 0.014934374599108645,
+      "active_gate_fraction": 0.07738169300319356
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "mean_gate": 0.11268874826784878,
+      "active_gate_fraction": 0.3824810252581809
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "mean_gate": 0.0016564411278648717,
+      "active_gate_fraction": 0.00978287918377504
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "mean_gate": 0.000807917937932908,
+      "active_gate_fraction": 0.0042667247314503755
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "mean_gate": 0.008500379169123728,
+      "active_gate_fraction": 0.04168740408941977
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "mean_gate": 0.0030798892092681477,
+      "active_gate_fraction": 0.01318381651528348
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "mean_gate": 0.03629537327144404,
+      "active_gate_fraction": 0.14099892165401684
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "mean_gate": 0.0004899538763463085,
+      "active_gate_fraction": 0.002965451453693335
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "mean_gate": 0.02606214683428256,
+      "active_gate_fraction": 0.12028223632366969
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "mean_gate": 0.11684959048918112,
+      "active_gate_fraction": 0.3246132470656547
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "mean_gate": 0.0825476399703918,
+      "active_gate_fraction": 0.2517678652897018
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "mean_gate": 0.1035384014422546,
+      "active_gate_fraction": 0.2701826966944548
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "mean_gate": 0.262761537353319,
+      "active_gate_fraction": 0.5175438596491229
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "mean_gate": 0.03863752103438837,
+      "active_gate_fraction": 0.1566971506781137
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "mean_gate": 0.08467993665613706,
+      "active_gate_fraction": 0.23599705528596907
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "mean_gate": 0.06842125076480784,
+      "active_gate_fraction": 0.24882833561444984
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "mean_gate": 0.1731873189180618,
+      "active_gate_fraction": 0.4877545518642943
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "mean_gate": 0.11133804152414167,
+      "active_gate_fraction": 0.3212434158682759
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "mean_gate": 0.03219808169971502,
+      "active_gate_fraction": 0.12209157645887769
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "mean_gate": 0.004847554184761899,
+      "active_gate_fraction": 0.01797934552693791
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "mean_gate": 4.5981182708127405e-06,
+      "active_gate_fraction": 0.0
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "mean_gate": 0.06674974754141556,
+      "active_gate_fraction": 0.26252540334287255
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "mean_gate": 0.16984463193178834,
+      "active_gate_fraction": 0.43434013520799636
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "mean_gate": 0.030373699439389598,
+      "active_gate_fraction": 0.09475965327029157
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "mean_gate": 0.07769157025521152,
+      "active_gate_fraction": 0.28862863423333746
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "mean_gate": 0.09733146838567527,
+      "active_gate_fraction": 0.3386213761353739
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "mean_gate": 0.015864261594116393,
+      "active_gate_fraction": 0.06711666874040895
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "mean_gate": 0.008869221852005154,
+      "active_gate_fraction": 0.039230019493177386
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "mean_gate": 0.06376877960313625,
+      "active_gate_fraction": 0.2295217950313135
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "mean_gate": 0.036979426929366344,
+      "active_gate_fraction": 0.13352826510721247
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "mean_gate": 0.01061084404287183,
+      "active_gate_fraction": 0.05610509725851271
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "mean_gate": 0.06149200278114248,
+      "active_gate_fraction": 0.16122827754966612
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "mean_gate": 0.018348510818640994,
+      "active_gate_fraction": 0.06266849155986894
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "mean_gate": 0.017346278002063873,
+      "active_gate_fraction": 0.06283439094189375
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "mean_gate": 0.00012181332014125398,
+      "active_gate_fraction": 0.0009383683795777861
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "mean_gate": 0.00493592278302619,
+      "active_gate_fraction": 0.023982829413960433
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "mean_gate": 0.020173747955654527,
+      "active_gate_fraction": 0.07701360374932603
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "mean_gate": 0.0015113101345477734,
+      "active_gate_fraction": 0.0051532495541454105
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "mean_gate": 0.003179451733495701,
+      "active_gate_fraction": 0.020130853137572062
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "mean_gate": 0.045674556041602296,
+      "active_gate_fraction": 0.12896084774584216
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "mean_gate": 0.016156992682666925,
+      "active_gate_fraction": 0.0641097424412094
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "mean_gate": 0.009044651908319911,
+      "active_gate_fraction": 0.04081643233378956
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "mean_gate": 0.038104258612613,
+      "active_gate_fraction": 0.13137157314089004
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "mean_gate": 0.011550844313687693,
+      "active_gate_fraction": 0.04655032972502177
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "mean_gate": 0.012175334199900276,
+      "active_gate_fraction": 0.04553938036580814
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "mean_gate": 0.0246426176830147,
+      "active_gate_fraction": 0.08149807141968396
+    }
+  ]
+}

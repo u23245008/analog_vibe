@@ -1,0 +1,825 @@
+{
+  "provided_clean_used": false,
+  "rows": [
+    {
+      "file": "speaker007_utt01_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0004_noisy.wav",
+      "minimum_input_gain_db": -2.7075501491500473,
+      "maximum_input_gain_db": 2.723329130207456
+    },
+    {
+      "file": "speaker007_utt01_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0010_noisy.wav",
+      "minimum_input_gain_db": -2.0244496268285657,
+      "maximum_input_gain_db": 2.99998760055946
+    },
+    {
+      "file": "speaker007_utt01_seg0011_noisy.wav",
+      "minimum_input_gain_db": -0.32876580044022985,
+      "maximum_input_gain_db": 0.5575406271992149
+    },
+    {
+      "file": "speaker007_utt01_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.8939607997454115
+    },
+    {
+      "file": "speaker007_utt01_seg0014_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0015_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt01_seg0016_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.969585320863382
+    },
+    {
+      "file": "speaker007_utt01_seg0017_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.332661540987837
+    },
+    {
+      "file": "speaker007_utt02_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.2877463373156304
+    },
+    {
+      "file": "speaker007_utt02_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.785885997846737
+    },
+    {
+      "file": "speaker007_utt02_seg0008_noisy.wav",
+      "minimum_input_gain_db": -2.9701973663266443,
+      "maximum_input_gain_db": 2.328840624369911
+    },
+    {
+      "file": "speaker007_utt02_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0010_noisy.wav",
+      "minimum_input_gain_db": -2.9883995394125495,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker007_utt02_seg0014_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.9953905537843
+    },
+    {
+      "file": "speaker015_utt01_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.4665745778283816
+    },
+    {
+      "file": "speaker015_utt01_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.974670859968896
+    },
+    {
+      "file": "speaker015_utt01_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.028407589766152
+    },
+    {
+      "file": "speaker015_utt01_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0014_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.7937689453292416
+    },
+    {
+      "file": "speaker015_utt01_seg0015_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.793897763713396
+    },
+    {
+      "file": "speaker015_utt01_seg0016_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0017_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt01_seg0018_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.2773424539574663
+    },
+    {
+      "file": "speaker015_utt02_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.8336451527142996
+    },
+    {
+      "file": "speaker015_utt02_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.77536692302155
+    },
+    {
+      "file": "speaker015_utt02_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.3057217366584797
+    },
+    {
+      "file": "speaker015_utt02_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.3374990479645037
+    },
+    {
+      "file": "speaker015_utt02_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.7737358660670974
+    },
+    {
+      "file": "speaker015_utt02_seg0014_noisy.wav",
+      "minimum_input_gain_db": -0.3546138399692211,
+      "maximum_input_gain_db": 0.9891425129772511
+    },
+    {
+      "file": "speaker015_utt02_seg0015_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker015_utt02_seg0016_noisy.wav",
+      "minimum_input_gain_db": -1.9817867094473858,
+      "maximum_input_gain_db": 2.9999782390736325
+    },
+    {
+      "file": "speaker016_utt01_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.997517143392054
+    },
+    {
+      "file": "speaker016_utt01_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0006_noisy.wav",
+      "minimum_input_gain_db": -2.9276866784366162,
+      "maximum_input_gain_db": 2.8920139231232422
+    },
+    {
+      "file": "speaker016_utt01_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.99999626343657
+    },
+    {
+      "file": "speaker016_utt01_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0014_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0015_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0016_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0017_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt01_seg0018_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.85504711381453
+    },
+    {
+      "file": "speaker016_utt02_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt02_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt02_seg0003_noisy.wav",
+      "minimum_input_gain_db": -1.1493420372463752,
+      "maximum_input_gain_db": 0.8226937469937177
+    },
+    {
+      "file": "speaker016_utt02_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.999929926349827
+    },
+    {
+      "file": "speaker016_utt02_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt02_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.7255185396499986
+    },
+    {
+      "file": "speaker016_utt02_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.9999453132151976
+    },
+    {
+      "file": "speaker016_utt02_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt02_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt02_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker016_utt02_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.999999969699064
+    },
+    {
+      "file": "speaker016_utt02_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.2538870771364667
+    },
+    {
+      "file": "speaker037_utt01_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0014_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt01_seg0015_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.2829079451212215
+    },
+    {
+      "file": "speaker037_utt01_seg0016_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.992468058881439
+    },
+    {
+      "file": "speaker037_utt01_seg0017_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.875970226088044
+    },
+    {
+      "file": "speaker037_utt02_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0002_noisy.wav",
+      "minimum_input_gain_db": -2.9998484021784755,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0003_noisy.wav",
+      "minimum_input_gain_db": -2.9123492491823066,
+      "maximum_input_gain_db": 2.855511663664565
+    },
+    {
+      "file": "speaker037_utt02_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.993151349606309
+    },
+    {
+      "file": "speaker037_utt02_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.8960336263157203
+    },
+    {
+      "file": "speaker037_utt02_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.9993039140955533
+    },
+    {
+      "file": "speaker037_utt02_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.341113239832104
+    },
+    {
+      "file": "speaker037_utt02_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.821641387010165
+    },
+    {
+      "file": "speaker037_utt02_seg0012_noisy.wav",
+      "minimum_input_gain_db": -1.9806284577961546,
+      "maximum_input_gain_db": 2.9999886541320513
+    },
+    {
+      "file": "speaker037_utt02_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0014_noisy.wav",
+      "minimum_input_gain_db": -0.31924852989180735,
+      "maximum_input_gain_db": 0.6233732474156326
+    },
+    {
+      "file": "speaker037_utt02_seg0015_noisy.wav",
+      "minimum_input_gain_db": -2.999923679025497,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0016_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker037_utt02_seg0017_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.090195593177234
+    },
+    {
+      "file": "speaker037_utt02_seg0018_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0004_noisy.wav",
+      "minimum_input_gain_db": -2.9999780878965128,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.628982562954376
+    },
+    {
+      "file": "speaker040_utt01_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.991886426657194
+    },
+    {
+      "file": "speaker040_utt01_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.452287107977088
+    },
+    {
+      "file": "speaker040_utt01_seg0012_noisy.wav",
+      "minimum_input_gain_db": -2.105843285701733,
+      "maximum_input_gain_db": 2.588313295003692
+    },
+    {
+      "file": "speaker040_utt01_seg0013_noisy.wav",
+      "minimum_input_gain_db": -0.3522225986366688,
+      "maximum_input_gain_db": 1.0129305619910591
+    },
+    {
+      "file": "speaker040_utt01_seg0014_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0015_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.0475138047307064
+    },
+    {
+      "file": "speaker040_utt01_seg0016_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0017_noisy.wav",
+      "minimum_input_gain_db": -2.032719919702525,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt01_seg0018_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.8652684228300234
+    },
+    {
+      "file": "speaker040_utt01_seg0019_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.9999129004042553
+    },
+    {
+      "file": "speaker040_utt02_seg0001_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.2863951104387894
+    },
+    {
+      "file": "speaker040_utt02_seg0002_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0003_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0004_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0005_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.9959887369374623
+    },
+    {
+      "file": "speaker040_utt02_seg0006_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 2.8008605509363504
+    },
+    {
+      "file": "speaker040_utt02_seg0007_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0008_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0009_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0010_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0011_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0012_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0013_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0014_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    },
+    {
+      "file": "speaker040_utt02_seg0015_noisy.wav",
+      "minimum_input_gain_db": -3.0,
+      "maximum_input_gain_db": 3.0000000000000004
+    }
+  ]
+}

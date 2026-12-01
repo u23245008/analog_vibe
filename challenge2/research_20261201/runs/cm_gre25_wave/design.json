@@ -1,0 +1,11 @@
+{
+  "name": "cm_gre25_wave",
+  "parents": [
+    "new_cleanmel_L_map_basephase25",
+    "gre_dns"
+  ],
+  "weights": [
+    0.75,
+    0.25
+  ]
+}
