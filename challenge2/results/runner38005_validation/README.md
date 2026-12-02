@@ -1,31 +1,16 @@
-# 3.8005 recipe: fresh runner validation
+# 3.8005 실행본 평가 결과
 
-The root `main.py` processed all supplied Validation Noisy files afresh. Historical enhanced Validation WAVs were not loaded by inference. Only after `inference_complete.json` existed did a separate evaluator open the provided Clean WAVs for numerical PESQ-WB and SNR scoring.
+| 측정 | 파일 수 | 평균 PESQ-WB | 평균 SNR (dB) |
+|---|---:|---:|---:|
+| 원래 고정 연구 산출물 | 164 | 3.800461356 | 21.164128159 |
+| main.py로 새로 처리한 결과 | 164 | 3.800427133 | 21.163985522 |
 
-| Run | Files | Mean PESQ-WB | Mean SNR (dB) |
-| --- | ---: | ---: | ---: |
-| Original frozen research | 164 | 3.800461356 | 21.164128159 |
-| Fresh root main.py | 164 | 3.800427133 | 21.163985522 |
+공개 Validation 164개에 동일한 가중치를 적용했으며 제외 파일은 0개입니다. 히든 테스트 결과가 아닙니다. 출력은 16 kHz 모노 PCM16, 48,000샘플로 원래 파일명을 유지했습니다. 모든 출력이 저장된 뒤 별도 채점 프로세스에서만 Clean을 읽었으며 Clean에 맞춘 음량·지연 보정은 하지 않았습니다.
 
-Each file has equal weight; no files were excluded. No gain, delay, or waveform parameters were fitted to Clean. All outputs are 16 kHz mono PCM16 with 48,000 samples and the original filenames. Full inference took 4.65 hours on Intel Arc 140V XPU in this run; installation, bank extraction, scoring, and concurrent checks are not included in that timer. Hidden-test performance and runtime on other hardware are not established by this measurement.
+`evaluation.json`은 평균, `per_file_scores.json` 및 `.csv`는 파일별 수치, `output_manifest.json`은 새 출력 164개의 해시입니다. `fresh_runner_summary.json`은 전체 실행 요약, `environment.json`은 환경, `fresh_download.json`은 기존 실행본의 GitHub 새 다운로드와 자산 검증 기록입니다. 원래 기록의 경로와 커밋은 측정 당시 상태를 가리킵니다.
 
-## Reproduction and scope
+전체 실행은 Intel Arc 140V XPU에서 약 4시간 39분 걸렸습니다. CPU는 별도 환경에서 Noisy 한 파일의 전체 처리까지 검증했으며, CPU/CUDA의 전체 164개 재현 수치는 미측정입니다. CPU 검증의 한 파일을 전체 평균으로 해석하지 마세요.
 
-Install the root requirements, fetch Git LFS weights and the fixed Train-Noisy reference bank, then run `python main.py --input INPUT --output OUTPUT --device xpu`. Use the supplied Validation Noisy files together with their original filenames to reproduce this batch measurement. File adjacency and common-noise estimation are computed from the current input batch, so another batch or renamed inputs can produce different estimates. The runner also accepts unrelated filenames and uses reflection padding when adjacent context is unavailable.
+이번 main 정리는 추론에 필요한 원본 코드·가중치를 유지하면서 연구 폴더를 `runtime_sources/`로 분리한 패키지 정리입니다. `slim_package_verification.json`에 이번 구성의 소스·자산 동일성 및 실행 점검을 기록합니다. 폴더 정리만으로 새 PESQ 측정값을 주장하지 않습니다.
 
-After all outputs exist, the independent `challenge2/evaluate.py --dataset DATASET --output OUTPUT` can calculate the metrics (the separate evaluation environment needs the `pesq` package). It is never invoked by main.py.
-
-## Evidence files
-
-- `fresh_runner_summary.json`, `evaluation.json`, `per_file_scores.json` and `.csv`: fresh numerical results.
-- `output_manifest.json`: SHA-256 of all 164 freshly generated outputs; 82 match the original research WAV bytes.
-- `initial_stage_regression.json`, `context_stage_regression.json`, `learned_stage_regression.json`: comparisons against prior Noisy-derived intermediates. These intermediates are not used as inference inputs.
-- `bank_cold_start.json`: archive extraction and Train-Noisy provenance check.
-- `source_and_data_audit.json`: reviewed source and isolated-job data audit; this is not an OS-level file-access trace.
-- `clean_install.json`, `environment.json`: separate clean virtual environment installation and package checks.
-- `fresh_download.json`: independent GitHub clone, all 440 asset checksums, the remotely downloaded reference ZIP checksum, and five repeated entry-point/contract checks. This documentation-only follow-up does not change the validated runtime code or assets.
-- `cpu_native_smoke.json`: independent CPU native-model functional check. `cpu_full_smoke.json` records successful end-to-end enhancement of one renamed existing Noisy file in the new isolated CPU environment (about 15 minutes); CPU/CUDA full-164 metric reproduction has not been measured.
-- `portability_verification.json`: after validation, verify that the CPU/older-CUDA fallback and flat-output fixes leave all generated XPU model-stage scripts and tensor operations unchanged.
-- `history_preservation.json`: historical Git blobs retained; the previous 3.69 runner remains separately available.
-
-The public and own Noisy-only model origins and licenses are listed in `challenge2/THIRD_PARTY_NOTICES.md`. Final submission forms and the final course report are separate from this runner packaging task.
+재현: 저장소 루트 README대로 설치하고 제공 Validation Noisy 164개를 원래 이름과 함께 `main.py`로 처리한 후, `challenge2/evaluate.py`를 별도로 실행합니다. 입력 묶음과 인접 파일 여부에 따라 결과가 달라질 수 있습니다.

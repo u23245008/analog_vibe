@@ -1,8 +1,0 @@
-{
-  "sha256": "a42973737dd1ed819da45fc53bfd08141d73700efbd9fb132cf1b250aa8658ff",
-  "bytes": 442892122,
-  "provided_clean_included": false,
-  "validation_audio_included": false,
-  "train_noisy_references_included": 1296,
-  "purpose": "Fixed Noisy-only reference bank of the selected 3.69 model"
-}

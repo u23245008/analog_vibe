@@ -1,9 +1,0 @@
-{
-  "date_kst": "2026-11-28",
-  "preferred_candidate": "r6_band_50_25_10",
-  "mean_pesq_wb": 3.621794196163736,
-  "mean_snr_db": 17.31890230564021,
-  "user_feedback": "B new 3.6218 is better",
-  "scope": "Two concatenated Noisy/A/B clips: lowest candidate PESQ and largest decline against 3.6126; not all 164 files",
-  "comparison_baseline": "r6_gap_predictor_magnitude25"
-}

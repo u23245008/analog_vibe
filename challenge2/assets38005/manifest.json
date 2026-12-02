@@ -2176,27 +2176,27 @@
       "bytes": 14542517
     },
     {
-      "path": "research_20261201/noisy_adaptation_r11/checkpoints/ema_step0192.pt",
+      "path": "runtime_sources/noisy_adaptation_r11/checkpoints/ema_step0192.pt",
       "sha256": "fd6880b5e3b4827d205915c0507a05c7b72b9595ee04d6f383508d1109489cca",
       "bytes": 88488343
     },
     {
-      "path": "research_20261201/noisy_adaptation_r65/checkpoints/step0096.pt",
+      "path": "runtime_sources/noisy_adaptation_r65/checkpoints/step0096.pt",
       "sha256": "3c87e5b08e38e3b61bb8d75270ed3992c2be3e4475d643393a40d34ee2762136",
       "bytes": 28705
     },
     {
-      "path": "research_20261201/external/checkpoints/gap-urgenet/Predictor.pt",
+      "path": "runtime_sources/external/checkpoints/gap-urgenet/Predictor.pt",
       "sha256": "1e58c270c12ab953e4df32a34e4b580f780d016bee9bf5580684d6c982f77866",
       "bytes": 88469158
     },
     {
-      "path": "research_20261201/external/checkpoints/gap-urgenet/PostNet.pt",
+      "path": "runtime_sources/external/checkpoints/gap-urgenet/PostNet.pt",
       "sha256": "d401c7572451341d1482bf35a1bc2c590b9fe8c21d17f0b4b1268e0d88d1c066",
       "bytes": 19170170
     },
     {
-      "path": "research_20261201/external/checkpoints/TFGridNetUrgent25/valid.loss.ave_5best.pth",
+      "path": "runtime_sources/external/checkpoints/TFGridNetUrgent25/valid.loss.ave_5best.pth",
       "sha256": "8350b6f84bb5de01646b7cebe9d19d5b1fc4318cd85c31d242caccc2442d276e",
       "bytes": 34192512
     }

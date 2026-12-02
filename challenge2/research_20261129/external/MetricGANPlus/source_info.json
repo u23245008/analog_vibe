@@ -1,9 +1,0 @@
-{
-  "repo": "speechbrain/metricgan-plus-voicebank",
-  "revision": "a196ce26b3bdace6fa1d819017584bdbcce462a8",
-  "license": "Apache-2.0",
-  "checkpoint_sha256": "147bfb866bac8264603546e035bf283370e716ed2f4b7412d308d2bcee88304f",
-  "architecture_source": "https://github.com/speechbrain/speechbrain/blob/develop/speechbrain/lobes/models/MetricGAN.py",
-  "architecture_source_sha256": "e5ae503ed1b4310eeda5392b0179ee88b214ee22917dc698108317ae68447394",
-  "network_metadata_api": "Unavailable; revision verified from official web commit page; downloads succeeded via resolve links"
-}

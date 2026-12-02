@@ -1,9 +1,0 @@
-{
-  "complete": true,
-  "provided_clean_used": false,
-  "input": "${DATASET_ROOT}\\train\\noisy\\speaker001_utt01_seg0001_noisy.wav",
-  "max_absolute_difference": 1.1548399925231934e-07,
-  "relative_l2_difference": 9.057599186235166e-07,
-  "seconds": 6.379907608032227,
-  "fp32_cpu_xpu_agreement": true
-}

@@ -16,7 +16,7 @@ import shutil
 from .precision import supports_bf16
 from pathlib import Path
 
-SOURCE = Path(__file__).resolve().parents[1] / "research_20261201"
+SOURCE = Path(__file__).resolve().parents[1] / "runtime_sources"
 STAGES = """infer_public infer_cleanmel ensemble_recipe contrast_candidates
 new_model_fusion r2_repeat_noise_probe r2_shared_noise_cancel r2_tta_pipeline
 r2_finish_shared_pipeline r3_neighbor_context r3_context_delta infer_loco_r4

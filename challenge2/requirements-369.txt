@@ -1,9 +1,0 @@
--r requirements.txt
-omegaconf==2.4.0
-encodec==0.1.1
-beartype==0.23.1
-huggingface_hub==2.5.0
-packaging==26.4
-numba==0.68.1
-llvmlite==0.50.0
-yamlargparse==1.31.1

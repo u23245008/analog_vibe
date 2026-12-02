@@ -1,7 +1,0 @@
-{
-  "complete": true,
-  "provided_audio_read": false,
-  "public_schedule_and_sampler_ast_only": true,
-  "official_vs_runtime_max_abs_error": 1.3440847396850586e-05,
-  "note": "All public formulas are deterministic; synthetic random numerical tensors only, no generated speech/audio corpus."
-}
