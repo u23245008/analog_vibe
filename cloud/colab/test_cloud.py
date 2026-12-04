@@ -8,6 +8,7 @@ from bootstrap import checked_member,hosted_root
 from drive_data import DriveDataset,paired_rows,folder_id
 from experiment import assert_outputs
 from stage_audit import freeze_stages,stage_state
+from condition_analysis import compare_records
 
 NAMES=json.loads((HERE/"validation_names.json").read_text())["files"]
 def metadata():
@@ -68,6 +69,20 @@ class Structure(unittest.TestCase):
             (output/"inference_complete.json").write_text(json.dumps({"complete":True,
                  "provided_clean_used_in_inference":False,"input_files":NAMES}))
             with self.assertRaises(RuntimeError):assert_outputs(output,NAMES)
+
+class PairedAnalysis(unittest.TestCase):
+    def test_paired_condition_means_and_missing_rows(self):
+        records={"full":[{"file":"a.wav","pesq_wb":3.0,"snr_db":12.0},
+                         {"file":"b.wav","pesq_wb":4.0,"snr_db":18.0}],
+                 "early":[{"file":"b.wav","pesq_wb":3.5,"snr_db":16.0},
+                          {"file":"a.wav","pesq_wb":3.2,"snr_db":13.0}]}
+        results=compare_records(records,"full",{"all":{"a.wav","b.wav"}})
+        early=next(r for r in results if r["stage"]=="early")
+        self.assertAlmostEqual(early["mean_pesq_delta_vs_full"],-.15)
+        self.assertEqual(early["pesq_improved_files"],1)
+        self.assertEqual(early["pesq_worsened_files"],1)
+        records["early"].pop()
+        with self.assertRaises(ValueError):compare_records(records,"full",{"all":{"a.wav","b.wav"}})
 
 class CheckpointFreeze(unittest.TestCase):
     def test_freeze_requires_complete_checkpoints_and_absent_clean(self):
