@@ -4,6 +4,7 @@ import csv, datetime, hashlib, json, os, shutil, subprocess, time, uuid, zipfile
 from pathlib import Path
 from bootstrap import ROOT,BASE_SHA,hosted_root,sha
 from drive_data import DriveDataset,save_result_files,FOLDER
+from stage_audit import freeze_stages
 
 def assert_outputs(output,names):
     marker=output/"inference_complete.json"
@@ -66,6 +67,7 @@ def run_trial(service,dataset_folder_url,root=ROOT,cleanup_intermediates=True):
     ledger=work/"frozen_outputs.json";ledger.write_text(json.dumps(frozen,indent=2))
     guard_reports=[json.loads(p.read_text()) for p in log.glob("*.json")]
     if not guard_reports or any(r["denied"] for r in guard_reports):raise RuntimeError("Inference access-policy check failed.")
+    freeze_stages(work,names)
     # This is the first stage that extracts/downloads the provided Clean WAVs.
     clean_audit=data.prepare_clean_for_scoring(ledger)
     run_command([python,str(source/"challenge2/evaluate.py"),"--dataset",str(work/"dataset"),
@@ -94,7 +96,8 @@ def run_trial(service,dataset_folder_url,root=ROOT,cleanup_intermediates=True):
     records=work/"inference_records.zip"
     with zipfile.ZipFile(records,"w",compression=zipfile.ZIP_DEFLATED) as z:
         for path in [work/"inference.log",work/"scoring.log",work/"frozen_configuration.json",ledger,
-                     job/"source_audit.json",job/"input_manifest.json",root/"environment.txt"]:
+                     job/"source_audit.json",job/"input_manifest.json",root/"environment.txt",
+                     work/"frozen_stage_outputs.json"]:
             if path.is_file():z.write(path,path.name)
         for path in log.glob("*.json"):z.write(path,"guard/"+path.name)
     saved=save_result_files(service,[output/"evaluation.json",output/"per_file_scores.json",csvpath,
@@ -108,6 +111,6 @@ def run_trial(service,dataset_folder_url,root=ROOT,cleanup_intermediates=True):
     summary={"run_id":run_id,"files":164,"mean_pesq_wb":scores["mean_pesq_wb"],
              "mean_snr_db":scores["mean_snr_db"],"inference_seconds":inference_seconds,
              "provided_clean_use":"Separate scoring only","private_drive_results":saved["folder"].get("webViewLink"),
-             "cloud_job_cache_removed":cleanup_intermediates,"github_main_modified":False}
+             "cloud_job_cache_removed":cleanup_intermediates,"github_main_modified":False,"cloud_work_dir":str(work)}
     print(json.dumps(summary,indent=2),flush=True)
     return summary

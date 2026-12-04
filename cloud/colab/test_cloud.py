@@ -7,6 +7,7 @@ sys.path.insert(0,str(HERE))
 from bootstrap import checked_member,hosted_root
 from drive_data import DriveDataset,paired_rows,folder_id
 from experiment import assert_outputs
+from stage_audit import freeze_stages,stage_state
 
 NAMES=json.loads((HERE/"validation_names.json").read_text())["files"]
 def metadata():
@@ -67,6 +68,19 @@ class Structure(unittest.TestCase):
             (output/"inference_complete.json").write_text(json.dumps({"complete":True,
                  "provided_clean_used_in_inference":False,"input_files":NAMES}))
             with self.assertRaises(RuntimeError):assert_outputs(output,NAMES)
+
+class CheckpointFreeze(unittest.TestCase):
+    def test_freeze_requires_complete_checkpoints_and_absent_clean(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);folder=root/"job/runs/example";folder.mkdir(parents=True)
+            with self.assertRaises(RuntimeError):freeze_stages(root,["one.wav"],("example",))
+            (folder/"inference_complete.json").write_text('{"complete":true}')
+            (folder/"one.wav").write_bytes(b"synthetic-checkpoint")
+            result=freeze_stages(root,["one.wav"],("example",))
+            self.assertTrue(result["frozen_before_clean_available"])
+            self.assertEqual(result["stages"]["example"],stage_state(folder,["one.wav"]))
+            (root/"dataset/validation/clean").mkdir(parents=True)
+            with self.assertRaises(RuntimeError):freeze_stages(root,["one.wav"],("example",))
 
 class ReferencePolicy(unittest.TestCase):
     def test_inference_guard_blocks_clean_and_pesq(self):

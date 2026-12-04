@@ -51,3 +51,5 @@ GitHub Actions에서 노트북·Python 문법, 제공 Clean 접근 차단, 출�
 채점기의 시간·음량 무보정, PESQ 라이브러리 동작을 합성 신호로 확인합니다.
 이 자동 검사는 실제 모델의 164개 성능 평가를 대신하지 않습니다.
 실제 측정은 Colab 실행 후 기록하며, 과거 3.800427133 점수를 새 결과로 복사하지 않습니다.
+
+The hosted run also freezes nine fixed pipeline checkpoints before any provided Clean WAV is available. Keep the cloud job temporarily (cleanup_intermediates=False) for subsequent stage comparisons; this avoids regenerating the full ensemble. stage_audit.score_stages uses the unmodified published scorer after the freeze and never chooses outputs per file from scores. Intermediate files remain on the hosted VM only.
