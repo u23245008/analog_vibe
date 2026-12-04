@@ -6,9 +6,11 @@ HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
 from bootstrap import checked_member,hosted_root
 from drive_data import DriveDataset,paired_rows,folder_id
-from experiment import assert_outputs
+from experiment import assert_outputs,run_command
 from stage_audit import freeze_stages,stage_state
 from condition_analysis import compare_records
+import resume_backup
+from resume_backup import allowed_path,pack_delta,unpack_verified,DriveCheckpoint,validate_manifest
 
 NAMES=json.loads((HERE/"validation_names.json").read_text())["files"]
 def metadata():
@@ -149,5 +151,81 @@ class ReferencePolicy(unittest.TestCase):
         signal=(.2*signal*envelope).astype("float32")
         value=float(pesq(16000,signal,signal,"wb"))
         self.assertTrue(np.isfinite(value));self.assertGreater(value,4.0)
+
+
+class ResumeBackup(unittest.TestCase):
+    def fixture(self,root):
+        work=root/"20261204T000000Z_abcdef";(work/"job/runs/example").mkdir(parents=True)
+        for rel,value in [
+            ("frozen_configuration.json",{"source_commit":resume_backup.BASE_SHA}),
+            ("job/input_manifest.json",[]),("job/runner_configuration.json",{}),
+            ("job/source_audit.json",{}),("job/runs/example/inference_complete.json",{"complete":True})]:
+            (work/rel).write_text(json.dumps(value))
+        (work/"job/runs/example/one.wav").write_bytes(b"synthetic-output")
+        return work
+
+    def test_delta_round_trip_and_unchanged_files_reuse_archive(self):
+        class MemoryCheckpoint(DriveCheckpoint):
+            blobs={}
+            def upload(self,path,name,file_id=None):
+                identity=file_id or "file_"+str(len(self.blobs))
+                self.blobs[identity]=Path(path).read_bytes()
+                return identity
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);work=self.fixture(root/"runs")
+            cp=MemoryCheckpoint(None,work,{"id":"private"})
+            with patch.object(resume_backup,"FIXED_WORK_ROOT",work.parent):
+                first=cp.capture(contextlib.nullcontext)
+                self.assertTrue(first["entries"])
+                count=len(cp.blobs)
+                second=cp.capture(contextlib.nullcontext)
+                self.assertEqual(first["entries"],second["entries"])
+                self.assertEqual(len(cp.blobs),count)
+                (work/"job/runs/example/one.wav").write_bytes(b"changed-output")
+                (work/"job/runs/example/inference_complete.json").unlink()
+                third=cp.capture(contextlib.nullcontext)
+                self.assertNotIn("job/runs/example/inference_complete.json",third["entries"])
+                restored=root/"restored"
+                groups={}
+                for name,row in third["entries"].items():groups.setdefault(row["archive_id"],{})[name]=row
+                for identity,entries in groups.items():
+                    unpack_verified(io.BytesIO(cp.blobs[identity]),entries,restored)
+                self.assertEqual((restored/"job/runs/example/one.wav").read_bytes(),b"changed-output")
+                self.assertFalse((restored/"job/runs/example/inference_complete.json").exists())
+                altered=json.loads(json.dumps(third));altered["entries"]["../outside"]={"bytes":0,"sha256":"0"*64,"archive_id":"a"}
+                with self.assertRaises(ValueError):validate_manifest(altered)
+
+    def test_clean_bank_weights_and_traversal_never_selected(self):
+        for path in ["job/runs/test/speaker_clean.wav","job/runs/clean/a.wav",
+                     "../outside","C:/x","job/external/weights.pt",
+                     "job/noisy_only_cache/train_noise_bank_r9/data.wav"]:
+            with self.assertRaises(ValueError):allowed_path(path)
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);work=self.fixture(root)
+            (work/"job/runs/example/partial.json").write_text("{")
+            current,entries,chunks=pack_delta(work,{},root)
+            self.assertNotIn("job/runs/example/partial.json",current)
+            archive,names=chunks[0]
+            name=names[0];bad={name:{"sha256":"0"*64,"bytes":current[name]["bytes"]}}
+            with self.assertRaises(ValueError):unpack_verified(archive,bad,root/"restore")
+
+    @unittest.skipUnless(sys.platform=="linux","Hosted Linux process groups")
+    def test_quiet_child_is_backed_up_and_failure_stops_process(self):
+        class Counter:
+            calls=0
+            def capture(self,paused):
+                with paused():self.calls+=1
+        with tempfile.TemporaryDirectory() as tmp:
+            work=self.fixture(Path(tmp));counter=Counter();counter.work=work
+            run_command([sys.executable,"-c","import time;time.sleep(.15)"],work,os.environ.copy(),
+                        work/"runner.log",checkpoint=counter,interval=.05)
+            self.assertGreaterEqual(counter.calls,1)
+            class Failure(Counter):
+                def capture(self,paused):
+                    with paused():raise RuntimeError("synthetic network failure")
+            broken=Failure();broken.work=work
+            with self.assertRaisesRegex(RuntimeError,"Cloud backup failed"):
+                run_command([sys.executable,"-c","import time;print('started',flush=True);time.sleep(30)"],
+                            work,os.environ.copy(),work/"failed.log",checkpoint=broken,interval=.01)
 
 if __name__=="__main__":unittest.main(verbosity=2)

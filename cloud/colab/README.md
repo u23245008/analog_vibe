@@ -61,3 +61,34 @@ cache_snapshot.py privately preserves only the two expensive CleanMel estimate s
 The notebook now pins its cloud helper source to commit d792fa086952fb74338bc9ed20c5c5d3f4db5640 instead of resolving the moving branch at runtime. Keep the notebook and its pinned helper revision together; this avoids mixing newer modules with an older download list after a cloud session reset. Main algorithm/weight source remains pinned independently to 0d6b27a5925a9a9026fadd4400b43dacd2374047.
 
 The optional final PostNet benchmark uses the same equations, weights and Noisy-derived parent estimates, with FP32 CUDA and TF32 disabled. It writes a separate output folder, freezes both CPU/CUDA results, checks every PCM16 sample, then runs the published PESQ/SNR scorer on both 164-file sets. The baseline output is never replaced. Reported speed compares the same processing-loop timing window; GPU wall time including model load is also recorded. Equivalence is decided only after actual sample and metric comparisons.
+
+
+## 실행 도중 백업과 재개
+
+첫 GPU 실행은 2026-12-04 Colab GPU 사용량 제한으로 중단됐습니다.
+기본/공유 CleanMel과 r59까지 완료됐고 r64 CPU 보정 진행 중이었지만,
+당시 백업이 최종 단계에만 있어 VM 종료 전 중간 WAV를 Drive에 보존하지 못했습니다.
+이 실행에서 새 PESQ·SNR을 측정하지 않았습니다. 과거 점수로 대체하지 않습니다.
+
+다음 실행부터 `resume_backup.py`는 초기 입력 준비 후와 약 10분마다
+Noisy 입력, 코드·환경 식별 정보, 복원 중간 결과와 단계 기록의 변경분을
+같은 비공개 Drive 결과 폴더에 저장합니다. 모델 가중치·고정 참조 뱅크는
+중복 저장하지 않고 원래 해시 검증 절차로 다시 준비합니다.
+Clean 파일과 채점 지표는 추론 재개 백업에서 제외합니다.
+
+저장할 파일을 읽는 동안 추론 프로세스 그룹만 잠시 멈춥니다.
+압축 캡처가 끝나면 추론을 재개하고 업로드합니다. 업로드 크기·MD5와
+파일별 SHA-256을 확인한 뒤에만 최신 재개 목록을 갱신합니다.
+변경되지 않은 파일은 이전 ZIP을 참조하므로 매번 전체를 업로드하지 않습니다.
+백업 실패는 추론을 중단시킵니다. 최종 추론 소요 시간에는 이 백업 부담도 포함됩니다.
+
+새 Colab VM에서 동일한 고정 코드·패키지·장치 정밀도를 준비하고,
+노트북의 `RESUME_FOLDER_URL`에 직전 결과 폴더를 입력하면
+검증된 상태를 같은 전용 작업 경로로 복원한 뒤 제출 실행기의 `--resume`를 호출합니다.
+출력 파일명·입력 바이트·코드·패키지·정밀도가 다르면 재개를 거부합니다.
+완료 표시가 없는 처리 단계는 다시 실행되므로, 진행 중이던 단계의 시간이
+전부 보존된다는 뜻은 아닙니다. 추론 코드·가중치·처리 순서는 변경하지 않습니다.
+
+이 재개 기능의 파일 무결성·변경분 처리·중단 제어는 클라우드 자동 검사로 확인합니다.
+실제 GPU VM 간 재개와 164개 모델 성능은 GPU 사용 가능 후 별도로 확인해야 합니다.
+PC에 큰 파일을 다운로드하거나 main을 수정하는 절차는 없습니다.
