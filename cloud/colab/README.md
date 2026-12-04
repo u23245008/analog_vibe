@@ -53,3 +53,5 @@ GitHub Actions에서 노트북·Python 문법, 제공 Clean 접근 차단, 출�
 실제 측정은 Colab 실행 후 기록하며, 과거 3.800427133 점수를 새 결과로 복사하지 않습니다.
 
 The hosted run also freezes nine fixed pipeline checkpoints before any provided Clean WAV is available. Keep the cloud job temporarily (cleanup_intermediates=False) for subsequent stage comparisons; this avoids regenerating the full ensemble. stage_audit.score_stages uses the unmodified published scorer after the freeze and never chooses outputs per file from scores. Intermediate files remain on the hosted VM only.
+
+After full inference and scoring, single_r11.py evaluates the unchanged R11 GAP predictor on the same 164 Noisy inputs at its native output level. A Noisy anchor supplies filename/format checks only; its values do not set output gain. The prediction process is guarded against Clean/PESQ access. It freezes all outputs before the separate published scorer runs. Inference time includes model loading. Weights are checked against the pinned asset SHA-256; results are kept in the same private Drive result folder, with unique scoring filenames.
