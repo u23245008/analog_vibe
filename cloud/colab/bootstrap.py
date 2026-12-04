@@ -90,8 +90,11 @@ def prepare(root=ROOT,install=True):
     if install:
         env=os.environ.copy();env["PIP_NO_CACHE_DIR"]="1"
         subprocess.run([str(python),"-m","pip","install","--disable-pip-version-check",
-                        "-r",str(source/"challenge2/requirements-38005.txt"),"pesq==0.0.4"],
-                       env=env,check=True)
+                        "-r",str(source/"challenge2/requirements-38005.txt")],env=env,check=True)
+        subprocess.run([str(python),"-m","pip","install","--disable-pip-version-check",
+                        "Cython>=3,<4","setuptools","wheel"],env=env,check=True)
+        subprocess.run([str(python),"-m","pip","install","--disable-pip-version-check",
+                        "--no-build-isolation","pesq==0.0.4"],env=env,check=True)
     check=("import json,torch,torchaudio,numpy,soundfile,pesq;"
            "assert torch.cuda.is_available(),'A hosted CUDA GPU is required';"
            "print(json.dumps({'torch':torch.__version__,'torchaudio':torchaudio.__version__,"

@@ -1,5 +1,5 @@
 """Cloud-only infrastructure tests; no pretrained weights or course audio."""
-import ast,csv,importlib.util,io,json,os,subprocess,sys,tempfile,unittest,zipfile
+import ast,contextlib,csv,importlib.util,io,json,os,subprocess,sys,tempfile,unittest,zipfile
 from pathlib import Path
 from unittest.mock import patch
 HERE=Path(__file__).resolve().parent
@@ -101,7 +101,7 @@ class ReferencePolicy(unittest.TestCase):
             def fake_pesq(sr,reference,estimate,mode):
                 self.assertEqual(sr,16000);self.assertEqual(mode,"wb")
                 self.assertEqual(reference.shape,(48000,));return 3.25
-            with patch.object(sys,"argv",args),patch.object(module,"pesq",side_effect=fake_pesq) as metric:
+            with patch.object(sys,"argv",args),patch.object(module,"pesq",side_effect=fake_pesq) as metric,contextlib.redirect_stdout(io.StringIO()):
                 module.main()
                 self.assertEqual(metric.call_count,164)
             result=json.loads((output/"evaluation.json").read_text())
