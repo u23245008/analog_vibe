@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "all_checks_passed": true,
+  "checks": {
+    "r114": true,
+    "r116": true,
+    "r117": true,
+    "r118": true,
+    "reference": true,
+    "post": true,
+    "new_native": true,
+    "old_native": true,
+    "native177": true,
+    "guide183": true,
+    "public": true,
+    "backbone_source_identical": true,
+    "exact_neural_definition_Block": true,
+    "exact_neural_definition_PostCorrector": true,
+    "exact_neural_definition_conv": true,
+    "exact_neural_definition_UNet": true,
+    "exact_neural_definition_MultiResCorrector": true,
+    "exact_neural_definition_ReferenceCorrector": true,
+    "exact_neural_definition_NativeGuidedCorrector": true
+  },
+  "provided_Clean_opened": false,
+  "scope": "Frozen checkpoint bytes, backbone source, and neural operation AST equivalence; separate actual cold smoke recorded separately"
+}

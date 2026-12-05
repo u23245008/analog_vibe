@@ -1,0 +1,46 @@
+{
+  "candidate": "r185_step08192_native_general_s25",
+  "guide_training": {
+    "target_updates": 8192,
+    "full_samples": 48000,
+    "batch": 2,
+    "external_learning_scenes": 340,
+    "external_development_scenes": 56,
+    "head_initialization": "Exact identity; pretrained feature encoder only",
+    "loss": "1.0 stable soft perceptual each nonidentity batch + .15 multiresolution spectrum + .15 normalized waveform MSE + .5 baseline-relative MSE safety hinge + .002 temporal/frequency smoothing",
+    "signal_preservation_constraint": "Relative waveform error safety hinge .3*relu(error/baseline_error-1.025), replacing the weaker absolute hinge after external warmup SNR regression; course Clean not consulted",
+    "output_delta_RMS_cap": 0.15,
+    "output_level_anchor": "Noisy-derived enhanced B, not reference target",
+    "model_source_sha256": "8645014a0aa4d228f032285674370dd285bfe7bde1674e5d62f84a343895bb5a",
+    "trainer_source_sha256": "78b689b812c24747f549bfc23913752f307afe851ff4dbc78f35cd151b18e262"
+  },
+  "selected_inference_strength": 0.25,
+  "learning_corpus_counts": {
+    "original": 64,
+    "course_phase_preserved": 32,
+    "course_phase_scrambled": 32,
+    "external": 212
+  },
+  "native_continuation": {
+    "external_unique_scenes": 2268,
+    "optimizer_updates": 64,
+    "microbatch": 1,
+    "gradient_accumulation": 2,
+    "total_learning_draws": 128,
+    "trainable_parameters": 6626765,
+    "frozen_early_backbone": true,
+    "learning_rate": 1e-05,
+    "loss": "3 normalized waveform MSE + compressed complex/magnitude multiresolution + .25 stable soft perceptual every fourth microbatch; no target RMS fitting of prediction",
+    "draws": "40% DNS learning crops,35% new recorded VoiceBank,25% broad permitted external learning"
+  },
+  "source_datasets": {
+    "DNS": "https://github.com/microsoft/DNS-Challenge",
+    "VoiceBank_DEMAND": "https://datashare.ed.ac.uk/handle/10283/2791",
+    "LibriSpeech": "https://www.openslr.org/12/"
+  },
+  "course_Clean_used_in_learning": false,
+  "course_Validation_in_gradients": false,
+  "external_recorded_reference_audio_used_in_training": true,
+  "learning_audio_not_bundled": true,
+  "Noisy_bank_is_fixed_inference_asset": true
+}

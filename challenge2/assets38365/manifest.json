@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "weights": {
+    "r114": {
+      "path": "weights/r114.pt",
+      "sha256": "bb287c2fcb53cb7a6e230ffc65e12ce3295c5ca882d75817dd4f9e78f93cd61a",
+      "bytes": 88486471
+    },
+    "r116": {
+      "path": "weights/r116.pt",
+      "sha256": "df48d0e503fabf471a3bf87b31120fd6729ced315e7143f62ae6ce5ee993c68a",
+      "bytes": 88487827
+    },
+    "r117": {
+      "path": "weights/r117.pt",
+      "sha256": "faf439d8a564b72066ddd3bc1ddeff92a30d9ed759482869a1329f34643f7bd2",
+      "bytes": 88487827
+    },
+    "r118": {
+      "path": "weights/r118.pt",
+      "sha256": "f5873b09516ab80f3ababe8641fcaf33958f1e88aa5c8c51706370738754d918",
+      "bytes": 88487827
+    },
+    "reference": {
+      "path": "weights/reference.pt",
+      "sha256": "a226803a60eb709782b2eb6ba9d60b09dcd41b3c625be9ff217959d9da74eea8",
+      "bytes": 866087
+    },
+    "post": {
+      "path": "weights/post.pt",
+      "sha256": "3d8f46a42e710b21c404668c804185b67f3937895244d1c89621afbbda1b1cb2",
+      "bytes": 863843
+    },
+    "new_native": {
+      "path": "weights/new_native.pt",
+      "sha256": "1966b1fb5d70b5106df2abee266284b08d6753eca3b6d63167d75c43567dfbfb",
+      "bytes": 88497414
+    },
+    "old_native": {
+      "path": "weights/old_native.pt",
+      "sha256": "d4365291b4c3b91e266463b0a608173b8d835b4aca744908bc589299b2e4cd4b",
+      "bytes": 88487827
+    },
+    "native177": {
+      "path": "weights/native177.pt",
+      "sha256": "410418dd3b974b490321dfda70fb6bb02004023d2446c29332e5717cbd29966f",
+      "bytes": 88498822
+    },
+    "guide183": {
+      "path": "weights/guide183.pt",
+      "sha256": "d131c8bd89affc94281aca05d3a2ce69b1bc6ef8b1faa8c192e312b111f52762",
+      "bytes": 870815
+    },
+    "public": {
+      "path": "../runtime_sources/external/checkpoints/gap-urgenet/Predictor.pt",
+      "sha256": "1e58c270c12ab953e4df32a34e4b580f780d016bee9bf5580684d6c982f77866"
+    }
+  },
+  "noisy_teacher_archive": {
+    "path": "noisy_teacher_bank.zip",
+    "sha256": "04465dac219b59bc2d4d836e1cca7c333783feba627533c124bdd998fbfb24fe",
+    "bytes": 98982729,
+    "files": 558
+  },
+  "candidate": "r185_step08192_native_general_s25",
+  "global_recipe": {
+    "generic_ratio": 0.25,
+    "native177_ratio": 0.5,
+    "native_guided_strength": 0.25
+  },
+  "provided_Clean_in_inference": false
+}

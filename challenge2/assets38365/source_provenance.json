@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "frozen_chain_r174.py": "b19a33197d9622ae66ca5307d8aeeabc2901ee2d8b88ad65d1d16f0f9872bffa",
+    "frozen_math_r171.py": "ea4484b534b515bc10c2074c535f12d6ec85bf6b8beee726aa3a33c58ba79226",
+    "observed_restoration_r159.py": "c3e11f994af7b2582a806e86f4b76f6aea8057bce738a598694b458b0bb0219a",
+    "refresh_shared_teacher_r108.py": "e368cb04481ac40ceace828bd70cfa516bbd074462e2587ff101147ed0cd3bf2",
+    "postcorrector_r120.py": "a6de9b54690ec7529c344e17528eadf5f31a81e238e9c0aaafb19c0ad11bb593",
+    "multires_corrector_r127.py": "ae67b53cca6e16a04ca531d81af077cc94a4b3b8723932352eff53ba0655e966",
+    "coherent_reference_model_r135.py": "953262fda9c6a024186281bef56c04f3df56e9bc1532430b7e8cb517a4ec888e",
+    "native_guided_corrector_r183.py": "8645014a0aa4d228f032285674370dd285bfe7bde1674e5d62f84a343895bb5a",
+    "finalize_full_model_r126.py": "e66863485820f46af50828285d1ef03e93dcf1ed6ae91d540813251f92d29087"
+  },
+  "adaptations": "Inference definitions extracted; local path/device imports; no evaluation or training code in runtime",
+  "provided_Clean_used": false
+}

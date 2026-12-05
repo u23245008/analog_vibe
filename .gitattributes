@@ -1,4 +1,6 @@
 * -text
+challenge2/assets38365/weights/*.pt filter=lfs diff=lfs merge=lfs -text
+challenge2/assets38365/noisy_teacher_bank.zip filter=lfs diff=lfs merge=lfs -text
 challenge2/artifacts/runner38005_bank.zip filter=lfs diff=lfs merge=lfs -text
 challenge2/runtime_sources/**/*.pt filter=lfs diff=lfs merge=lfs -text
 challenge2/runtime_sources/**/*.pth filter=lfs diff=lfs merge=lfs -text

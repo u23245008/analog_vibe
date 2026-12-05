@@ -1,0 +1,66 @@
+{
+  "candidate": {
+    "name": "r185_step08192_native_general_s25",
+    "step": 8192,
+    "guide": "native",
+    "parent": "general",
+    "strength": 0.25,
+    "external": {
+      "PESQ_WB": 3.2609057958636964,
+      "SNR_dB": 14.855747088728103,
+      "worst8_PESQ": 1.7687880843877792,
+      "step": 8192,
+      "strength": 0.25,
+      "delta_PESQ": 0.007532245346478054,
+      "delta_SNR": 0.07329479102263735,
+      "groups": {
+        "LibriSpeech": {
+          "delta_PESQ": 0.0019410550594329834,
+          "delta_SNR": 0.06576011260016458
+        },
+        "VoiceBank": {
+          "delta_PESQ": 0.020797498524188995,
+          "delta_SNR": 0.02857644535353765
+        },
+        "no_reverb": {
+          "delta_PESQ": 0.0005870858828226725,
+          "delta_SNR": 0.1900212294188869
+        },
+        "with_reverb": {
+          "delta_PESQ": 0.004245320955912272,
+          "delta_SNR": 0.026239051415151076
+        }
+      },
+      "checks": {
+        "mean_PESQ_preserved": true,
+        "mean_SNR_preserved": true,
+        "groups_PESQ_preserved": true,
+        "groups_SNR_preserved": true,
+        "minimum_PESQ_preserved": true,
+        "minimum_SNR_preserved": true,
+        "worst8_preserved": true
+      },
+      "eligible": true
+    },
+    "evaluation": {
+      "files": 164,
+      "mean_pesq_wb": 3.8365465082773347,
+      "mean_snr_db": 22.24948261449905,
+      "all_io_checks_passed": true,
+      "excluded_files": 0,
+      "reference_gain_or_time_fitted": false,
+      "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved"
+    },
+    "checks": {
+      "PESQ_improved": true,
+      "mean_SNR_preserved": true,
+      "minimum_PESQ_preserved": true,
+      "minimum_SNR_preserved": true,
+      "worst8_preserved": true,
+      "all164_valid": true
+    },
+    "eligible": true
+  },
+  "scope": "Selected candidate only; not hidden483 results",
+  "fresh_integrated_runner_full164_reproduced": false
+}

@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "selected_candidate": "r185_step08192_native_general_s25",
+  "research_validation164": {
+    "PESQ_WB": 3.8365465082773347,
+    "SNR_dB": 22.24948261449905,
+    "excluded_files": 0
+  },
+  "integrated_cold_smoke": {
+    "complete": true,
+    "files": 1,
+    "device": "xpu",
+    "seconds": 947.5700197219849,
+    "started_from_actual_Noisy": true,
+    "fixed_Train_Noisy_bank_only": "Reused fixed, already-public model asset, not test-output cache",
+    "previous_Validation_outputs_used_for_cold_run": false,
+    "provided_Clean_opened": false,
+    "records": [
+      {
+        "file": "speaker007_utt01_seg0001_noisy.wav",
+        "samplerate": 16000,
+        "channels": 1,
+        "samples": 48000,
+        "finite_nonzero_output": true,
+        "input_sha256": "1aa21cb9438f56eefa596a9621800c4fc7cf6a0319d2e0ea382c47844f7e23bb",
+        "output_sha256": "0927d50adc621c62421bf6c0321c4b668f17e9e2ef8e70120fc6915922d3fe9a"
+      }
+    ]
+  },
+  "final_head_port_all164_bit_exact": true,
+  "neural_definitions_and_weights_match": true,
+  "contract_tests_passed": 5,
+  "full_cold_integrated_164_reexecuted": false,
+  "interpretation": "The 3.8365 score is the existing selected research run. A one-file cold inference and all164 final-head equivalence were verified; this is not a new full164 integrated score. CPU/CUDA full164 unmeasured."
+}
