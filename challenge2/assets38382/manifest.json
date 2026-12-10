@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "candidate": "r261_wave_s35",
+  "base_commit": "1d4d69aa690f0d6db9703985d9415dd96637a271",
+  "weights": {
+    "head": {
+      "path": "weights/head.pt",
+      "sha256": "6b9ef19aa37c76f83619aa0e03a12b730fc065fb8e17bbfa812412687d8e7950",
+      "bytes": 869045
+    },
+    "initial_native": {
+      "path": "weights/initial_native.pt",
+      "sha256": "4708aad9e0ec5dda304ce5281c357435c6038f45c5f9960a18e560d3bedcc74a",
+      "bytes": 88500038
+    },
+    "general_native": {
+      "path": "weights/general_native.pt",
+      "sha256": "6279530530e5cdcf2c4a1d0268efdc7c55f16b7472c1023df9cba9d9768022ec",
+      "bytes": 88501126
+    }
+  },
+  "settings": {
+    "native_strength": 0.45,
+    "whole_strength": 0.35,
+    "native_gate": {
+      "ceiling_dB": 12.0,
+      "transition_dB": 6.0
+    },
+    "mode": "wave",
+    "max_delta_RMS_fraction": 0.05
+  },
+  "head_strength": 0.25,
+  "course_Clean_scope": "Separate numerical scoring only",
+  "inference_downloads": false
+}

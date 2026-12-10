@@ -6,3 +6,4 @@ challenge2/runtime_sources/**/*.pt filter=lfs diff=lfs merge=lfs -text
 challenge2/runtime_sources/**/*.pth filter=lfs diff=lfs merge=lfs -text
 challenge2/runtime_sources/**/*.ckpt filter=lfs diff=lfs merge=lfs -text
 challenge2/runtime_sources/**/*.onnx filter=lfs diff=lfs merge=lfs -text
+challenge2/assets38382/weights/*.pt filter=lfs diff=lfs merge=lfs -text

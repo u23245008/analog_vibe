@@ -1,0 +1,9 @@
+{
+  "course164": "Same cached Noisy-derived parent comparison; not a fresh cold164 deployment rerun",
+  "external32": "All32 new recorded speech inputs ran through the complete system from Noisy, then separate reference scoring",
+  "baseline_preserved": true,
+  "hidden483_measured": false,
+  "provided_course_Clean_training_or_inference": false,
+  "packaged_runner_verification": "deployment_verification.json (added after packaged tests)",
+  "all_records_only_selected_candidate": true
+}

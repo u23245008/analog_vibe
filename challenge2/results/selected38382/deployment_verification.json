@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "candidate": "r261_wave_s35",
+  "packaged_correction_external32_bit_exact": true,
+  "cold_nonzero_main_entrypoint_passed": true,
+  "cold_files": 1,
+  "cold_case_selection": "Lowest-scoring fixed external32 case; Noisy only",
+  "cold_base_estimates_derived_from_current_Noisy": true,
+  "cold_reuses_only_fixed_prepared_TrainNoisy_bank": true,
+  "cold_original_validation_outputs_reused": false,
+  "cold_seconds": 478.62056708335876,
+  "same_job_research_comparison": [
+    {
+      "file": "r262ms_en_MS_SNSD_0006.wav",
+      "max_abs_difference": 0.0
+    }
+  ],
+  "silent_main_entrypoint_passed": true,
+  "format_checks": [
+    {
+      "file": "silence.wav",
+      "rate": 16000,
+      "channels": 1,
+      "samples": 48000,
+      "finite": true
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0006.wav",
+      "rate": 16000,
+      "channels": 1,
+      "samples": 48000,
+      "finite": true
+    }
+  ],
+  "three_extra_weights_SHA256_passed": true,
+  "reference_audio_read": false,
+  "full_cold164_rerun": false,
+  "CPU_CUDA_full_scores_measured": false,
+  "tested_backend": "XPU, correction head CPU",
+  "inference_additional_downloads": false
+}

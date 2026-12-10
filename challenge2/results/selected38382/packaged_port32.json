@@ -1,0 +1,138 @@
+{
+  "complete": true,
+  "files": 32,
+  "all_bit_exact": true,
+  "passed": true,
+  "scope": "Packaged selected correction from exact fresh32 Noisy-derived base intermediates versus verified research runner",
+  "reference_audio_read": false,
+  "per_file": [
+    {
+      "file": "r262_ar_eg_0000.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_bn_in_0018.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_cmn_hans_cn_0001.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_de_de_0002.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_en_us_0003.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_es_419_0004.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_fi_fi_0020.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_fr_fr_0005.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_hi_in_0006.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_id_id_0007.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_it_it_0008.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_ja_jp_0009.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_ko_kr_0010.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_nl_nl_0019.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_pl_pl_0021.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_pt_br_0011.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_ru_ru_0012.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_sw_ke_0013.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_ta_in_0014.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_te_in_0022.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_tr_tr_0015.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_uk_ua_0023.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_vi_vn_0016.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262_zu_za_0017.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0000.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0001.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0002.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0003.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0004.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0005.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0006.wav",
+      "max_abs_difference": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0007.wav",
+      "max_abs_difference": 0.0
+    }
+  ]
+}

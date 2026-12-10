@@ -1,0 +1,30 @@
+{
+  "candidate": "r261_wave_s35",
+  "head": "Parameter average0.5/0.5 of external-recording fine-tuned heads at64/256 updates, frozen before confirmation",
+  "native_update": {
+    "complete": true,
+    "initial_sha256": "4708aad9e0ec5dda304ce5281c357435c6038f45c5f9960a18e560d3bedcc74a",
+    "updates": 512,
+    "learning_rate": 4e-06,
+    "full_samples": 48000,
+    "learning_languages": 18,
+    "new_recorded_utterances": 144,
+    "new_mixes": 288,
+    "English_replay": 32,
+    "identity": 18,
+    "trainable": "Last3 TFGridNet blocks and reconstruction; frozen first7 and reference branch",
+    "fair_baseline": "Same initial checkpoint and full48000 inverseSTFT, no tail-length confound",
+    "augmentation": "Recorded external additive noise; room response and mild device response shared by target speech, not TTS",
+    "course_audio_used": false,
+    "audit_audio_used_for_learning_or_selection": false,
+    "optimizer_foreach": false,
+    "GitHub_modified": false
+  },
+  "selected_native_update": 512,
+  "selection": "Fixed global native strength0.45, whole strength0.35; Noisy-derived confidence ceiling12dB/transition6dB. Selected on exposed external development128 and course scalar scoring, then new independent32 confirmation. No file/language routing.",
+  "provided_course_Clean": "Numerical scoring only after predictions existed",
+  "external_source_revisions": {
+    "FLEURS": "70bb2e84b976b7e960aa89f1c648e09c59f894dd"
+  },
+  "scope": "Selected model provenance only; no external training audio is included"
+}

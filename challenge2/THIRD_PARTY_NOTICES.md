@@ -22,3 +22,13 @@ Apache-2.0 전문은 `external/licenses/Apache-2.0.txt`, MP-SENet의 MIT 고지�
 - **고정 참조 자료**: 수업에서 배포한 Train Noisy 1,296개, 그 모델 추정 잡음·음성, Train 잡음 검색용 메타데이터 세 필드만 묶었습니다. 제공 Clean 및 Validation 원본·처리본은 참조 ZIP에 포함하지 않았습니다.
 
 실행 자산과 참조 ZIP은 버전별 SHA-256으로 확인합니다. 새 입력 처리에는 과거 Validation 처리 WAV나 파일별 점수표를 읽지 않습니다. 과거 실험 출력은 현재 main에 포함하지 않습니다.
+
+## 선택 모델3.8382 추가 구성
+
+- 추가 native2개는 위 GAP/TFGridNet의 Noisy-only native 추론과 외부 녹음 자료 추가학습 가중치입니다. 마지막3개 블록과 재구성만 추가학습하고 나머지는 고정했습니다. 원본 과제 Clean은 학습에 쓰지 않았습니다.
+- 외부 학습/개발 음성: [Google FLEURS](https://huggingface.co/datasets/google/fleurs), revision `70bb2e84b976b7e960aa89f1c648e09c59f894dd`, CC-BY4.0. 자체18언어144녹음/288잡음 장면, 이전 외부 영어 재생32개와 identity18개를 이용했습니다.
+- 환경 잡음: [ESC-50](https://github.com/karolpiczak/ESC-50), 학술 비상업 CC-BY-NC3.0 및 각 클립 메타데이터의 조건. 학습/개발/새 평가의 녹음 출처를 분리하고 잔향·장치 응답을 적용했습니다.
+- 외부 영어 재생 자료는 기존 선택 head의 VoiceBank/LibriSpeech 외부 학습 범위에 한정합니다. 외부 Clean은 학습에 허용된 데이터이며 과제 Clean과 다릅니다.
+- 독립 평가32개: 새 FLEURS 녹음24개(24언어)와 [MS-SNSD](https://github.com/microsoft/MS-SNSD)의 새 녹음8개. MS-SNSD의 음성·잡음별 출처/라이선스는 원 저장소 README/라이선스를 따릅니다. 그중 잡음원3개는 이전 평가와 재사용했음을 명시합니다. 이 평가 음성은 추가학습에 사용하지 않았습니다.
+- 공개 사전학습 데이터와의 중복 및 화자 분리는 확정할 수 없습니다. 자체 추가학습에 없던6언어 평가를 전체 공개 모델의 미학습 언어 평가로 표현하지 않습니다.
+- 실제 추가 가중치와 고정 설정의 버전은 `assets38382/manifest.json`, 주요 학습 설정은 `assets38382/learning_metadata.json`에 기록했습니다.

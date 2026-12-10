@@ -1,0 +1,948 @@
+{
+  "complete": true,
+  "scope": "Whole-system current3.8380 baseline versus frozen generality update",
+  "files": 32,
+  "multilingual_files": 24,
+  "multilingual_languages": 24,
+  "languages_absent_from_own_new_training": 6,
+  "cross_corpus_files": 8,
+  "summary": {
+    "baseline": {
+      "PESQ": 3.3258700221776962,
+      "SNR": 17.567741365483172
+    },
+    "candidate": {
+      "PESQ": 3.335405107587576,
+      "SNR": 17.570701137119915
+    }
+  },
+  "mean_delta_PESQ": 0.009535085409879684,
+  "mean_delta_SNR": 0.0029597716367409377,
+  "macro24_delta_PESQ": 0.012485235929489136,
+  "language_cluster_bootstrap95CI_delta_PESQ": [
+    0.006340791409214338,
+    0.01932217044134935
+  ],
+  "noise_source_cluster_bootstrap95CI_delta_PESQ": [
+    0.004466398619115353,
+    0.01539402017369866
+  ],
+  "groups": {
+    "language": {
+      "ar_eg": {
+        "files": 1,
+        "dp": 0.0021119117736816406,
+        "ds": 0.0011016948187432263
+      },
+      "bn_in": {
+        "files": 1,
+        "dp": 0.031525254249572754,
+        "ds": 0.006353547929837333
+      },
+      "cmn_hans_cn": {
+        "files": 1,
+        "dp": 0.0033655166625976562,
+        "ds": 0.00030758078310100245
+      },
+      "de_de": {
+        "files": 1,
+        "dp": -0.006539821624755859,
+        "ds": 0.0064825324617103774
+      },
+      "en_MS_SNSD": {
+        "files": 8,
+        "dp": 0.0006846338510513306,
+        "ds": -0.0001345707805036067
+      },
+      "en_us": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "es_419": {
+        "files": 1,
+        "dp": 0.016640901565551758,
+        "ds": 0.006579676595173112
+      },
+      "fi_fi": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "fr_fr": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "hi_in": {
+        "files": 1,
+        "dp": 0.02985358238220215,
+        "ds": 0.004243636219527502
+      },
+      "id_id": {
+        "files": 1,
+        "dp": 0.023941636085510254,
+        "ds": 0.013755804559307805
+      },
+      "it_it": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "ja_jp": {
+        "files": 1,
+        "dp": 0.008309364318847656,
+        "ds": 0.004000876363651429
+      },
+      "ko_kr": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "nl_nl": {
+        "files": 1,
+        "dp": 0.028208255767822266,
+        "ds": 0.0033420733379863066
+      },
+      "pl_pl": {
+        "files": 1,
+        "dp": 0.00018525123596191406,
+        "ds": 0.006664967335840544
+      },
+      "pt_br": {
+        "files": 1,
+        "dp": 0.033876895904541016,
+        "ds": -0.00016267525694146912
+      },
+      "ru_ru": {
+        "files": 1,
+        "dp": 0.005748748779296875,
+        "ds": 0.0010715240216931932
+      },
+      "sw_ke": {
+        "files": 1,
+        "dp": 0.026454925537109375,
+        "ds": 0.004186865688025065
+      },
+      "ta_in": {
+        "files": 1,
+        "dp": 0.04862046241760254,
+        "ds": 0.025753711100339416
+      },
+      "te_in": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "tr_tr": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "uk_ua": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      },
+      "vi_vn": {
+        "files": 1,
+        "dp": 0.047342777252197266,
+        "ds": 0.012107442661744017
+      },
+      "zu_za": {
+        "files": 1,
+        "dp": 0.0,
+        "ds": 0.0
+      }
+    },
+    "source": {
+      "FLEURS_ESC50": {
+        "files": 24,
+        "dp": 0.012485235929489136,
+        "ds": 0.003991219109155786
+      },
+      "MS-SNSD": {
+        "files": 8,
+        "dp": 0.0006846338510513306,
+        "ds": -0.0001345707805036067
+      }
+    },
+    "held_language": {
+      "False": {
+        "files": 26,
+        "dp": 0.009430921994722806,
+        "ds": 0.003013542452770993
+      },
+      "True": {
+        "files": 6,
+        "dp": 0.009986460208892822,
+        "ds": 0.002726764767277364
+      }
+    },
+    "held_noise_category": {
+      "False": {
+        "files": 12,
+        "dp": 0.014608651399612427,
+        "ds": 0.005307813817397348
+      },
+      "True": {
+        "files": 20,
+        "dp": 0.006490945816040039,
+        "ds": 0.0015509463283470914
+      }
+    },
+    "condition": {
+      "device": {
+        "files": 6,
+        "dp": 0.005677421887715657,
+        "ds": 0.001993276293936456
+      },
+      "plain": {
+        "files": 14,
+        "dp": 0.005826566900525775,
+        "ds": 0.0016417431614517142
+      },
+      "room": {
+        "files": 6,
+        "dp": 0.008154511451721191,
+        "ds": 0.004431980825142586
+      },
+      "room_device": {
+        "files": 6,
+        "dp": 0.023426532745361328,
+        "ds": 0.005529457566818626
+      }
+    }
+  },
+  "checks": {
+    "mean_PESQ_improved": true,
+    "macro24_language_delta_positive": true,
+    "language_cluster_CI_lower_positive": true,
+    "noise_source_cluster_CI_lower_positive": true,
+    "held6_language_mean_improved": true,
+    "cross_corpus_preserved": true,
+    "all_conditions_preserved": true,
+    "all_language_means_preserved": true,
+    "mean_SNR_preserved": true,
+    "minimum_file_PESQ_preserved": true,
+    "minimum_file_SNR_preserved": true,
+    "voice_not_weakened": true,
+    "own_learning_held_noise_mean_preserved": true
+  },
+  "eligible": true,
+  "improved_files": 17,
+  "per_file": [
+    {
+      "file": "r262_ar_eg_0000.wav",
+      "language": "ar_eg",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "251963",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 1.4212100505828857,
+        "SNR": 7.567584806814628,
+        "voice_projection": 0.9955483082127825
+      },
+      "candidate": {
+        "PESQ": 1.4233219623565674,
+        "SNR": 7.568686501633371,
+        "voice_projection": 0.9955719051617933
+      },
+      "dp": 0.0021119117736816406,
+      "ds": 0.0011016948187432263,
+      "dv": 0.00020587455597727498
+    },
+    {
+      "file": "r262_cmn_hans_cn_0001.wav",
+      "language": "cmn_hans_cn",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "112397",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 3.852154016494751,
+        "SNR": 17.471236189796148,
+        "voice_projection": 0.9929569545363791
+      },
+      "candidate": {
+        "PESQ": 3.8555195331573486,
+        "SNR": 17.47154377057925,
+        "voice_projection": 0.9929552915359466
+      },
+      "dp": 0.0033655166625976562,
+      "ds": 0.00030758078310100245,
+      "dv": -1.4547106251596752e-05
+    },
+    {
+      "file": "r262_de_de_0002.wav",
+      "language": "de_de",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "26177",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 4.182126045227051,
+        "SNR": 19.3325264226941,
+        "voice_projection": 0.9910350098426132
+      },
+      "candidate": {
+        "PESQ": 4.175586223602295,
+        "SNR": 19.339008955155812,
+        "voice_projection": 0.9910444865078377
+      },
+      "dp": -0.006539821624755859,
+      "ds": 0.0064825324617103774,
+      "dv": 8.305748425269983e-05
+    },
+    {
+      "file": "r262_en_us_0003.wav",
+      "language": "en_us",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "260011",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 3.976928234100342,
+        "SNR": 25.68254932261675,
+        "voice_projection": 0.9962103918127796
+      },
+      "candidate": {
+        "PESQ": 3.976928234100342,
+        "SNR": 25.68254932261675,
+        "voice_projection": 0.9962103918127796
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_es_419_0004.wav",
+      "language": "es_419",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "116765",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 3.862738847732544,
+        "SNR": 16.33149435292323,
+        "voice_projection": 0.9953123995460759
+      },
+      "candidate": {
+        "PESQ": 3.8793797492980957,
+        "SNR": 16.338074029518403,
+        "voice_projection": 0.9953310324502479
+      },
+      "dp": 0.016640901565551758,
+      "ds": 0.006579676595173112,
+      "dv": 0.00016260405724020647
+    },
+    {
+      "file": "r262_fr_fr_0005.wav",
+      "language": "fr_fr",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "84536",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 4.155594825744629,
+        "SNR": 23.11056774184919,
+        "voice_projection": 1.0017177156523778
+      },
+      "candidate": {
+        "PESQ": 4.155594825744629,
+        "SNR": 23.11056774184919,
+        "voice_projection": 1.0017177156523778
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_hi_in_0006.wav",
+      "language": "hi_in",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "155578",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 3.8732898235321045,
+        "SNR": 21.08293322690955,
+        "voice_projection": 0.9967420703612138
+      },
+      "candidate": {
+        "PESQ": 3.9031434059143066,
+        "SNR": 21.087176863129077,
+        "voice_projection": 0.9967409844261824
+      },
+      "dp": 0.02985358238220215,
+      "ds": 0.004243636219527502,
+      "dv": -9.463147242457678e-06
+    },
+    {
+      "file": "r262_id_id_0007.wav",
+      "language": "id_id",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "208820",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 1.412190318107605,
+        "SNR": 8.670183386117417,
+        "voice_projection": 0.9049719975757103
+      },
+      "candidate": {
+        "PESQ": 1.4361319541931152,
+        "SNR": 8.683939190676725,
+        "voice_projection": 0.9051872369660265
+      },
+      "dp": 0.023941636085510254,
+      "ds": 0.013755804559307805,
+      "dv": 0.0020656145196363755
+    },
+    {
+      "file": "r262_it_it_0008.wav",
+      "language": "it_it",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "120526",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 4.403194904327393,
+        "SNR": 20.392177741664483,
+        "voice_projection": 0.9944991358334289
+      },
+      "candidate": {
+        "PESQ": 4.403194904327393,
+        "SNR": 20.392177741664483,
+        "voice_projection": 0.9944991358334289
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_ja_jp_0009.wav",
+      "language": "ja_jp",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "59566",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 4.223761558532715,
+        "SNR": 17.818071989602043,
+        "voice_projection": 0.9888898376438626
+      },
+      "candidate": {
+        "PESQ": 4.2320709228515625,
+        "SNR": 17.822072865965694,
+        "voice_projection": 0.9888994085877245
+      },
+      "dp": 0.008309364318847656,
+      "ds": 0.004000876363651429,
+      "dv": 8.406574388582886e-05
+    },
+    {
+      "file": "r262_ko_kr_0010.wav",
+      "language": "ko_kr",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "198965",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 3.177396297454834,
+        "SNR": 18.299126342801156,
+        "voice_projection": 0.9884015999412377
+      },
+      "candidate": {
+        "PESQ": 3.177396297454834,
+        "SNR": 18.299126342801156,
+        "voice_projection": 0.9884015999412377
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_pt_br_0011.wav",
+      "language": "pt_br",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "117617",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 2.983950138092041,
+        "SNR": 16.09602264909351,
+        "voice_projection": 0.9886280471257773
+      },
+      "candidate": {
+        "PESQ": 3.017827033996582,
+        "SNR": 16.095859973836568,
+        "voice_projection": 0.9886281682324942
+      },
+      "dp": 0.033876895904541016,
+      "ds": -0.00016267525694146912,
+      "dv": 1.064019491942329e-06
+    },
+    {
+      "file": "r262_ru_ru_0012.wav",
+      "language": "ru_ru",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "170247",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 2.4686279296875,
+        "SNR": 10.72836475087789,
+        "voice_projection": 0.9541657959249482
+      },
+      "candidate": {
+        "PESQ": 2.474376678466797,
+        "SNR": 10.729436274899584,
+        "voice_projection": 0.954192884805431
+      },
+      "dp": 0.005748748779296875,
+      "ds": 0.0010715240216931932,
+      "dv": 0.0002465899400195148
+    },
+    {
+      "file": "r262_sw_ke_0013.wav",
+      "language": "sw_ke",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "51630",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 2.297499656677246,
+        "SNR": 14.527778454113474,
+        "voice_projection": 0.9736330204031834
+      },
+      "candidate": {
+        "PESQ": 2.3239545822143555,
+        "SNR": 14.531965319801499,
+        "voice_projection": 0.9736540943678189
+      },
+      "dp": 0.026454925537109375,
+      "ds": 0.004186865688025065,
+      "dv": 0.00018800117320040994
+    },
+    {
+      "file": "r262_ta_in_0014.wav",
+      "language": "ta_in",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "204352",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 3.510192632675171,
+        "SNR": 21.64316737918893,
+        "voice_projection": 0.9942471000978442
+      },
+      "candidate": {
+        "PESQ": 3.5588130950927734,
+        "SNR": 21.66892109028927,
+        "voice_projection": 0.9942688444240129
+      },
+      "dp": 0.04862046241760254,
+      "ds": 0.025753711100339416,
+      "dv": 0.00018995957048453568
+    },
+    {
+      "file": "r262_tr_tr_0015.wav",
+      "language": "tr_tr",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "125825",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 4.387473106384277,
+        "SNR": 20.170446601795152,
+        "voice_projection": 0.9921161890953191
+      },
+      "candidate": {
+        "PESQ": 4.387473106384277,
+        "SNR": 20.170446601795152,
+        "voice_projection": 0.9921161890953191
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_vi_vn_0016.wav",
+      "language": "vi_vn",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": false,
+      "noise_source_id": "114280",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 2.5072381496429443,
+        "SNR": 17.68432744146562,
+        "voice_projection": 0.9866366175278573
+      },
+      "candidate": {
+        "PESQ": 2.5545809268951416,
+        "SNR": 17.696434884127363,
+        "voice_projection": 0.9866616636020412
+      },
+      "dp": 0.047342777252197266,
+      "ds": 0.012107442661744017,
+      "dv": 0.00022049118303176277
+    },
+    {
+      "file": "r262_zu_za_0017.wav",
+      "language": "zu_za",
+      "source": "FLEURS_ESC50",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "115546",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 3.514082670211792,
+        "SNR": 21.229197632179513,
+        "voice_projection": 0.9919075851372943
+      },
+      "candidate": {
+        "PESQ": 3.514082670211792,
+        "SNR": 21.229197632179513,
+        "voice_projection": 0.9919075851372943
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_bn_in_0018.wav",
+      "language": "bn_in",
+      "source": "FLEURS_ESC50",
+      "held_language": true,
+      "held_noise_category": false,
+      "noise_source_id": "52290",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 1.5965425968170166,
+        "SNR": 18.33310584607938,
+        "voice_projection": 0.98632166904755
+      },
+      "candidate": {
+        "PESQ": 1.6280678510665894,
+        "SNR": 18.339459394009218,
+        "voice_projection": 0.986331755057582
+      },
+      "dp": 0.031525254249572754,
+      "ds": 0.006353547929837333,
+      "dv": 8.882043744385166e-05
+    },
+    {
+      "file": "r262_nl_nl_0019.wav",
+      "language": "nl_nl",
+      "source": "FLEURS_ESC50",
+      "held_language": true,
+      "held_noise_category": true,
+      "noise_source_id": "96950",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 3.626835584640503,
+        "SNR": 15.234646118037151,
+        "voice_projection": 0.9817681268148152
+      },
+      "candidate": {
+        "PESQ": 3.655043840408325,
+        "SNR": 15.237988191375138,
+        "voice_projection": 0.9817807291841566
+      },
+      "dp": 0.028208255767822266,
+      "ds": 0.0033420733379863066,
+      "dv": 0.0001114948466341039
+    },
+    {
+      "file": "r262_fi_fi_0020.wav",
+      "language": "fi_fi",
+      "source": "FLEURS_ESC50",
+      "held_language": true,
+      "held_noise_category": false,
+      "noise_source_id": "186935",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 4.026951789855957,
+        "SNR": 20.052049865784927,
+        "voice_projection": 0.9948055020937188
+      },
+      "candidate": {
+        "PESQ": 4.026951789855957,
+        "SNR": 20.052049865784927,
+        "voice_projection": 0.9948055020937188
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_pl_pl_0021.wav",
+      "language": "pl_pl",
+      "source": "FLEURS_ESC50",
+      "held_language": true,
+      "held_noise_category": true,
+      "noise_source_id": "166546",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 3.2074923515319824,
+        "SNR": 19.38761695414816,
+        "voice_projection": 0.997700522002081
+      },
+      "candidate": {
+        "PESQ": 3.2076776027679443,
+        "SNR": 19.394281921484,
+        "voice_projection": 0.9977118275887612
+      },
+      "dp": 0.00018525123596191406,
+      "ds": 0.006664967335840544,
+      "dv": 9.842484759556754e-05
+    },
+    {
+      "file": "r262_te_in_0022.wav",
+      "language": "te_in",
+      "source": "FLEURS_ESC50",
+      "held_language": true,
+      "held_noise_category": false,
+      "noise_source_id": "194981",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 4.147556304931641,
+        "SNR": 22.259030780761154,
+        "voice_projection": 0.9936300946507072
+      },
+      "candidate": {
+        "PESQ": 4.147556304931641,
+        "SNR": 22.259030780761154,
+        "voice_projection": 0.9936300946507072
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262_uk_ua_0023.wav",
+      "language": "uk_ua",
+      "source": "FLEURS_ESC50",
+      "held_language": true,
+      "held_noise_category": true,
+      "noise_source_id": "203377",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 4.591611385345459,
+        "SNR": 21.85290389897231,
+        "voice_projection": 0.9931093236057679
+      },
+      "candidate": {
+        "PESQ": 4.591611385345459,
+        "SNR": 21.85290389897231,
+        "voice_projection": 0.9931093236057679
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0000.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/AirConditioner_9.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 2.933335542678833,
+        "SNR": 12.423001144518349,
+        "voice_projection": 1.0254124025343552
+      },
+      "candidate": {
+        "PESQ": 2.9264864921569824,
+        "SNR": 12.428002717431871,
+        "voice_projection": 1.0254463478059999
+      },
+      "dp": -0.006849050521850586,
+      "ds": 0.005001572913522878,
+      "dv": 0.0002875330962880237
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0001.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/CopyMachine_2.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 2.321038246154785,
+        "SNR": 13.13996250831969,
+        "voice_projection": 0.9940956101162236
+      },
+      "candidate": {
+        "PESQ": 2.3165042400360107,
+        "SNR": 13.139127904295897,
+        "voice_projection": 0.9940922954217625
+      },
+      "dp": -0.004534006118774414,
+      "ds": -0.000834604023792096,
+      "dv": -2.89621219334982e-05
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0002.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/ShuttingDoor_5.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 4.404353141784668,
+        "SNR": 24.235665187466957,
+        "voice_projection": 0.999460232275817
+      },
+      "candidate": {
+        "PESQ": 4.404369831085205,
+        "SNR": 24.235985282710605,
+        "voice_projection": 0.9994594999299586
+      },
+      "dp": 1.6689300537109375e-05,
+      "ds": 0.0003200952436479554,
+      "dv": -6.364512992509913e-06
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0003.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/Typing_2.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 3.5973198413848877,
+        "SNR": 18.707140385622658,
+        "voice_projection": 0.9968559608019057
+      },
+      "candidate": {
+        "PESQ": 3.612542152404785,
+        "SNR": 18.708216528878317,
+        "voice_projection": 0.996863670239233
+      },
+      "dp": 0.015222311019897461,
+      "ds": 0.0010761432556591899,
+      "dv": 6.717426136899488e-05
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0004.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/VacuumCleaner_1.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 4.220775127410889,
+        "SNR": 20.99039271932455,
+        "voice_projection": 0.9999352518188737
+      },
+      "candidate": {
+        "PESQ": 4.220775127410889,
+        "SNR": 20.99039271932455,
+        "voice_projection": 0.9999352518188737
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0005.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/AirportAnnouncements_4.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 4.0997748374938965,
+        "SNR": 22.847645246222285,
+        "voice_projection": 0.9930770988873779
+      },
+      "candidate": {
+        "PESQ": 4.0997748374938965,
+        "SNR": 22.847645246222285,
+        "voice_projection": 0.9930770988873779
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0006.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/Babble_2.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 1.3581048250198364,
+        "SNR": 5.259498697684821,
+        "voice_projection": 0.5647569895357292
+      },
+      "candidate": {
+        "PESQ": 1.3602173328399658,
+        "SNR": 5.253866478399546,
+        "voice_projection": 0.5645649603431404
+      },
+      "dp": 0.0021125078201293945,
+      "ds": -0.005632219285274687,
+      "dv": -0.0029538864278104435
+    },
+    {
+      "file": "r262ms_en_MS_SNSD_0007.wav",
+      "language": "en_MS_SNSD",
+      "source": "MS-SNSD",
+      "held_language": false,
+      "held_noise_category": true,
+      "noise_source_id": "MS_noise_test/Neighbor_2.wav",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 2.0864999294281006,
+        "SNR": 9.607307910016392,
+        "voice_projection": 0.8772161899324549
+      },
+      "candidate": {
+        "PESQ": 2.0860085487365723,
+        "SNR": 9.6063003556686,
+        "voice_projection": 0.877203836399182
+      },
+      "dp": -0.0004913806915283203,
+      "ds": -0.0010075543477920945,
+      "dv": -0.00012232125151279453
+    }
+  ],
+  "source_speaker_disjointness_unknown": true,
+  "public_pretraining_overlap_unknown": true,
+  "original_course_Clean_used": false,
+  "reference_scope": "External numerical scoring only in this separate process after all predictions existed",
+  "no_reference_gain_or_time_fitting": true,
+  "hidden483_measured": false,
+  "GitHub_modified": false,
+  "additional_noise_guard_frozen_before_scores": "research_r266/additional_noise_guard_before_scores.json"
+}
