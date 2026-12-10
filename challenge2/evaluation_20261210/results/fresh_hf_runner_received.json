@@ -1,0 +1,19 @@
+{
+  "files": 28,
+  "pesq_wb": 1.9584214091300964,
+  "snr_db": -4.252700805702862,
+  "hf_applied": 28,
+  "transmissions": [
+    "181",
+    "182",
+    "183",
+    "184",
+    "185"
+  ],
+  "sessions": [
+    "hf_dev_19_12_10_14_56_58__180_185"
+  ],
+  "reference_alignment": "published receiver delay only after completed inference",
+  "elapsed_seconds": 36.80882109999993,
+  "device": "cuda"
+}

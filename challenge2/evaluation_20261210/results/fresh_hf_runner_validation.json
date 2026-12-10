@@ -1,0 +1,15 @@
+{
+  "files": 164,
+  "mean_pesq_wb": 3.531847148406796,
+  "mean_snr_db": 21.819537234803033,
+  "all_io_checks_passed": true,
+  "excluded_files": 0,
+  "reference_gain_or_time_fitted": false,
+  "reference_use": "Numerical scoring only in this separate process, after all output WAVs were saved",
+  "candidate": "gap_r11_strict_hf_r138",
+  "applied_hf_count": 0,
+  "inference_seconds": 101.44573919999993,
+  "python": "3.14.7",
+  "torch": "2.14.1+cu130",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

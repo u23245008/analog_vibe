@@ -1,0 +1,45 @@
+{
+  "candidate": "gap_r11_strict_hf_r138",
+  "received_hf_threshold": 0.8569999933242798,
+  "decoder_delta_strength": 0.3125,
+  "runtime_files": [
+    {
+      "path": "runtime_sources/external/checkpoints/gap-urgenet/Predictor.pt",
+      "bytes": 88469158,
+      "sha256": "1e58c270c12ab953e4df32a34e4b580f780d016bee9bf5580684d6c982f77866"
+    },
+    {
+      "path": "runtime_sources/noisy_adaptation_r11/checkpoints/ema_step0192.pt",
+      "bytes": 88488343,
+      "sha256": "fd6880b5e3b4827d205915c0507a05c7b72b9595ee04d6f383508d1109489cca"
+    },
+    {
+      "path": "assets38005/external/MP-SENet/best_ckpt/g_best_dns",
+      "bytes": 9138054,
+      "sha256": "97a77ba67c5c484c65363bb703ea85962f773ca0819e22ce81b4ec33db5e7206"
+    },
+    {
+      "path": "assets38005/external/MP-SENet/best_ckpt/config.json",
+      "bytes": 520,
+      "sha256": "8239b956d477781cc30123088b07dfdafec14c5e4def5b076d18e208045842a1"
+    },
+    {
+      "path": "hf_evaluation/weights/hf_gate.pt",
+      "bytes": 339849,
+      "sha256": "0e1c7871a700ba206433b4f4dd57c0d783593bae9943de32ce8e0d5f9092e31e"
+    },
+    {
+      "path": "hf_evaluation/weights/hf_decoders.pt",
+      "bytes": 2194612,
+      "sha256": "9c8972d5f46bcbf70f194b36c5b3747987049f98cec93c3651f3cf4fa5b963dd",
+      "parts": [
+        "hf_evaluation/weights/decoder_parts/part00.bin",
+        "hf_evaluation/weights/decoder_parts/part01.bin",
+        "hf_evaluation/weights/decoder_parts/part02.bin",
+        "hf_evaluation/weights/decoder_parts/part03.bin",
+        "hf_evaluation/weights/decoder_parts/part04.bin"
+      ],
+      "tensor_count": 57
+    }
+  ]
+}

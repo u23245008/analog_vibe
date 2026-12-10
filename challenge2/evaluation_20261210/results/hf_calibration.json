@@ -1,0 +1,83 @@
+{
+  "fit_transmissions": [
+    "176",
+    "177",
+    "178",
+    "179",
+    "180"
+  ],
+  "calibration_transmissions": [
+    "186",
+    "187",
+    "188",
+    "189",
+    "190"
+  ],
+  "excluded_evaluation_transmissions": [
+    "181",
+    "182",
+    "183",
+    "184",
+    "185"
+  ],
+  "fit_recording_sessions": [
+    "19_12_10_14_39_04__176_180"
+  ],
+  "calibration_recording_sessions": [
+    "hf_dev_19_12_10_15_16_58__186_190"
+  ],
+  "development_speakers": [
+    "speaker004",
+    "speaker005",
+    "speaker019",
+    "speaker020",
+    "speaker024"
+  ],
+  "fit_recorded_clips": 60,
+  "calibration_recorded_clips": 29,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "examples_per_training_type": {
+    "0": 1073,
+    "3": 231,
+    "1": 490,
+    "2": 660
+  },
+  "examples_per_development_type": {
+    "0": 186,
+    "3": 6,
+    "1": 240,
+    "2": 29
+  },
+  "rates_order": [
+    "other_trigger",
+    "simulated_hf_trigger",
+    "received_hf_recall",
+    "additive_hf_trigger"
+  ],
+  "models": 2,
+  "steps_per_model": 480,
+  "profiles": {
+    "strict_hf": {
+      "threshold": 0.8569999933242798,
+      "development_fpr_budget_per_negative_type": 0.01,
+      "development_rates": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "balanced_hf": {
+      "threshold": 0.03200000151991844,
+      "development_fpr_budget_per_negative_type": 0.03,
+      "development_rates": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "provided_clean_used": false,
+  "sd_used": false
+}
