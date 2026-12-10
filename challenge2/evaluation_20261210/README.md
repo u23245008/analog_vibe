@@ -56,3 +56,5 @@ CUDA가 없는 환경에서는 `--device cpu`를 사용합니다. 의존성은 �
 - **날씨 실험**에는 CC0 또는 CC BY 4.0으로 공개된 Freesound 현장 녹음의 공개 MP3를 사용했습니다. 발화 구간을 선별한 뒤 원본 세션 단위로 분리했습니다. ESC-50 날씨 잡음의 폴드 1–4는 기존 증강에 사용했고 폴드 5 별도 소스는 환경 평가용으로 사용했습니다. 실제 날씨 녹음의 DNSMOS와 짝지은 합성 입력의 PESQ·SNR을 구분했습니다. [날씨 녹음과 라이선스](results/weather_sources.json) · [ESC-50 데이터](https://doi.org/10.7910/DVN/YDEPUT)
 
 이 스냅샷의 추가 학습에는 SD와 과제 Clean을 사용하지 않았습니다. 과제 Clean은 출력 완료 후 분리된 수치 채점에만 사용했습니다. [수치 비교 CSV](results/)와 [AI 활용 내역 초안](AI_USAGE_DRAFT.md)을 제공합니다.
+
+[새 체크아웃의 HF·일반 음성 추론 검사](results/fresh_checkout_gpu_smoke.json)에서 HF 입력과 일반 입력의 파일명·형식 및 보정 분기를 확인할 수 있습니다.

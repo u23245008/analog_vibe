@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "environment": "Fresh GitHub checkout, inherited LFS GAP assets materialized",
+  "device": "cuda",
+  "input_count": 2,
+  "output_format": "16 kHz, mono, PCM-16, 48000 samples",
+  "model_asset_hashes_verified": true,
+  "provided_clean_used": false,
+  "decisions": [
+    {
+      "file": "radio_example.wav",
+      "received_hf_score": 0.9802857637405396,
+      "applied_hf_model": true
+    },
+    {
+      "file": "speech_example.wav",
+      "received_hf_score": 0.006973405368626118,
+      "applied_hf_model": false
+    }
+  ]
+}

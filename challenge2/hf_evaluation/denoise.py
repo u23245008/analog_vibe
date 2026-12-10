@@ -79,7 +79,8 @@ class Denoiser:
         return predictor.to(self.device).eval().requires_grad_(False)
 
     def load_expert(self):
-        sys.path.insert(0, str(CHALLENGE / 'external/MP-SENet'))
+        # Use the inference-only model and utilities, and resolve its Transformer from the shared runtime.
+        sys.path[:0] = [str(CHALLENGE / 'external/MP-SENet'), str(RUNTIME / 'external/MP-SENet')]
         from models.model import MPNet
         from external.zipenhancer.core import mag_pha_istft, mag_pha_stft
 
