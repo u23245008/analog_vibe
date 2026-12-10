@@ -1,6 +1,6 @@
 """Enhance a new WAV or a WAV folder using the selected 3.8382 research recipe.
 
-python denoise_38365.py --input input --output output --device auto
+python denoise_38382.py --input input --output output --device auto
 Inputs are resampled to mono 16 kHz, split into three-second segments and
 reflect-padded when short. Output is saved directly below the output folder with the same filename,
 sample rate, length and channel count (enhanced mono is repeated for multichannel input).
