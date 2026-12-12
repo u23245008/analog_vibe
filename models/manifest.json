@@ -1,0 +1,121 @@
+{
+  "gap": {
+    "fft_len": 0.032,
+    "hop_len": 0.016,
+    "win_len": 0.032,
+    "n_srcs": 1,
+    "n_imics": 1,
+    "n_layers": 10,
+    "lstm_hidden_units": 200,
+    "attn_n_head": 8,
+    "attn_qk_output_channel": 4,
+    "emb_dim": 96,
+    "emb_ks": 4,
+    "emb_hs": 1,
+    "activation": "prelu",
+    "eps": 1e-05
+  },
+  "zip": {
+    "type": "speech_zipenhancer_ans_multiloss_16k_base",
+    "dense_channel": 64,
+    "num_tsconformers": 4,
+    "former_name": "Zipformer2DualPathEncoder",
+    "former_conf": {
+      "num_encoder_layers": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "downsampling_factor": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "f_downsampling_factor": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "encoder_dim": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "pos_dim": 24,
+      "num_heads": 4,
+      "query_head_dim": 12,
+      "pos_head_dim": 4,
+      "value_head_dim": 8,
+      "feedforward_dim": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "cnn_module_kernel": 15,
+      "causal": false,
+      "encoder_unmasked_dim": 64,
+      "warmup_batches": 4000.0
+    },
+    "batch_first": true,
+    "model_num_spks": 1
+  },
+  "mp": {
+    "num_gpus": 0,
+    "batch_size": 4,
+    "learning_rate": 0.0005,
+    "adam_b1": 0.8,
+    "adam_b2": 0.99,
+    "lr_decay": 0.99,
+    "seed": 1234,
+    "dense_channel": 64,
+    "compress_factor": 0.3,
+    "num_tsconformers": 4,
+    "beta": 2.0,
+    "sampling_rate": 16000,
+    "segment_size": 32000,
+    "n_fft": 400,
+    "hop_size": 100,
+    "win_size": 400,
+    "num_workers": 4,
+    "dist_config": {
+      "dist_backend": "nccl",
+      "dist_url": "tcp://localhost:54321",
+      "world_size": 1
+    }
+  },
+  "hf_threshold": 0.8569999933242798,
+  "hf_strength": 0.3125,
+  "hf_tensor_count": 57,
+  "files": [
+    {
+      "file": "gap_predictor.pt",
+      "bytes": 88485315,
+      "sha256": "8013840b15870b8b6578317f02cb074b813091651c9458441ebca51739c668c2"
+    },
+    {
+      "file": "hf_decoders.pt",
+      "bytes": 2194612,
+      "sha256": "9c8972d5f46bcbf70f194b36c5b3747987049f98cec93c3651f3cf4fa5b963dd"
+    },
+    {
+      "file": "hf_gate.pt",
+      "bytes": 339849,
+      "sha256": "0e1c7871a700ba206433b4f4dd57c0d783593bae9943de32ce8e0d5f9092e31e"
+    },
+    {
+      "file": "mp_senet.pt",
+      "bytes": 9138054,
+      "sha256": "97a77ba67c5c484c65363bb703ea85962f773ca0819e22ce81b4ec33db5e7206"
+    },
+    {
+      "file": "zipenhancer.pt",
+      "bytes": 8424575,
+      "sha256": "b18896915e27a821585584221d0c0820f35e12145315ae3f1e73ccd5a68d195f"
+    }
+  ]
+}

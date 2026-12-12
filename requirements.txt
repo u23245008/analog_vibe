@@ -1,1 +1,5 @@
--r challenge2/requirements-38005.txt
+numpy==2.3.5
+scipy==1.18.1
+soundfile==0.14.0
+einops==0.8.1
+torch==2.11.0

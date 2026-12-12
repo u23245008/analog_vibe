@@ -1,0 +1,30 @@
+{
+  "scores": {
+    "course164": {
+      "pesq_wb": 3.599041459763922,
+      "snr_db": 14.078462757497917
+    },
+    "external54": {
+      "pesq_wb": 3.0721790062056646,
+      "snr_db": 10.492521985981242
+    },
+    "combined218": {
+      "pesq_wb": 3.4685342464971978,
+      "snr_db": 13.190202199415806
+    }
+  },
+  "validation_seconds": {
+    "course164": 110.95248199999332,
+    "combined218": 148.68853279999894
+  },
+  "tested_batch_size": 2,
+  "gap_checkpoint_sha256": "8013840b15870b8b6578317f02cb074b813091651c9458441ebca51739c668c2",
+  "files": {
+    "course164": 164,
+    "external54": 54,
+    "combined218": 218
+  },
+  "selection": "receiver_focus44/step_0240.pt",
+  "validation_references_for_scoring_only": true,
+  "external54_includes_official_hidden_set": false
+}

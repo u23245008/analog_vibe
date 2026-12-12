@@ -1,9 +1,5 @@
+/input/
+/output/
+/.venv/
 __pycache__/
-*.py[cod]
-.venv/
-input/
-output/
-challenge2/.runtime38005/
-challenge2/.runtime38365/
-*.log
-.cache/
+*.pyc

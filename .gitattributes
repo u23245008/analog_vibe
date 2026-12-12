@@ -1,8 +1,5 @@
-* -text
-challenge2/assets38365/weights/*.pt filter=lfs diff=lfs merge=lfs -text
-challenge2/assets38365/noisy_teacher_bank.zip filter=lfs diff=lfs merge=lfs -text
-challenge2/artifacts/runner38005_bank.zip filter=lfs diff=lfs merge=lfs -text
-challenge2/runtime_sources/**/*.pt filter=lfs diff=lfs merge=lfs -text
-challenge2/runtime_sources/**/*.pth filter=lfs diff=lfs merge=lfs -text
-challenge2/runtime_sources/**/*.ckpt filter=lfs diff=lfs merge=lfs -text
-challenge2/runtime_sources/**/*.onnx filter=lfs diff=lfs merge=lfs -text
+/models/gap_predictor.pt filter=lfs diff=lfs merge=lfs -text
+/models/zipenhancer.pt filter=lfs diff=lfs merge=lfs -text
+/models/mp_senet.pt filter=lfs diff=lfs merge=lfs -text
+/models/hf_gate.pt filter=lfs diff=lfs merge=lfs -text
+/models/hf_decoders.pt filter=lfs diff=lfs merge=lfs -text
