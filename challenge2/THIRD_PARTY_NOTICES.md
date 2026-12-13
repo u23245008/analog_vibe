@@ -22,3 +22,8 @@ Apache-2.0 전문은 `external/licenses/Apache-2.0.txt`, MP-SENet의 MIT 고지�
 - **고정 참조 자료**: 수업에서 배포한 Train Noisy 1,296개, 그 모델 추정 잡음·음성, Train 잡음 검색용 메타데이터 세 필드만 묶었습니다. 제공 Clean 및 Validation 원본·처리본은 참조 ZIP에 포함하지 않았습니다.
 
 실행 자산과 참조 ZIP은 버전별 SHA-256으로 확인합니다. 새 입력 처리에는 과거 Validation 처리 WAV나 파일별 점수표를 읽지 않습니다. 과거 실험 출력은 현재 main에 포함하지 않습니다.
+
+## Selected r396 additions
+
+The additional native networks and heads use the GAP/TFGridNet base already credited above, with team fine-tuning on authorized external recorded speech and Noisy-only teacher estimates. The final22-coefficient complex spectral calibrator is team code. It uses current Noisy, restoration and native estimates, without reference speech at inference.
+External recorded training speech: Google FLEURS revision70bb2e84b976b7e960aa89f1c648e09c59f894dd (CC-BY4.0), and the VoiceBank/LibriSpeech external replay sources already credited above. Environmental noise: ESC-50, its metadata and academic noncommercial CC-BY-NC3.0 conditions. No external training audio or course Clean WAV is included here. Original course Clean is used only for separate numerical grading. Public model pretraining overlap is not fully known.

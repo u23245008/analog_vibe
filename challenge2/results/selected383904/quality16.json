@@ -1,0 +1,426 @@
+{
+  "complete": true,
+  "files": 16,
+  "method": "Nonpersonalized DNSMOS P.835, official repetition and polynomial calibration",
+  "upstream": "https://github.com/microsoft/DNS-Challenge/tree/785ab12275d5cf9341c5e946b0eee9f8825ece3b/DNSMOS",
+  "upstream_local_record": {
+    "repo": "https://github.com/microsoft/DNS-Challenge",
+    "commit": "785ab12275d5cf9341c5e946b0eee9f8825ece3b",
+    "purpose": "Non-intrusive quality estimation of saved outputs only"
+  },
+  "model_sha256": "269fbebdb513aa23cddfbb593542ecc540284a91849ac50516870e1ac78f6edd",
+  "onnxruntime": "1.32.0",
+  "original_Clean_read": false,
+  "any_reference_audio_read": false,
+  "short_clip_caution": "3s repeated to12s,3windows; estimated relative quality only, not human listening or a universal naturalness guarantee",
+  "baseline": {
+    "SIG": 3.5421673470121564,
+    "BAK": 4.048498354204356,
+    "OVRL": 3.2409010169786185
+  },
+  "per_file": [
+    {
+      "file": "r412_ar_eg_0004.wav",
+      "baseline": {
+        "SIG": 3.6610689164926074,
+        "BAK": 4.10387899003668,
+        "OVRL": 3.388020072658733,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.661071115206271,
+        "BAK": 4.103874969885615,
+        "OVRL": 3.3880189609079014,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 2.1987136635814863e-06,
+        "BAK": -4.020151065375899e-06,
+        "OVRL": -1.1117508313951419e-06
+      }
+    },
+    {
+      "file": "r412_cmn_hans_cn_0009.wav",
+      "baseline": {
+        "SIG": 3.532830614592742,
+        "BAK": 4.125991319770809,
+        "OVRL": 3.2762113904102437,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.5331877376787606,
+        "BAK": 4.125035131260655,
+        "OVRL": 3.275923499046832,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 0.00035712308601842935,
+        "BAK": -0.000956188510153666,
+        "OVRL": -0.0002878913634116742
+      }
+    },
+    {
+      "file": "r412_cs_cz_0014.wav",
+      "baseline": {
+        "SIG": 3.4202261833199823,
+        "BAK": 4.052594584392629,
+        "OVRL": 3.14364669609778,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.4211537964971535,
+        "BAK": 4.053042770048196,
+        "OVRL": 3.144196503989399,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 0.0009276131771711604,
+        "BAK": 0.0004481856555669239,
+        "OVRL": 0.0005498078916192917
+      }
+    },
+    {
+      "file": "r412_da_dk_0006.wav",
+      "baseline": {
+        "SIG": 3.699063508760337,
+        "BAK": 4.20627644284819,
+        "OVRL": 3.4766736172258375,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.697831283699407,
+        "BAK": 4.204900761035774,
+        "OVRL": 3.474410542290994,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -0.0012322250609302365,
+        "BAK": -0.0013756818124157633,
+        "OVRL": -0.0022630749348433454
+      }
+    },
+    {
+      "file": "r412_el_gr_0011.wav",
+      "baseline": {
+        "SIG": 3.7465642571064555,
+        "BAK": 4.009461572967165,
+        "OVRL": 3.3669660200900244,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.7465667931659508,
+        "BAK": 4.009462067691107,
+        "OVRL": 3.3669682621592294,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 2.5360594952950066e-06,
+        "BAK": 4.947239418129357e-07,
+        "OVRL": 2.2420692049607283e-06
+      }
+    },
+    {
+      "file": "r412_en_us_0002.wav",
+      "baseline": {
+        "SIG": 3.3450108589653156,
+        "BAK": 3.9348614228971677,
+        "OVRL": 3.016263976309812,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.344316770966975,
+        "BAK": 3.933388448688591,
+        "OVRL": 3.014969844023294,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -0.0006940879983403647,
+        "BAK": -0.0014729742085766162,
+        "OVRL": -0.0012941322865178684
+      }
+    },
+    {
+      "file": "r412_fi_fi_0015.wav",
+      "baseline": {
+        "SIG": 3.4473788374417915,
+        "BAK": 4.147627811707444,
+        "OVRL": 3.222263070484236,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.4436022063171814,
+        "BAK": 4.147195815642238,
+        "OVRL": 3.2191615033147127,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -0.0037766311246101303,
+        "BAK": -0.00043199606520616385,
+        "OVRL": -0.003101567169523367
+      }
+    },
+    {
+      "file": "r412_he_il_0012.wav",
+      "baseline": {
+        "SIG": 3.44221653394112,
+        "BAK": 4.10099133793984,
+        "OVRL": 3.205969819547472,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.44221653394112,
+        "BAK": 4.10099133793984,
+        "OVRL": 3.205969819547472,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 0.0,
+        "BAK": 0.0,
+        "OVRL": 0.0
+      }
+    },
+    {
+      "file": "r412_id_id_0013.wav",
+      "baseline": {
+        "SIG": 3.5730955697759272,
+        "BAK": 4.049950331872529,
+        "OVRL": 3.2751223199108113,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.5731264918237464,
+        "BAK": 4.049532487060686,
+        "OVRL": 3.274640745232698,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 3.092204781918184e-05,
+        "BAK": -0.00041784481184325983,
+        "OVRL": -0.00048157467811327237
+      }
+    },
+    {
+      "file": "r412_ja_jp_0008.wav",
+      "baseline": {
+        "SIG": 3.6676443315885825,
+        "BAK": 4.174840269114206,
+        "OVRL": 3.428244503421119,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.667463570155405,
+        "BAK": 4.173629211883544,
+        "OVRL": 3.4273985806952374,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -0.00018076143317768967,
+        "BAK": -0.0012110572306625045,
+        "OVRL": -0.000845922725881465
+      }
+    },
+    {
+      "file": "r412_ko_kr_0000.wav",
+      "baseline": {
+        "SIG": 3.511253990690817,
+        "BAK": 4.0518477626700005,
+        "OVRL": 3.213991631456432,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.505143266090783,
+        "BAK": 4.047529485525008,
+        "OVRL": 3.206573497817025,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -0.006110724600033812,
+        "BAK": -0.004318277144992777,
+        "OVRL": -0.007418133639407021
+      }
+    },
+    {
+      "file": "r412_pl_pl_0001.wav",
+      "baseline": {
+        "SIG": 3.2767764644914603,
+        "BAK": 3.987640974502277,
+        "OVRL": 2.9720139904543603,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.2719126716325646,
+        "BAK": 3.983150629709069,
+        "OVRL": 2.9656352414528313,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -0.00486379285889571,
+        "BAK": -0.004490344793207868,
+        "OVRL": -0.006378749001529016
+      }
+    },
+    {
+      "file": "r412_ro_ro_0007.wav",
+      "baseline": {
+        "SIG": 3.563181342733949,
+        "BAK": 4.162166833672491,
+        "OVRL": 3.323339273297215,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.560598823320306,
+        "BAK": 4.161102866975325,
+        "OVRL": 3.320402626381849,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -0.0025825194136430696,
+        "BAK": -0.00106396669716613,
+        "OVRL": -0.0029366469153657704
+      }
+    },
+    {
+      "file": "r412_sw_ke_0010.wav",
+      "baseline": {
+        "SIG": 3.510967540496693,
+        "BAK": 3.329085031880619,
+        "OVRL": 2.7682349887632847,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.511022886960614,
+        "BAK": 3.3296024378150344,
+        "OVRL": 2.768008577578367,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 5.5346463920802336e-05,
+        "BAK": 0.0005174059344152937,
+        "OVRL": -0.0002264111849177297
+      }
+    },
+    {
+      "file": "r412_th_th_0003.wav",
+      "baseline": {
+        "SIG": 3.6491458338228235,
+        "BAK": 4.156147950342,
+        "OVRL": 3.3934574416318926,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.6501126950913134,
+        "BAK": 4.157900251173215,
+        "OVRL": 3.3953065819058112,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": 0.0009668612684898825,
+        "BAK": 0.0017523008312156918,
+        "OVRL": 0.0018491402739186924
+      }
+    },
+    {
+      "file": "r412_zu_za_0005.wav",
+      "baseline": {
+        "SIG": 3.6282527679738936,
+        "BAK": 4.1826110306556465,
+        "OVRL": 3.3839974598986426,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "candidate": {
+        "SIG": 3.6282442890868705,
+        "BAK": 4.182602985439781,
+        "OVRL": 3.383983819113359,
+        "seconds": 3.0,
+        "repeated_for9_01s": true,
+        "hops": 3
+      },
+      "delta": {
+        "SIG": -8.478887023155579e-06,
+        "BAK": -8.045215865948308e-06,
+        "OVRL": -1.3640785283541845e-05
+      }
+    }
+  ],
+  "guard": {
+    "checks": 32,
+    "denied": [],
+    "audio_scope": "Explicit permitted paths only; course Clean excluded",
+    "provided_course_Clean_audio_allowed": false,
+    "audio_allowlist_count": 32
+  },
+  "seconds": 30.93911647796631,
+  "GitHub_modified": false,
+  "candidate": {
+    "SIG": 3.5410981832271515,
+    "BAK": 4.047683853610855,
+    "OVRL": 3.2394730378410634
+  },
+  "delta": {
+    "SIG": -0.0010691637850048785,
+    "BAK": -0.0008145005935009664,
+    "OVRL": -0.001427979137555102
+  }
+}

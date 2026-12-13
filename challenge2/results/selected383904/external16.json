@@ -1,0 +1,427 @@
+{
+  "complete": true,
+  "candidate": "r396_src1_t10",
+  "files": 16,
+  "panels": [
+    "fixed_external_recorded16_after_freeze"
+  ],
+  "baseline": {
+    "PESQ": 3.5543997287750244,
+    "SNR": 17.27586705175099
+  },
+  "candidate_mean": {
+    "PESQ": 3.557632163167,
+    "SNR": 17.278652938659896
+  },
+  "delta_PESQ": 0.003232434391975403,
+  "delta_SNR": 0.0027858869089070204,
+  "PESQ_improved_files": 9,
+  "SNR_improved_files": 14,
+  "group_PESQ_changes": {
+    "language": {
+      "ar_eg": -4.291534423828125e-06,
+      "cmn_hans_cn": 0.005416393280029297,
+      "cs_cz": -0.003877401351928711,
+      "da_dk": 0.020246505737304688,
+      "el_gr": 6.198883056640625e-06,
+      "en_us": -0.0010228157043457031,
+      "fi_fi": -0.001325845718383789,
+      "he_il": 0.0,
+      "id_id": 0.001998424530029297,
+      "ja_jp": 0.010349035263061523,
+      "ko_kr": 0.013192415237426758,
+      "pl_pl": 0.002140522003173828,
+      "ro_ro": 0.004286527633666992,
+      "sw_ke": -0.0011649131774902344,
+      "th_th": 0.0014824867248535156,
+      "zu_za": -4.291534423828125e-06
+    },
+    "noise_category": {
+      "cow": 0.01177072525024414,
+      "drinking_sipping": 0.0007443428039550781,
+      "laughing": -2.1457672119140625e-06,
+      "pig": 0.0037784576416015625,
+      "sheep": -0.0010938644409179688,
+      "sneezing": 0.0009970664978027344,
+      "washing_machine": 0.0014803409576416016,
+      "wind": 0.008184552192687988
+    },
+    "condition": {
+      "device": 0.0066596269607543945,
+      "plain": 0.0029671192169189453,
+      "room": 0.003121316432952881,
+      "room_device": 0.00018167495727539062
+    }
+  },
+  "noise_group_SNR_changes": {
+    "cow": 0.007890221485202353,
+    "drinking_sipping": 0.0006698633372934637,
+    "laughing": 4.439330364647276e-06,
+    "pig": 0.005220564153940899,
+    "sheep": 0.0033101552312508886,
+    "sneezing": 0.000307596073980676,
+    "washing_machine": 0.002081761720627462,
+    "wind": 0.0028024939385957737
+  },
+  "clustered_CI97_5": {
+    "language": [
+      0.00020806696265935902,
+      0.007050165161490442
+    ],
+    "noise_source_id": [
+      0.00023490469902753833,
+      0.0069758826866745975
+    ],
+    "noise_category": [
+      0.0004098232835531235,
+      0.0068628987297415745
+    ]
+  },
+  "checks": {
+    "mean_PESQ_improves": true,
+    "mean_SNR_not_lower": true,
+    "min_file_PESQ": true,
+    "min_file_SNR": true,
+    "voice_projection": true,
+    "all_language_means": true,
+    "all_noise_means": true,
+    "all_acoustic_means": true,
+    "all_noise_SNR_means": true,
+    "language_CI_positive": true,
+    "noise_source_CI_positive": true,
+    "noise_category_CI_positive": true
+  },
+  "eligible": true,
+  "per_file": [
+    {
+      "file": "r412_ko_kr_0000.wav",
+      "language": "ko_kr",
+      "noise_category": "cow",
+      "noise_source_id": "202795",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 3.1233181953430176,
+        "SNR": 13.20254438905921,
+        "voice": 0.9884065437684139
+      },
+      "candidate": {
+        "PESQ": 3.1365106105804443,
+        "SNR": 13.213599604069955,
+        "voice": 0.9884667465629214
+      },
+      "dp": 0.013192415237426758,
+      "ds": 0.011055215010745911,
+      "dv": 0.0005290322163941733
+    },
+    {
+      "file": "r412_pl_pl_0001.wav",
+      "language": "pl_pl",
+      "noise_category": "pig",
+      "noise_source_id": "103422",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 4.041618347167969,
+        "SNR": 18.314960351008153,
+        "voice": 0.9874296619319595
+      },
+      "candidate": {
+        "PESQ": 4.043758869171143,
+        "SNR": 18.32382749405013,
+        "voice": 0.9874470819348469
+      },
+      "dp": 0.002140522003173828,
+      "ds": 0.008867143041975112,
+      "dv": 0.00015323307953075537
+    },
+    {
+      "file": "r412_en_us_0002.wav",
+      "language": "en_us",
+      "noise_category": "sheep",
+      "noise_source_id": "182508",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 3.3221631050109863,
+        "SNR": 18.49423352053994,
+        "voice": 0.991057435837552
+      },
+      "candidate": {
+        "PESQ": 3.3211402893066406,
+        "SNR": 18.499872686761247,
+        "voice": 0.9910669849017755
+      },
+      "dp": -0.0010228157043457031,
+      "ds": 0.005639166221307335,
+      "dv": 8.369012270344715e-05
+    },
+    {
+      "file": "r412_th_th_0003.wav",
+      "language": "th_th",
+      "noise_category": "drinking_sipping",
+      "noise_source_id": "144253",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 3.6675751209259033,
+        "SNR": 19.911719685246435,
+        "voice": 0.996982978942032
+      },
+      "candidate": {
+        "PESQ": 3.669057607650757,
+        "SNR": 19.91305722049279,
+        "voice": 0.9969851754698946
+      },
+      "dp": 0.0014824867248535156,
+      "ds": 0.001337535246353383,
+      "dv": 1.9136512846848306e-05
+    },
+    {
+      "file": "r412_ar_eg_0004.wav",
+      "language": "ar_eg",
+      "noise_category": "laughing",
+      "noise_source_id": "263775",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 3.5942511558532715,
+        "SNR": 21.801445970204625,
+        "voice": 1.003722569727134
+      },
+      "candidate": {
+        "PESQ": 3.5942468643188477,
+        "SNR": 21.801454848865355,
+        "voice": 1.0037225628887092
+      },
+      "dp": -4.291534423828125e-06,
+      "ds": 8.878660729294552e-06,
+      "dv": -5.917751064683606e-08
+    },
+    {
+      "file": "r412_zu_za_0005.wav",
+      "language": "zu_za",
+      "noise_category": "sneezing",
+      "noise_source_id": "187979",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 3.7497787475585938,
+        "SNR": 15.442710014006138,
+        "voice": 0.9811453847252699
+      },
+      "candidate": {
+        "PESQ": 3.74977445602417,
+        "SNR": 15.442735299429732,
+        "voice": 0.981146062030957
+      },
+      "dp": -4.291534423828125e-06,
+      "ds": 2.528542359314656e-05,
+      "dv": 5.9960537036933e-06
+    },
+    {
+      "file": "r412_da_dk_0006.wav",
+      "language": "da_dk",
+      "noise_category": "wind",
+      "noise_source_id": "47714",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 2.872972249984741,
+        "SNR": 16.243365753210995,
+        "voice": 0.990900695656008
+      },
+      "candidate": {
+        "PESQ": 2.893218755722046,
+        "SNR": 16.24920767780595,
+        "voice": 0.9909160172684282
+      },
+      "dp": 0.020246505737304688,
+      "ds": 0.005841924594953696,
+      "dv": 0.00013430286836596913
+    },
+    {
+      "file": "r412_ro_ro_0007.wav",
+      "language": "ro_ro",
+      "noise_category": "washing_machine",
+      "noise_source_id": "135469",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 3.3763976097106934,
+        "SNR": 15.999525067796688,
+        "voice": 0.9757348881905029
+      },
+      "candidate": {
+        "PESQ": 3.3806841373443604,
+        "SNR": 16.000840322488656,
+        "voice": 0.9757395730266705
+      },
+      "dp": 0.004286527633666992,
+      "ds": 0.0013152546919688035,
+      "dv": 4.1703820094403326e-05
+    },
+    {
+      "file": "r412_ja_jp_0008.wav",
+      "language": "ja_jp",
+      "noise_category": "cow",
+      "noise_source_id": "117795",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 3.735724925994873,
+        "SNR": 14.687628379234578,
+        "voice": 0.9926767488534636
+      },
+      "candidate": {
+        "PESQ": 3.7460739612579346,
+        "SNR": 14.692353607194237,
+        "voice": 0.9926952994662065
+      },
+      "dp": 0.010349035263061523,
+      "ds": 0.004725227959658795,
+      "dv": 0.00016231574847160743
+    },
+    {
+      "file": "r412_cmn_hans_cn_0009.wav",
+      "language": "cmn_hans_cn",
+      "noise_category": "pig",
+      "noise_source_id": "208757",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 2.511726140975952,
+        "SNR": 12.342599199124386,
+        "voice": 0.9717724851031314
+      },
+      "candidate": {
+        "PESQ": 2.5171425342559814,
+        "SNR": 12.344173184390293,
+        "voice": 0.9717834061345382
+      },
+      "dp": 0.005416393280029297,
+      "ds": 0.0015739852659066855,
+      "dv": 9.761373363215001e-05
+    },
+    {
+      "file": "r412_sw_ke_0010.wav",
+      "language": "sw_ke",
+      "noise_category": "sheep",
+      "noise_source_id": "196660",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 4.124462604522705,
+        "SNR": 19.62528125992518,
+        "voice": 0.9913180314518686
+      },
+      "candidate": {
+        "PESQ": 4.123297691345215,
+        "SNR": 19.626262404166376,
+        "voice": 0.9913216347681582
+      },
+      "dp": -0.0011649131774902344,
+      "ds": 0.0009811442411944427,
+      "dv": 3.1572058357181496e-05
+    },
+    {
+      "file": "r412_el_gr_0011.wav",
+      "language": "el_gr",
+      "noise_category": "drinking_sipping",
+      "noise_source_id": "188191",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 4.1364946365356445,
+        "SNR": 20.72259123731829,
+        "voice": 0.9943991798848628
+      },
+      "candidate": {
+        "PESQ": 4.136500835418701,
+        "SNR": 20.722593428746524,
+        "voice": 0.9943991912016849
+      },
+      "dp": 6.198883056640625e-06,
+      "ds": 2.191428233544457e-06,
+      "dv": 9.885030926552695e-08
+    },
+    {
+      "file": "r412_he_il_0012.wav",
+      "language": "he_il",
+      "noise_category": "laughing",
+      "noise_source_id": "36164",
+      "condition": "room",
+      "baseline": {
+        "PESQ": 4.344863414764404,
+        "SNR": 22.636748490314893,
+        "voice": 0.9969522817886377
+      },
+      "candidate": {
+        "PESQ": 4.344863414764404,
+        "SNR": 22.636748490314893,
+        "voice": 0.9969522817886377
+      },
+      "dp": 0.0,
+      "ds": 0.0,
+      "dv": 0.0
+    },
+    {
+      "file": "r412_id_id_0013.wav",
+      "language": "id_id",
+      "noise_category": "sneezing",
+      "noise_source_id": "47273",
+      "condition": "device",
+      "baseline": {
+        "PESQ": 3.805259943008423,
+        "SNR": 16.64089820582101,
+        "voice": 0.9878564762883739
+      },
+      "candidate": {
+        "PESQ": 3.807258367538452,
+        "SNR": 16.641488112545378,
+        "voice": 0.987858051505883
+      },
+      "dp": 0.001998424530029297,
+      "ds": 0.0005899067243682055,
+      "dv": 1.3850346542398536e-05
+    },
+    {
+      "file": "r412_cs_cz_0014.wav",
+      "language": "cs_cz",
+      "noise_category": "wind",
+      "noise_source_id": "117773",
+      "condition": "room_device",
+      "baseline": {
+        "PESQ": 3.3145506381988525,
+        "SNR": 15.828018386946002,
+        "voice": 0.9882002412768743
+      },
+      "candidate": {
+        "PESQ": 3.310673236846924,
+        "SNR": 15.82778145022824,
+        "voice": 0.9881984081368084
+      },
+      "dp": -0.003877401351928711,
+      "ds": -0.00023693671776214842,
+      "dv": -1.6112591767571974e-05
+    },
+    {
+      "file": "r412_fi_fi_0015.wav",
+      "language": "fi_fi",
+      "noise_category": "washing_machine",
+      "noise_source_id": "156393",
+      "condition": "plain",
+      "baseline": {
+        "PESQ": 3.1492388248443604,
+        "SNR": 14.519602918259313,
+        "voice": 0.98869968486161
+      },
+      "candidate": {
+        "PESQ": 3.1479129791259766,
+        "SNR": 14.522451187008599,
+        "voice": 0.9887106811112916
+      },
+      "dp": -0.001325845718383789,
+      "ds": 0.0028482687492861203,
+      "dv": 9.660332808071986e-05
+    }
+  ],
+  "model_unchanged_across_panels": true,
+  "no_model_selection_on_this_test": true,
+  "provided_Clean_used": false,
+  "reference_gain_or_time_fitted": false,
+  "excluded_files": 0,
+  "GitHub_modified": false,
+  "limitations": "Fixed small simulated recorded-noise panels; unknown public-pretraining/speaker overlap; no guarantee for hidden483 or every noise",
+  "exploratory_additional_comparison": true,
+  "not_used_to_refit_or_change_primary_selection": true,
+  "original_source_report_sha256": "19b1c330a34b51e9a4ac8c92a8f81bd659497766cc9f0d6843af301ae03b8af5"
+}

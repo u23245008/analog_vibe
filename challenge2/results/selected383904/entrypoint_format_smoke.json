@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "synthetic_spoken_speech_generated": false,
+  "signals": "Zero-valued I/O tests only, not training or listening examples",
+  "files": [
+    {
+      "file": "mono16k.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "samples": 48000,
+      "passed": true
+    },
+    {
+      "file": "stereo24k.wav",
+      "sample_rate": 24000,
+      "channels": 2,
+      "samples": 13337,
+      "passed": true
+    }
+  ],
+  "working_directory_outside_repository": true,
+  "provided_Clean_read": false
+}

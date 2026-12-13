@@ -1,0 +1,12 @@
+{
+  "candidate": "r396_src1_t10",
+  "Validation164": "Research outputs, separately scored; not a fresh full164 portable cold rerun",
+  "external16": "Whole research system from Noisy, followed by fixed candidate and bit-exact research replay",
+  "extra_comparison_is_exploratory": true,
+  "PESQ_gain_vs_confirmed_baseline": 5.328800620096885e-05,
+  "primary_minimum_gain_criterion_passed": false,
+  "hidden483_measured": false,
+  "provided_Clean": "Numerical scoring only after complete outputs",
+  "packaged_portability": "packaged_port16.json will record measured status",
+  "CPU_CUDA_full_scores_measured": false
+}

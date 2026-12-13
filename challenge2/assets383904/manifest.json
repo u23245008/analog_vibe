@@ -1,0 +1,62 @@
+{
+  "complete": true,
+  "candidate": "r396_src1_t10",
+  "base_commit": "1d4d69aa690f0d6db9703985d9415dd96637a271",
+  "weights": {
+    "head_a": {
+      "path": "weights/head_a.pt",
+      "sha256": "b7617a80c67c3cd93b7fea67a99f58c8126968ff407f52e306918eeed77d9f9d",
+      "bytes": 870570
+    },
+    "head_b": {
+      "path": "weights/head_b.pt",
+      "sha256": "c8d9d777cdc3e79d6628f76ebe8819c324e7a7607ef1348e8acc8acf0879b0bf",
+      "bytes": 870467
+    },
+    "head_h": {
+      "path": "weights/head_h.pt",
+      "sha256": "e6c7e794015d5c91278550d2e95fedc58480330b899056d1a393e2b5e9d95cc5",
+      "bytes": 870570
+    },
+    "native_209": {
+      "path": "weights/native_209.pt",
+      "sha256": "4708aad9e0ec5dda304ce5281c357435c6038f45c5f9960a18e560d3bedcc74a",
+      "bytes": 88500038
+    },
+    "native_241": {
+      "path": "weights/native_241.pt",
+      "sha256": "6279530530e5cdcf2c4a1d0268efdc7c55f16b7472c1023df9cba9d9768022ec",
+      "bytes": 88501126
+    },
+    "native_301": {
+      "path": "weights/native_301.pt",
+      "sha256": "ad6a256a277bf8af311a2a54a24691809af3bc2be3799055722b667cce5b1714",
+      "bytes": 88503834
+    }
+  },
+  "calibrator": {
+    "path": "calibrator.json",
+    "sha256": "e17efcad1d4728b4043faa8d9f87ff0da08d6680c97479f767996f199ec34cd0"
+  },
+  "transfer": {
+    "native_strength": 0.45,
+    "whole_strength": 0.35,
+    "native_gate": {
+      "ceiling_dB": 12.0,
+      "transition_dB": 6.0
+    },
+    "mode": "wave"
+  },
+  "interpolation": {
+    "full_head_weight": 0.5,
+    "native_weight": 0.1,
+    "signed_choice": {
+      "noise_scale": 0.1,
+      "speech_counter": 0.1,
+      "noise_gain": 1.5,
+      "phase_fraction": 0.25
+    }
+  },
+  "provided_Clean_in_training_or_inference": false,
+  "inference_downloads": false
+}

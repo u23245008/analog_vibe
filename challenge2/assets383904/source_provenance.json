@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "train_enhanced_domain_r197.py": "4a6ae51a8019108490e2e996fb2ee1d4ebb39650c7422f07bc9fd4c74a287bfc",
+    "general_delta_r243.py": "093cd58fe1327bd14b01f541369d1e28df45b441efeb6e89ee9be57b704048b4",
+    "speech_protected_native_r313.py": "d67b774fbf39de73fa8caa071869ac00c34bdb73b23618838378fe653d1ea6e3",
+    "signed_native_r315.py": "c56906b93d935cab48da1d192106c562fe3740df1a5090b6102e6acf2b3784b5",
+    "test_head_interpolation_r319.py": "03de512e72d651758c887013641f2ae818ab56b6c46151021fc14129809ada8c",
+    "spectrum_ridge_r376.py": "631ceb49fc016065badb5e3d490d55f559e95e2a37c35adbd678fa8a2e6bd359",
+    "noisy_confidence_r372.py": "1416c6100abe866eb92100102beadd803228d9da0f598e71b555e7e27cbfb1d6",
+    "stable_pcm_r368.py": "d73875d17bb1aa3164a620091d42b04319d594ac5af61c0af604076c571ae364"
+  },
+  "frozen_r396_definition_sha256": "5f26c3f2e2b6147b3f78ab5384f2eebaa3679bf4b1e370fa3610d8f00e5df439",
+  "provided_answer_code_used": false,
+  "provided_Clean_in_inference": false,
+  "original_forward_safeguard": {
+    "source": "shared_prefix_forward_guard_r278.py",
+    "sha256": "316c2539f9860422f4fa901e34d254b5600977633fc420f35471aec96648880f",
+    "scope": "Same safeguard as research cold runner; fallback to unmodified full model forwards on shared-prefix numerical self-check failure, without relaxing constructor/checkpoint integrity"
+  }
+}

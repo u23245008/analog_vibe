@@ -1,0 +1,153 @@
+{
+  "complete": true,
+  "candidate": "r396_src1_t10",
+  "files": 16,
+  "all_bit_exact": true,
+  "max_abs_error": 0.0,
+  "per_file": [
+    {
+      "file": "r412_ar_eg_0004.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "cd62c081dc9b3d1fbc49ad4b770770cc3ef99d9dd4a8d6161120046c39ea0b8a"
+    },
+    {
+      "file": "r412_cmn_hans_cn_0009.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "486a91e43495b94ab3538ff26aac158191f811116c1265d991b7b7777927ae9f"
+    },
+    {
+      "file": "r412_cs_cz_0014.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "6755007b7453ef402ff7edf3ca169ce9458681e855df18b41e203758003eca9f"
+    },
+    {
+      "file": "r412_da_dk_0006.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "8947d83628da27dea300bf389a048d18916f1a7ecae8772cd28ea043ed4df41c"
+    },
+    {
+      "file": "r412_el_gr_0011.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "a10ab6fb7b6505649eef2830acf4cfe801eb441478397458d0bdcacb95c670ae"
+    },
+    {
+      "file": "r412_en_us_0002.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "5524a604892ae8bf2a3af9f4a760d6d4faaa9530bb7072beb97906072a53a9b6"
+    },
+    {
+      "file": "r412_fi_fi_0015.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "8fbb19dfd1f238e1638e4e41a31f8791651d44d3e2a1aa66288bcbfbcd5d77eb"
+    },
+    {
+      "file": "r412_he_il_0012.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "10b2ba4b2b0a723fc8edee7bef79ba66f06ee23d51fcf4f5a3430cb8bf814dab"
+    },
+    {
+      "file": "r412_id_id_0013.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "d7f183e28472901d0e4af5f11d0129099f3a12d34bbfc78ad68f0b172c4f03e4"
+    },
+    {
+      "file": "r412_ja_jp_0008.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "93ad8018468e62de679fdaa40b494cfcb6617f423da2a9cbaa5207cb08782094"
+    },
+    {
+      "file": "r412_ko_kr_0000.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "fc955ffd80e71556b1053d63866834e9a4e4aea211a2925a628bbaa1cc3a7620"
+    },
+    {
+      "file": "r412_pl_pl_0001.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "3a875ed738886080cf82dc5be8f1c2ecef58caa74203e7dd29aba77c66649bbf"
+    },
+    {
+      "file": "r412_ro_ro_0007.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "a9cb9a8f01cb575f315c164bc5d5a2fd71352eb6ff131d518382f03f3b19970b"
+    },
+    {
+      "file": "r412_sw_ke_0010.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "c0efb332023d384d03ab91895b341963df163959bed9d85b012e85253282c0bb"
+    },
+    {
+      "file": "r412_th_th_0003.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "4278e3f375b4b1b90abf77750b5d51a32a2881a758714f0b2be055517382acc1"
+    },
+    {
+      "file": "r412_zu_za_0005.wav",
+      "bit_exact": true,
+      "max_abs_error": 0.0,
+      "output_sha256": "4c53710c9424a8a288f382342d0c365c21b725ce1cf6a3f6fd646bce9b487876"
+    }
+  ],
+  "passed": true,
+  "packaged_extra_stage_from_actual_Noisy": true,
+  "base_job": "Already cold-run on these exact16 Noisy files using base commit1d4d69a",
+  "full_packaged_cold164_rerun": false,
+  "course_Clean_read": false,
+  "reference_audio_read": false,
+  "comparison_uses_processed_outputs_only": true,
+  "backend": "Intel Arc XPU, CPU heads and NumPy/SciPy math",
+  "weights": {
+    "head_a": {
+      "path": "weights/head_a.pt",
+      "sha256": "b7617a80c67c3cd93b7fea67a99f58c8126968ff407f52e306918eeed77d9f9d",
+      "bytes": 870570
+    },
+    "head_b": {
+      "path": "weights/head_b.pt",
+      "sha256": "c8d9d777cdc3e79d6628f76ebe8819c324e7a7607ef1348e8acc8acf0879b0bf",
+      "bytes": 870467
+    },
+    "head_h": {
+      "path": "weights/head_h.pt",
+      "sha256": "e6c7e794015d5c91278550d2e95fedc58480330b899056d1a393e2b5e9d95cc5",
+      "bytes": 870570
+    },
+    "native_209": {
+      "path": "weights/native_209.pt",
+      "sha256": "4708aad9e0ec5dda304ce5281c357435c6038f45c5f9960a18e560d3bedcc74a",
+      "bytes": 88500038
+    },
+    "native_241": {
+      "path": "weights/native_241.pt",
+      "sha256": "6279530530e5cdcf2c4a1d0268efdc7c55f16b7472c1023df9cba9d9768022ec",
+      "bytes": 88501126
+    },
+    "native_301": {
+      "path": "weights/native_301.pt",
+      "sha256": "ad6a256a277bf8af311a2a54a24691809af3bc2be3799055722b667cce5b1714",
+      "bytes": 88503834
+    }
+  },
+  "guard": {
+    "checks": 96,
+    "denied": [],
+    "audio_scope": "Explicit permitted paths only; course Clean excluded",
+    "provided_course_Clean_audio_allowed": false,
+    "audio_allowlist_count": 64
+  },
+  "pipeline_sha256": "83fd89c3c07313c8345ec5a128f92c3335f8357dbf4ca19919d265aab083c383"
+}

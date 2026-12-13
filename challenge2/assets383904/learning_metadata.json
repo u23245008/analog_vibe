@@ -1,0 +1,27 @@
+{
+  "candidate": "r396_src1_t10",
+  "deep_base": "Public pretrained models plus external-recording fine-tuning, described in inherited THIRD_PARTY_NOTICES",
+  "head_fine_tuning": "Three selected external-trained checkpoint averages, not every trial",
+  "calibrator": "22 real coefficients, actual external WB-PESQ optimization; full3s/48000samples",
+  "external_true_targets": 130,
+  "external_languages": 30,
+  "own_Train_Noisy_consistency": 24,
+  "speaker_disjoint_Noisy_holdout": 8,
+  "original_Validation_used_for_learning": false,
+  "provided_Clean_learning": false,
+  "calibrator_actual_updates": 256,
+  "calibrator_extrapolation": {
+    "source": "research_r387\\models\\step0256_a100.json",
+    "source_sha256": "072c5291e9fbf2bb79feeee222e9cc0d673214e955b8cc0b5a22ba57de9a8a14",
+    "factor": 2.0,
+    "direction": "From respective original initialization toward externally learned model"
+  },
+  "global_input_gate": {
+    "threshold_dB": 10.0,
+    "transition_dB": 2.0
+  },
+  "external_source_revisions": {
+    "FLEURS": "70bb2e84b976b7e960aa89f1c648e09c59f894dd"
+  },
+  "full_training_process_not_exported": true
+}

@@ -1,0 +1,25 @@
+{
+  "candidate": "r396_src1_t10",
+  "delta_Validation_PESQ_from_previous": 5.328800620096885e-05,
+  "primary_minimum_gain_passed": false,
+  "supplementary_external_CI99": {
+    "candidate": "r396_src1_t10",
+    "clustered_CI99": {
+      "language": [
+        -6.982162594795227e-05,
+        0.007592543736100224
+      ],
+      "noise_source_id": [
+        -0.00011378541588783263,
+        0.007646538689732553
+      ],
+      "noise_category": [
+        0.0001600100100040436,
+        0.00736864857375622
+      ]
+    },
+    "all_lower_bounds_positive": false,
+    "note": "Supplementary conservative intervals for three already-fixed models; extra highest-point comparison is exploratory"
+  },
+  "conclusion": "Highest measured point, but practically comparable to baseline; no claim of clear global superiority or PESQ3.9"
+}
