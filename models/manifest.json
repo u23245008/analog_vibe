@@ -95,7 +95,7 @@
     {
       "file": "gap_predictor.pt",
       "bytes": 88485315,
-      "sha256": "8013840b15870b8b6578317f02cb074b813091651c9458441ebca51739c668c2"
+      "sha256": "f70a8d0cf7f833686ba1b530dbb69bc7507f822cf91f5d5fce0562c80adbb0aa"
     },
     {
       "file": "hf_decoders.pt",
@@ -117,5 +117,10 @@
       "bytes": 8424575,
       "sha256": "b18896915e27a821585584221d0c0820f35e12145315ae3f1e73ccd5a68d195f"
     }
-  ]
+  ],
+  "spectral_contrast": {
+    "strength": 0.78,
+    "adaptive": false,
+    "band_anchor": 0.0
+  }
 }

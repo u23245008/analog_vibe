@@ -138,7 +138,7 @@ class Enhancer:
         alternate = self.spectral_model(self.zip_model, noisy, (400, 100, 400)).cpu().numpy()
         for index, primary, second, applied in zip(nonsilent, anchor, alternate, hf.cpu().tolist(), strict=True):
             blended = quantize(consensus(primary, second))
-            result = contrast(signals[index], blended, strength=.55, adaptive=False)
+            result = contrast(signals[index], blended, **self.manifest["spectral_contrast"])
             if result.shape != signals[index].shape or not np.isfinite(result).all():
                 raise RuntimeError("The enhancer returned an invalid waveform")
             results[index] = result, applied
